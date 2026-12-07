@@ -1,0 +1,877 @@
+{
+ "by_D": {
+  "-11": {
+   "fields": {
+    "H_k|det|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      }
+     ],
+     "value": 1
+    },
+    "H_k|det|k=6": {
+     "value": null
+    },
+    "H_k|triv|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=6": {
+     "value": null
+    },
+    "dim V_k^chi|det|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 266
+    },
+    "dim V_k^chi|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 10497
+    },
+    "dim V_k^chi|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 138926
+    },
+    "dim V_k^chi|det|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 927189
+    },
+    "dim V_k^chi|triv|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 236
+    },
+    "dim V_k^chi|triv|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 9803
+    },
+    "dim V_k^chi|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 134732
+    },
+    "dim V_k^chi|triv|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 917718
+    },
+    "orbits|all|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      },
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 351
+    },
+    "orbits|all|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      },
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 10987
+    },
+    "orbits|all|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      },
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 140553
+    },
+    "orbits|all|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/summary.json",
+       "sha256": "32f0b33816c475c23c0a0a26a2d3fdabae8b4a2b12f0c840b6e244775bc1891a"
+      },
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 932254
+    },
+    "rank d_k|det|k=3": {
+     "value": null
+    },
+    "rank d_k|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 266
+    },
+    "rank d_k|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 10231
+    },
+    "rank d_k|det|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 128694
+    },
+    "rank d_k|triv|k=3": {
+     "value": null
+    },
+    "rank d_k|triv|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 236
+    },
+    "rank d_k|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 9567
+    },
+    "rank d_k|triv|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D11_palma/results/progress.txt.gz",
+       "sha256": "8a8ee814b2147067c57a5a55a3c6edd097081215c2301ad1e89da8e771c5ac63"
+      }
+     ],
+     "value": 125165
+    }
+   },
+   "paper_d": -11
+  },
+  "-7": {
+   "fields": {
+    "H_k|det|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 1
+    },
+    "H_k|det|k=6": {
+     "value": null
+    },
+    "H_k|triv|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=6": {
+     "value": null
+    },
+    "dim V_k^chi|det|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 12
+    },
+    "dim V_k^chi|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 160
+    },
+    "dim V_k^chi|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 1039
+    },
+    "dim V_k^chi|det|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 4457
+    },
+    "dim V_k^chi|triv|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 0
+    },
+    "dim V_k^chi|triv|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 61
+    },
+    "dim V_k^chi|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 790
+    },
+    "dim V_k^chi|triv|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 4307
+    },
+    "orbits|all|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 24
+    },
+    "orbits|all|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 192
+    },
+    "orbits|all|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 1160
+    },
+    "orbits|all|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 4896
+    },
+    "rank d_k|det|k=3": {
+     "value": null
+    },
+    "rank d_k|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 12
+    },
+    "rank d_k|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 148
+    },
+    "rank d_k|det|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 890
+    },
+    "rank d_k|triv|k=3": {
+     "value": null
+    },
+    "rank d_k|triv|k=4": {
+     "how": "derived: c_k - H_k - rank d_k (lowest rank d_k = 0)",
+     "sources": [
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      },
+      {
+       "file": "runs/2026-11-11_bu_D7_baseline/summary.json",
+       "sha256": "d4c5ab28b4eaaabf5437ec8cfd24952d90aba4e57000bd5624a0769112f540b7"
+      },
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 0
+    },
+    "rank d_k|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 61
+    },
+    "rank d_k|triv|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": ".scratch/bu_D7_ranks/vor_N4_D7_dim3-6.json",
+       "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+      }
+     ],
+     "value": 729
+    }
+   },
+   "paper_d": -7
+  },
+  "-8": {
+   "fields": {
+    "H_k|det|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 1
+    },
+    "H_k|det|k=6": {
+     "value": null
+    },
+    "H_k|triv|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 0
+    },
+    "H_k|triv|k=6": {
+     "value": null
+    },
+    "dim V_k^chi|det|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 18
+    },
+    "dim V_k^chi|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 561
+    },
+    "dim V_k^chi|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 5686
+    },
+    "dim V_k^chi|det|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 30577
+    },
+    "dim V_k^chi|triv|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 7
+    },
+    "dim V_k^chi|triv|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 368
+    },
+    "dim V_k^chi|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 4852
+    },
+    "dim V_k^chi|triv|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 29227
+    },
+    "orbits|all|k=3": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 43
+    },
+    "orbits|all|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 661
+    },
+    "orbits|all|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 5984
+    },
+    "orbits|all|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 31537
+    },
+    "rank d_k|det|k=3": {
+     "value": null
+    },
+    "rank d_k|det|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 18
+    },
+    "rank d_k|det|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 543
+    },
+    "rank d_k|det|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 5142
+    },
+    "rank d_k|triv|k=3": {
+     "value": null
+    },
+    "rank d_k|triv|k=4": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 7
+    },
+    "rank d_k|triv|k=5": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 361
+    },
+    "rank d_k|triv|k=6": {
+     "how": "given",
+     "sources": [
+      {
+       "file": "runs/2026-11-12_bu_D8/summary.json",
+       "sha256": "247f65a0a515745f749c90d331ffaaa8f84e1e5b14c0c747f97788ecbf074daf"
+      }
+     ],
+     "value": 4491
+    }
+   },
+   "paper_d": -2
+  }
+ },
+ "description": "orbits of well-rounded k-cells, contributing orbits and boundary ranks per character; null = not available from the given sources",
+ "n": 4
+}

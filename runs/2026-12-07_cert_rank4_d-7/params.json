@@ -1,0 +1,36 @@
+{
+ "d": -7,
+ "D_producer": -7,
+ "rank": 4,
+ "voronoi_degree": 5,
+ "character": "det",
+ "expect": "4,-7,det,5",
+ "certificate_format": "gl-voronoi-cert/pub1",
+ "programs": {
+  "enumeration": "code/bottomup/vor_pipeline.py",
+  "library": "code/bottomup/perfect_library.py",
+  "selection": "code/bottomup/sparse_cert.py",
+  "certificate": "code/bottomup/export_cells.py",
+  "stars": "code/bottomup/export_stars.py",
+  "checker": "code/certificate/src/VoronoiCert.jl"
+ },
+ "selection": {
+  "restrict": "plane rank >= 3",
+  "bias": 1000,
+  "time_reduce_s": 600,
+  "verification": "--verify-selection",
+  "deterministic": false
+ },
+ "export_cells": {
+  "restricted": true
+ },
+ "export_stars": {
+  "shards": 16
+ },
+ "checker_options": {
+  "expect": "4,-7,det,5",
+  "work_directory": "fresh (run.sh stops if it is not empty)"
+ },
+ "default_jobs": "enumeration 2, library 1, cells 2, stars 2, check 2",
+ "seeds": "none (the selection step is time-bounded and not deterministic; all other steps are deterministic)"
+}

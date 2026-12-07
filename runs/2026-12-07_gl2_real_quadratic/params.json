@@ -1,0 +1,55 @@
+{
+ "program": "PERF_SerialPerfectComputation (polyhedral_common, commit 4f505fd4034db6abb9e1bd0c7a88fbe0c7ea3b04)",
+ "d_list": [
+  2,
+  3,
+  5,
+  6,
+  7,
+  11,
+  13,
+  14,
+  17,
+  19,
+  21,
+  29,
+  33,
+  37,
+  41,
+  57,
+  69,
+  73
+ ],
+ "ring": "O_F = Z[w], w^2 = S w - P; S=1,P=(1-d)/4 for d=1 mod 4; S=0,P=-d otherwise",
+ "namelist": {
+  "DATA": {
+   "arithmetic": "gmp",
+   "ComputeComplex": true,
+   "ComputeBoundary": true,
+   "ComputePartialContractingHomotopy": true,
+   "OnlyWellRounded": true
+  },
+  "TSPACE": {
+   "TypeTspace": "RealQuad",
+   "RealImagDim": 2,
+   "ListComm": "Use_realimag",
+   "PtGroupMethod": "Trivial",
+   "SuperMatMethod": "NotNeeded"
+  },
+  "HECKE": {
+   "FileHeckeMatrix": "4x4 identity",
+   "HeckeMethod": "Dual",
+   "SubgroupType": "Full",
+   "SubgroupLevel": 1,
+   "HeckeHomologyPrime": 0,
+   "OnlyWellRoundedHomology": true,
+   "HeckeHomologyAllLevels": true,
+   "HeckeBoundaryMap": false
+  }
+ },
+ "seeds": "none (deterministic)",
+ "degree_convention": "program level index i (0 = perfect forms) = Voronoi degree n = 5 - i",
+ "cap_wall_seconds_per_program_run_default": 86400,
+ "parallel_runs": "env JOBS (default 1: one ring after the other)",
+ "invocation": "run.sh REPO_ROOT WORKDIR [d ...]; two invocations on different machines are combined by merge_summaries.py"
+}

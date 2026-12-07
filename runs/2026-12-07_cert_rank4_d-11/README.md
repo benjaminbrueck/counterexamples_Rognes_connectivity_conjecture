@@ -1,0 +1,63 @@
+# Certificate for GL_4(O_K), K = Q(sqrt(-11)): regeneration from the start and full check (rank 4, Voronoi degree 5, det character)
+
+## What this folder does
+
+`run.sh` regenerates, from nothing but the repository, a certificate of a nonzero class in the Voronoi homology of $\mathrm{GL}_4(\mathcal O_K)$ with coefficients twisted by the determinant in Voronoi degree 5 (Voronoi degree 5 corresponds to $H_2(\mathrm{GL}_4(\mathcal O_K);\mathrm{St}\otimes\mathbb Q_{\det})$), and checks it with the independent Julia checker. Steps:
+
+1. `build`: builds the pinned polyhedral_common (`external/build.sh`) and the perfect-form driver (`code/bottomup/pc_driver/build.sh`).
+2. `library`: the perfect-form library (`code/bottomup/perfect_library.py`).
+3. `enum`: the Voronoi complex, cells of dimension 3 to 6 (`code/bottomup/vor_pipeline.py`).
+4. `select`: an exact sparse selection of an integer cycle $z$ and cocycle $\varphi$ with $\varphi(z)\ne0$ (`code/bottomup/sparse_cert.py`), see below.
+5. `cells`: the certificate (cells, facets, transport elements) for the selection (`code/bottomup/export_cells.py --restricted --cert det 5 --cert-select`).
+6. `stars`: the star data of the cells of the support of $\varphi$, in shard files (`code/bottomup/export_stars.py`).
+7. `check`: `code/certificate/src/VoronoiCert.jl` on the certificate with its star shards, with `--expect 4,-11,det,5`, in a fresh work directory.
+
+**Notation.** The checker uses $d=-11$ (the field is $\mathbb Q(\sqrt d)$); the producer programs use the discriminant $D=-11$ (arguments of `vor_pipeline.py`, `perfect_library.py`, `sparse_cert.py`; file names carry $|D|=11$). Here $d=-11$ and $D=-11$.
+
+## The selection step
+
+The cycle and cocycle are found from the enumeration output by exact elimination over $\mathbb Q$ (Python integers and python-flint). The commands, in this order (`select` in `run.sh`):
+
+```
+python3 sparse_cert.py VOR_JSON -11 5 --plane-ranks sel/plane_ranks.json
+python3 sparse_cert.py VOR_JSON det 5 --out sel/sel_N4_D11_det5.json --summary sel/sel_summary.json \
+        --restrict sel/plane_ranks.json 3 --bias 1000 --time-reduce 600
+python3 sparse_cert.py --verify-selection VOR_JSON sel/sel_N4_D11_det5.json --summary sel/verify_summary.json
+```
+
+The first command computes, for every contributing 5-cell, its plane rank (a heuristic for where to search). The second searches the cocycle among the 5-cells of plane rank at least 3 (cells outside get weight multiplied by 1000), then reduces the supports by local moves (exact coboundaries), bounded in time by `--time-reduce 600` (seconds; the optional floating-point linear programs only suggest supports and every result is verified exactly). Because the reduction is time-bounded the selection is not deterministic: a new run may give different supports of $z$ and $\varphi$ and a different value $\varphi(z)$, hence different cell counts in the certificate. The third command re-reads the enumeration output and verifies exactly, without elimination data, $d_5z=0$, $\varphi\circ d_6=0$ on every contributing 6-cell, $\varphi(z)\ne0$ and $d_5\circ d_6=0$. The selection file is stored in this folder (`sel_N4_D11_det5.json`, with `sel_summary.json` and `verify_summary.json`) if it is smaller than 1 MB; its sha256 and size are in `summary.json` in any case.
+
+## Regenerate
+
+```
+bash run.sh REPO_ROOT WORKDIR            # all steps; restart = same command
+bash run.sh REPO_ROOT WORKDIR STEP       # one step (always re-run): build | library | enum | select | cells | stars | check
+```
+
+`REPO_ROOT` is a checkout of the repository; `WORKDIR` holds all large files (`pc_build/`, `lib/`, `pipe/`, `sel/`, `cert/`, `check.work/`). Steps that finished with exit status 0 are skipped on a restart (`FORCE=1` re-runs everything); when a step runs, the recorded results of all later steps are discarded. The script stops at the first failing step and exits with its exit status; a full run exits 0 only if every step and the summary succeeded and the verdict is PASS. The check step **stops with an error if `WORKDIR/check.work` exists and is not empty**; nothing is deleted by the script, so remove that directory yourself before a fresh check. Environment variables: `JULIA`, `JOBS` and the per-step `ENUM_JOBS`, `LIB_JOBS`, `CELLS_JOBS`, `STARS_JOBS`, `CHECK_JOBS` (defaults: enumeration 2, library 2, cells 2, stars 2, check 2 (a full run of d = -11 needs many more workers, see below)), `ENUM_EXTRA`, `SHARDS` (default 256), `STARS_EXTRA`, `DRIVER` (an existing driver binary; the build step is then skipped).
+
+Prerequisites: a Linux machine with the system packages of `external/install_deps.sh` and network access to github.com and gitlab.com for the build; Python 3 with `code/bottomup/requirements.txt` (python-flint, numpy, scipy); awk; Julia 1.12 with the packages of `code/certificate` installed (`julia --project=code/certificate -e 'using Pkg; Pkg.instantiate()'`).
+
+## Outputs
+
+In this folder: `progress` (time-stamped; last line `FINAL: ...` with the exit status and wall time of each step), `env.txt` (commit and tag of the repository that was run, its remote URL, versions of compiler, Julia and Python packages, machine, cores, memory, jobs), `build_env.txt` (the build's own record), `logs/<step>.{log,time,mem.json}` (output; wall seconds and exit status; peak memory of the process tree), `check_summary.json` (the checker's summary), the selection files, and `summary.json`. Paths in these files are replaced by `<WORKDIR>` and `<REPO_ROOT>`.
+
+`summary.json` (written by `summarize.py`): `verdict` (PASS only if every step exited 0 and the checker verdict is PASS; otherwise FAIL with the reasons in `overall.problems`), `exit_codes`, $\varphi(z)$ and all counts from the checker's summary, per step the measured wall time and peak memory (`memwatch.py` samples `/proc`; shortest steps may be recorded as 0), cores and jobs, commit and tag, the selection summaries, and the size and sha256 of every large output (enumeration output, library, selection, certificate, star shards; for the two certificate files also the sha256 of the uncompressed content). Large files stay in `WORKDIR`.
+
+## Expected runtime and memory (measured in earlier runs of the same steps)
+
+Machine of the measurements: measured on cluster nodes (AMD EPYC, 64 cores used by the later steps) as noted per row. Dates are those of the measurements.
+
+| step | expected wall time | measured | peak memory |
+|---|---|---|---|
+| build | not measured for this ring | not applicable: the driver is the same as for the other rings (376 s for d = -7, 2026-11-28) | not recorded |
+| library | about 9.3 h | driver 8 h 15 min on 1 core, then verification 1 h 03 min on 16 cores (2026-11-17/18) | driver 1.2 GB; verification 14.9 GB |
+| enum | not measured end to end (see the parts) | stage 1 16748 s on 3 cores; stage 2 final part 2 h 33 min on 20 cores, in total about 100-200 core-hours; stage 3 1 h 34 min on 32 cores, 18.1 CPU-h (2026-11-13 to 2026-11-17) | stage 2 final part 10.5 GB; stage 3 main process 45 GB, whole job 104 GB |
+| select | about 33 min | plane ranks about 18 min, selection about 14 min, verification 35 s, one core (2026-11-18) | 1.56 GB |
+| cells | about 6 min | 355 s with 64 workers (2026-11-20) | not recorded |
+| stars | about 4.8 h | 17347 s with 64 workers and 256 shards (2026-11-20) | whole job 87.3 GB (maximum resident, all processes); worker peak 2.26 GB |
+| check | about 3.9 h | 14030 s with 62 child processes (2026-11-20) | whole job 470.6 GiB (maximum resident, all processes) |
+
+Total: not measured end to end; the rows sum to roughly 35-40 h on a 64-core node. The steps were measured as separate jobs with the code and inputs of that time; the sums are estimates, not a measurement of one end-to-end run.
+
+In the run of 2026-11-20 (a different selection): 313406 cells, support of z 32 cells, support of phi 6447 cells, 179216 cells in R, phi(z) = -10, 6447 stars with 22921854 vertices. The counts of the new run will differ with the selection; the exact verification and the checker's verdict decide.

@@ -1,0 +1,1190 @@
+{
+ "boundaries_facet_pair_dropped_z": {
+  "file": "boundaries_facet_pair_dropped_z.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[boundaries]"
+  ],
+  "what": "a facet pair of the z cell dropped"
+ },
+ "boundaries_facet_pair_lower_face": {
+  "file": "boundaries_facet_pair_lower_face.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[boundaries]"
+  ],
+  "what": "facet pair (tau0, I) of the z cell with Min(tau0) = Min(F1) cap Min(F2), a well-rounded face of codimension 2 (g Min(tau0) lies in Min(sigma), but is not the set of a facet)"
+ },
+ "boundaries_facet_pair_twice": {
+  "file": "boundaries_facet_pair_twice.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[boundaries]"
+  ],
+  "what": "a facet pair of a cell of R twice"
+ },
+ "boundaries_g_not_into_cell": {
+  "file": "boundaries_g_not_into_cell.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[boundaries]"
+  ],
+  "what": "a facet pair g replaced by one of another cell"
+ },
+ "boundaries_tau0_not_well_rounded": {
+  "file": "boundaries_tau0_not_well_rounded.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[boundaries]"
+  ],
+  "what": "n3_d-7_trivial_k4_stars: facet pair (tau0, I) of the z cell with tau0 its facet that is not well rounded (Min in a 2-dim subspace)"
+ },
+ "boundaries_tau0_swapped": {
+  "file": "boundaries_tau0_swapped.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[boundaries]"
+  ],
+  "what": "two facet pairs of a cell of R exchange their tau0"
+ },
+ "cells_dim_wrong": {
+  "file": "cells_dim_wrong.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "dim off by one"
+ },
+ "cells_form_not_hermitian": {
+  "file": "cells_form_not_hermitian.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "form with an asymmetric off-diagonal entry"
+ },
+ "cells_form_not_posdef": {
+  "file": "cells_form_not_posdef.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "form negated"
+ },
+ "cells_form_of_other_cell": {
+  "file": "cells_form_of_other_cell.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "form of another cell"
+ },
+ "cells_form_scaled": {
+  "file": "cells_form_scaled.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "form times 2 (min 2)"
+ },
+ "cells_min_vector_not_canonical": {
+  "file": "cells_min_vector_not_canonical.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "a minimal vector stored as -v"
+ },
+ "cells_min_vector_repeated": {
+  "file": "cells_min_vector_repeated.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "a minimal vector twice"
+ },
+ "cells_min_vector_zero": {
+  "file": "cells_min_vector_zero.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "a zero minimal vector"
+ },
+ "cells_orientation_dependent": {
+  "file": "cells_orientation_dependent.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "orientation contains v and 2v (q dependent)"
+ },
+ "cells_orientation_short": {
+  "file": "cells_orientation_short.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cells]"
+  ],
+  "what": "orientation with r-1 indices"
+ },
+ "cocycle_R_wrong_dim": {
+  "file": "cocycle_R_wrong_dim.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cocycle]"
+  ],
+  "what": "the z cell in R"
+ },
+ "cocycle_phi_value": {
+  "file": "cocycle_phi_value.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cocycle]"
+  ],
+  "what": "a phi value outside supp z changed"
+ },
+ "cocycle_unpaired_facet_equivalent_to_phi_cell": {
+  "file": "cocycle_unpaired_facet_equivalent_to_phi_cell.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": false
+  },
+  "tags": [
+   "[cocycle]"
+  ],
+  "what": "all facet pairs of a cell of R left out; its facets without pair are equivalent to cells of supp phi"
+ },
+ "complete_face_dropped": {
+  "file": "complete_face_dropped.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a (k+1)-face of cell 0 of S0 dropped"
+ },
+ "complete_face_h_identity": {
+  "file": "complete_face_h_identity.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "h of a (k+1)-face replaced by the identity (h.Min(rho) != tau)"
+ },
+ "complete_face_h_not_unit": {
+  "file": "complete_face_h_not_unit.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "(k+1)-face h doubled"
+ },
+ "complete_face_not_R": {
+  "file": "complete_face_not_R.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "(k+1)-face with rho outside R"
+ },
+ "complete_face_null": {
+  "file": "complete_face_null.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "an unmatched (k+1)-face as the producer writes it: [tau, null, null]"
+ },
+ "complete_face_twice": {
+  "file": "complete_face_twice.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a (k+1)-face listed twice"
+ },
+ "complete_facet_dropped": {
+  "file": "complete_facet_dropped.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "first facet entry of cell 0 of S0 dropped"
+ },
+ "complete_facet_g_not_unit": {
+  "file": "complete_facet_g_not_unit.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a facet entry g doubled"
+ },
+ "complete_facet_out_of_range": {
+  "file": "complete_facet_out_of_range.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a facet entry to cell S0_size of S0"
+ },
+ "complete_facet_to_self": {
+  "file": "complete_facet_to_self.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a facet entry of cell 0 of S0 redirected to cell 0"
+ },
+ "complete_facet_twice": {
+  "file": "complete_facet_twice.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a facet entry listed twice"
+ },
+ "complete_format_stars_1": {
+  "file": "complete_format_stars_1.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "shard line 1 not the format tag (the certificate format tag gl-voronoi-cert/pub1)"
+ },
+ "complete_format_stars_2": {
+  "file": "complete_format_stars_2.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "another shard format tag (gl-voronoi-stars/pub2)"
+ },
+ "complete_header_S0_size_plus_1": {
+  "file": "complete_header_S0_size_plus_1.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "star header claims one cell of S0 more"
+ },
+ "complete_header_S0_size_zero": {
+  "file": "complete_header_S0_size_zero.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "star header with S0_size 0"
+ },
+ "complete_header_unknown_key": {
+  "file": "complete_header_unknown_key.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "star header with 'vertices' next to 'S0_size'"
+ },
+ "complete_header_unknown_keys": {
+  "file": "complete_header_unknown_keys.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "star header with the unknown keys (star, vertices) instead of (sigma, S0_size)"
+ },
+ "complete_no_shards": {
+  "file": "complete_no_shards.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "no star data in a full run"
+ },
+ "complete_perfect_form_min_vector_dropped": {
+  "file": "complete_perfect_form_min_vector_dropped.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a minimal vector dropped from a class"
+ },
+ "complete_perfect_form_not_canonical": {
+  "file": "complete_perfect_form_not_canonical.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a minimal vector of a class stored as -v"
+ },
+ "complete_perfect_form_not_perfect": {
+  "file": "complete_perfect_form_not_perfect.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "form and Min of the z cell (dim 5: the q(v) span dimension 6 < 9) appended to perfect_forms (positive definite, Min correct, not perfect; used by no star)"
+ },
+ "complete_perfect_form_scaled": {
+  "file": "complete_perfect_form_scaled.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "a perfect form times 2"
+ },
+ "complete_shard_dropped": {
+  "file": "complete_shard_dropped.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "one shard left out: stars missing"
+ },
+ "complete_shard_file_missing": {
+  "file": "complete_shard_file_missing.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "shard path to a missing file"
+ },
+ "complete_shard_sha256_wrong": {
+  "file": "complete_shard_sha256_wrong.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "shard sha256 of other bytes"
+ },
+ "complete_star_in_two_shards": {
+  "file": "complete_star_in_two_shards.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "the same shard listed under two paths"
+ },
+ "complete_star_not_phi": {
+  "file": "complete_star_not_phi.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "star header sigma not in supp phi"
+ },
+ "complete_star_twice_in_shard": {
+  "file": "complete_star_twice_in_shard.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "the first star repeated in its shard"
+ },
+ "complete_top_cell_index": {
+  "file": "complete_top_cell_index.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "S0 line with a wrong index"
+ },
+ "complete_top_cell_not_containing_sigma": {
+  "file": "complete_top_cell_not_containing_sigma.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "g of a cell of S0 replaced (g.min_vectors does not contain M)"
+ },
+ "complete_top_cell_not_containing_sigma_jobs2": {
+  "file": "complete_top_cell_not_containing_sigma_jobs2.json.gz",
+  "options": {
+   "jobs": 2,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "the same, checked by 2 child processes"
+ },
+ "complete_top_cell_perfect_form_out_of_range": {
+  "file": "complete_top_cell_perfect_form_out_of_range.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "S0 line with class out of range"
+ },
+ "complete_truncated": {
+  "file": "complete_truncated.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[complete]"
+  ],
+  "what": "shard ends inside a star"
+ },
+ "cycle_vanishing_witness_identity": {
+  "file": "cycle_vanishing_witness_identity.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cycle]"
+  ],
+  "what": "vanishing_witness = identity (or*chi = +1)"
+ },
+ "cycle_vanishing_witness_not_in_stabiliser": {
+  "file": "cycle_vanishing_witness_not_in_stabiliser.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cycle]"
+  ],
+  "what": "vanishing_witness that does not fix the minimal vectors"
+ },
+ "cycle_z_coefficient": {
+  "file": "cycle_z_coefficient.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": false
+  },
+  "tags": [
+   "[cycle]"
+  ],
+  "what": "one z coefficient changed"
+ },
+ "cycle_z_wrong_dim": {
+  "file": "cycle_z_wrong_dim.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[cycle]"
+  ],
+  "what": "an id of R in z"
+ },
+ "input_R_repeated": {
+  "file": "input_R_repeated.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "an id twice in R"
+ },
+ "input_chi_1": {
+  "file": "input_chi_1.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "chi = 1 (an integer encoding of det)"
+ },
+ "input_chi_2": {
+  "file": "input_chi_2.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "chi = 2 (an integer)"
+ },
+ "input_chi_Det": {
+  "file": "input_chi_Det.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "chi = \"Det\" (case matters)"
+ },
+ "input_duplicate_key": {
+  "file": "input_duplicate_key.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "repeated key 'k'"
+ },
+ "input_facet_pairs_missing": {
+  "file": "input_facet_pairs_missing.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "cell of R without facet_pairs"
+ },
+ "input_facet_pairs_on_vanishing_witness": {
+  "file": "input_facet_pairs_on_vanishing_witness.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "facet_pairs on a vanishing-witness cell"
+ },
+ "input_format_other": {
+  "file": "input_format_other.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "another format tag (gl-voronoi-cert/pub2)"
+ },
+ "input_format_other_same_keys": {
+  "file": "input_format_other_same_keys.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "the format tag of the star files (gl-voronoi-stars/pub1), keys of a certificate"
+ },
+ "input_g_det_not_unit": {
+  "file": "input_g_det_not_unit.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "facet pair g with a row doubled"
+ },
+ "input_g_padded": {
+  "file": "input_g_padded.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "facet pair g with n+1 rows"
+ },
+ "input_min_vector_short": {
+  "file": "input_min_vector_short.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "a minimal vector of length 2n-1"
+ },
+ "input_n_bool": {
+  "file": "input_n_bool.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "n = true"
+ },
+ "input_orientability_claimed": {
+  "file": "input_orientability_claimed.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'orientability' {'claimed'}"
+ },
+ "input_perfect_forms_without_star_shards": {
+  "file": "input_perfect_forms_without_star_shards.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "perfect_forms without star_shards"
+ },
+ "input_phi_bad_rational": {
+  "file": "input_phi_bad_rational.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "phi value 1/0"
+ },
+ "input_ring_d3": {
+  "file": "input_ring_d3.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "d = -3 (out of scope)"
+ },
+ "input_ring_d8": {
+  "file": "input_ring_d8.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "d = -8 (the discriminant of d = -2, not in {-2, -7, -11})"
+ },
+ "input_ring_extra_t": {
+  "file": "input_ring_extra_t.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "ring {d, t} (t is fixed by d, not stored)"
+ },
+ "input_shard_absolute_path": {
+  "file": "input_shard_absolute_path.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "absolute shard path"
+ },
+ "input_stabiliser_order_extra": {
+  "file": "input_stabiliser_order_extra.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "stabiliser_order on a cell outside supp phi"
+ },
+ "input_stabiliser_order_missing": {
+  "file": "input_stabiliser_order_missing.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "stabiliser_order missing on a supp phi cell"
+ },
+ "input_subset_in_facet_pair": {
+  "file": "input_subset_in_facet_pair.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown facet-pair key 'subset'"
+ },
+ "input_tau0_unknown": {
+  "file": "input_tau0_unknown.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "facet pair tau0 not a cell id"
+ },
+ "input_unknown_key_N": {
+  "file": "input_unknown_key_N.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown key 'N' next to 'n'"
+ },
+ "input_unknown_key_basis": {
+  "file": "input_unknown_key_basis.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'basis' next to 'orientation'"
+ },
+ "input_unknown_key_cell": {
+  "file": "input_unknown_key_cell.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'form_basis'"
+ },
+ "input_unknown_key_chi_power": {
+  "file": "input_unknown_key_chi_power.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown key 'chi_power' next to 'chi'"
+ },
+ "input_unknown_key_degree": {
+  "file": "input_unknown_key_degree.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown key 'degree' next to 'k'"
+ },
+ "input_unknown_key_facets": {
+  "file": "input_unknown_key_facets.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'facets' next to 'facet_pairs'"
+ },
+ "input_unknown_key_gamma": {
+  "file": "input_unknown_key_gamma.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown facet-pair key 'gamma' next to 'g'"
+ },
+ "input_unknown_key_interior_form": {
+  "file": "input_unknown_key_interior_form.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'interior_form' next to 'form'"
+ },
+ "input_unknown_key_lines": {
+  "file": "input_unknown_key_lines.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'lines' next to 'min_vectors'"
+ },
+ "input_unknown_key_min": {
+  "file": "input_unknown_key_min.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown perfect-form key 'min' next to 'min_vectors'"
+ },
+ "input_unknown_key_orientability": {
+  "file": "input_unknown_key_orientability.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'orientability' {'witness'} next to 'vanishing_witness'"
+ },
+ "input_unknown_key_rep": {
+  "file": "input_unknown_key_rep.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown facet-pair key 'rep' next to 'tau0'"
+ },
+ "input_unknown_key_rho": {
+  "file": "input_unknown_key_rho.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown key 'rho' next to 'R'"
+ },
+ "input_unknown_key_ring_D": {
+  "file": "input_unknown_key_ring_D.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown ring key 'D' next to 'd'"
+ },
+ "input_unknown_key_ring_s": {
+  "file": "input_unknown_key_ring_s.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown ring key 's' next to 'd'"
+ },
+ "input_unknown_key_stab_order": {
+  "file": "input_unknown_key_stab_order.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'stab_order' next to 'stabiliser_order'"
+ },
+ "input_unknown_key_witness": {
+  "file": "input_unknown_key_witness.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "unknown cell key 'witness' next to 'vanishing_witness'"
+ },
+ "input_unreferenced_cell": {
+  "file": "input_unreferenced_cell.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "a cell nobody refers to (copy of a vanishing-witness tau0)"
+ },
+ "input_vanishing_witness_det_not_unit": {
+  "file": "input_vanishing_witness_det_not_unit.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "vanishing_witness diag(1,1,2)"
+ },
+ "input_z_unknown_id": {
+  "file": "input_z_unknown_id.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[input]"
+  ],
+  "what": "z on an unknown id"
+ },
+ "pairing_z_boundary_n2_d-7_det": {
+  "file": "pairing_z_boundary_n2_d-7_det.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": false
+  },
+  "tags": [
+   "[pairing]"
+  ],
+  "what": "z = boundary of a cell, phi a cocycle"
+ },
+ "pairing_z_boundary_n3_d-2_trivial": {
+  "file": "pairing_z_boundary_n3_d-2_trivial.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": false
+  },
+  "tags": [
+   "[pairing]"
+  ],
+  "what": "z = boundary of a cell, phi a cocycle"
+ },
+ "pairing_z_cell_equivalent_to_phi_cell": {
+  "file": "pairing_z_cell_equivalent_to_phi_cell.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": false
+  },
+  "tags": [
+   "[pairing]"
+  ],
+  "what": "half of the z coefficient of a cell of supp phi moved to an image g sigma outside supp phi"
+ },
+ "phi_equivalent_cells": {
+  "file": "phi_equivalent_cells.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": false
+  },
+  "tags": [
+   "[phi]"
+  ],
+  "what": "an image g sigma of a cell sigma of supp phi added to supp phi (a facet pair of a cell of R redirected to it)"
+ },
+ "phi_not_chi_orientable": {
+  "file": "phi_not_chi_orientable.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": false
+  },
+  "tags": [
+   "[phi]"
+  ],
+  "what": "a cell of supp phi that is not chi-orientable"
+ },
+ "phi_stabiliser_order_wrong": {
+  "file": "phi_stabiliser_order_wrong.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": false
+  },
+  "tags": [
+   "[phi]"
+  ],
+  "what": "stabiliser_order of a cell of supp phi doubled (8 instead of 4)"
+ },
+ "phi_vanishing_witness_cell": {
+  "file": "phi_vanishing_witness_cell.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[phi]"
+  ],
+  "what": "a vanishing-witness cell put into supp phi (its new phi value also breaks (C2), a later check)"
+ },
+ "phi_wrong_dim": {
+  "file": "phi_wrong_dim.json.gz",
+  "options": {
+   "jobs": 0,
+   "stars": true
+  },
+  "tags": [
+   "[phi]"
+  ],
+  "what": "an id of R in phi"
+ }
+}
