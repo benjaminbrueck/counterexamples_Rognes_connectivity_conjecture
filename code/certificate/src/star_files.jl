@@ -1,4 +1,4 @@
-# star_files.jl -- the files of paper, Section 4.3.7 "Completeness of R": reading star shards
+# star_files.jl -- the files of paper, Section 5.5.7 "Completeness of R": reading star shards
 # (FORMAT.md, Section 3), running the check of stars.jl on them, in this process or in child
 # processes, and collecting the results.
 #
@@ -455,7 +455,7 @@ end
 """
     check_stars(cert, jobs, work_dir)
 
-Paper, Section 4.3.7: perfection of the forms A_j (stars.jl), then the star of every σ in the
+Paper, Section 5.5.7: perfection of the forms A_j (stars.jl), then the star of every σ in the
 support of φ, each checked in exactly one shard.  Failures are recorded with tag complete.
 """
 function check_stars(cert::Certificate, jobs, work_dir)

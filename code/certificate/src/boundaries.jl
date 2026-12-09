@@ -1,4 +1,4 @@
-# boundaries.jl -- paper, Section 4.3.3 "Boundaries": orientation signs, boundary of a cell in V^χ.
+# boundaries.jl -- paper, Section 5.5.3 "Boundaries": orientation signs, boundary of a cell in V^χ.
 #
 # In:  a well-rounded cell σ of the certificate with its facet pairs (τ0, g).
 # Out: for every paired facet τ = g τ0 of σ the coefficient c with [τ] = c [τ0] in V^χ,
@@ -7,7 +7,7 @@
 #   the cone σ̂, no facet is paired twice, τ0 is well rounded.  The facets of σ̂ come from polymake,
 #   each one verified exactly (external.jl); that no facet is missing is trusted.
 # Orientations, the boundary and the twist relation [g τ] = χ(g) [τ] are those of the paper,
-#   Section 3.2, paragraphs "Orientations" and "The chain complexes".
+#   Section 4.2, paragraphs "Orientations", "The complex of well-rounded cells" and "Twisted coefficients".
 
 """
     sign_of_change_of_basis(basis, other)

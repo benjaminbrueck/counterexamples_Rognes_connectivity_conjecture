@@ -1,10 +1,10 @@
-# cells.jl -- paper, Section 4.3.1 "Cells": the form B of every cell has Min(B) = M.
+# cells.jl -- paper, Section 5.5.1 "Cells": the form B of every cell has Min(B) = M.
 #
 # In:  every cell of the certificate, with its stored vectors M and its form B.
 # Out: failures (tag cells): B is not Hermitian, not positive definite, or Min(B) is not M.
 # Guaranteed: B is Hermitian and positive definite, B[v] = 1 for every v in M, and M is the set
 #   of all nonzero v in O^n with B[v] <= 1 (up to sign); so Min(B) = M.  If M spans K^n
-#   (σ.is_well_rounded), Proposition 3.3 gives a well-rounded cell σ with Min(σ) = M.
+#   (σ.is_well_rounded), Proposition 4.5 gives a well-rounded cell σ with Min(σ) = M.
 # The vectors with B[v] <= 1 come from Hecke (external.jl); that none is missing is trusted.
 # The other tests of this step (canonical vectors, dimension, orientation) are made when the
 #   certificate is read (read_certificate.jl).

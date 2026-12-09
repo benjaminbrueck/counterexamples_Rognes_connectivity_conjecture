@@ -1,4 +1,4 @@
-# equivalence.jl -- paper, Section 4.3.2 "Equivalence of cells": all g in Γ with g Min(σ) = Min(σ'),
+# equivalence.jl -- paper, Section 5.5.2 "Equivalence of cells": all g in Γ with g Min(σ) = Min(σ'),
 # by a direct search, and invariants of Min(σ) compared first (precheck to save time).
 #
 # In:  two sets of vectors M = Min(σ) and M_target = Min(σ'), one vector of each pair ±v per row;

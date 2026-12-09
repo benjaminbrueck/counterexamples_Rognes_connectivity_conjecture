@@ -1,8 +1,8 @@
-# VoronoiCert.jl -- the checker of paper, Section 4.3 "The checker": reads a certificate and
-# verifies the hypotheses (C1)-(C4) of Proposition 3.7; the main program and the report.
+# VoronoiCert.jl -- the checker of paper, Section 5.5 "The checker": reads a certificate and
+# verifies the hypotheses (C1)-(C4) of Proposition 5.1; the main program and the report.
 #
 # A PASS means: the certificate satisfies (C1)-(C4), so [z] is a nonzero class in H_k(V^χ)
-#   (Proposition 3.7).  By the isomorphism of Section 3.2, this gives a nonzero class in
+#   (Proposition 5.1).  By the isomorphism of Section 4.2, this gives a nonzero class in
 #   Steinberg homology.
 # Usage: julia --project=<package dir> src/VoronoiCert.jl CERT.json[.gz] [options]
 #   (options: README.md, Section 3).  Exit codes: 0 PASS, 2 PASS (partial: (C3) not checked),
@@ -48,7 +48,7 @@ const TRUST = [
     "completeness of Hecke's short_vectors (steps cells and complete: perfect forms)",
     "correctness of FLINT/Nemo, AbstractAlgebra, JSON.jl, CodecZlib, SHA and of this checker"]
 
-# The steps of the checker in the order in which they run (paper, Section 4.3); they are also
+# The steps of the checker in the order in which they run (paper, Section 5.5); they are also
 # the tags of the failures, together with "input" and "boundaries".
 const STEPS = ["input", "cells", "cycle", "phi", "cocycle", "pairing", "complete"]
 
@@ -124,7 +124,7 @@ end
 """
     run_steps(path, stars, jobs, work, expect)
 
-Read the certificate and run the checks of paper, Section 4.3, in its order, with the stars
+Read the certificate and run the checks of paper, Section 5.5, in its order, with the stars
 last (expensive).  A check runs only if no failure has been recorded before it.  If `expect` is
 not nothing, the certificate is compared with it right after reading, so that a certificate for
 another target fails before any other check.  Returns
@@ -133,32 +133,32 @@ another target fails before any other check.  Returns
 function run_steps(path, stars, jobs, work, expect)
     times = Dict{String,Float64}()
     nothing_proved = Set{Set{Vector{ZZRingElem}}}()
-    # Reading the certificate (read_certificate.jl); the tests of Section 4.3.1 on the stored
+    # Reading the certificate (read_certificate.jl); the tests of Section 5.5.1 on the stored
     # vectors, the dimension and the orientation of a cell are made here.
     cert = run_check!(times, "input", () -> read_certificate(path))
     if cert !== nothing && expect !== nothing
         check_expected(cert, expect)
     end
-    # Section 4.3.1 "Cells": every cell has a form B with Min(B) = Min(σ) (cells.jl).
+    # Section 5.5.1 "Cells": every cell has a form B with Min(B) = Min(σ) (cells.jl).
     run_check!(times, "cells", () -> check_cells(cert))
-    # Section 4.3.4 "The cycle condition (C1)" (conditions.jl).
+    # Section 5.5.4 "The cycle condition (C1)" (conditions.jl).
     run_check!(times, "cycle", () -> check_vanishing_witnesses(cert))
     run_check!(times, "cycle", () -> check_cycle(cert))
-    # Section 4.3.5 "The map φ".
+    # Section 5.5.5 "The map φ".
     run_check!(times, "phi", () -> check_φ_cells(cert))
     run_check!(times, "phi", () -> check_stabilisers_of_φ_cells(cert))
     run_check!(times, "phi", () -> check_φ_cells_inequivalent(cert))
-    # Section 4.3.6 "The cocycle condition (C2)", then the values φ(τ) = 0 it used.
+    # Section 5.5.6 "The cocycle condition (C2)", then the values φ(τ) = 0 it used.
     obligations_of_C2 = run_check!(times, "cocycle", () -> check_cocycle(cert))
     proved = run_check!(times, "cocycle",
                         () -> prove_obligations(cert, obligations_of_C2, "cocycle",
                                                 nothing_proved))
-    # Section 4.3.8 "The pairing (C4)": first the values φ(σ) = 0 it uses, then φ(z) != 0.
+    # Section 5.5.8 "The pairing (C4)": first the values φ(σ) = 0 it uses, then φ(z) != 0.
     obligations_of_C4 = run_check!(times, "pairing", () -> pairing_obligations(cert))
     run_check!(times, "pairing",
                () -> prove_obligations(cert, obligations_of_C4, "pairing", proved))
     pairing = run_check!(times, "pairing", () -> check_pairing(cert))
-    # Section 4.3.7 "Completeness of R", (C3) (stars.jl, star_files.jl).  There are no
+    # Section 5.5.7 "Completeness of R", (C3) (stars.jl, star_files.jl).  There are no
     # (k+1)-cells in the top dimension k = n^2 - 1.
     has_cells_above = cert !== nothing && cert.k < cert.n^2 - 1
     if stars && has_cells_above

@@ -1,5 +1,5 @@
 # arithmetic.jl -- the ring O = O(d), vectors in O^n, the map q, elements of Γ = GL_n(O) and
-# their action, well-roundedness (paper, Section 3.1 "The Voronoi complex").
+# their action, well-roundedness (paper, Section 4.1 "Perfect forms and cells").
 #
 # All arithmetic is exact: integers and rationals of FLINT, elements of K = Q(sqrt d) in Nemo.
 # From Nemo (loaded in VoronoiCert.jl): the types ZZRingElem, ZZMatrix, AbsSimpleNumField(Elem)
@@ -32,7 +32,7 @@ end
 #   d = -11:  w = (1 + sqrt(-11))/2,  w^2 = w - 3
 const RINGS = Dict(-2 => (0, 2), -7 => (1, 2), -11 => (1, 3))
 
-# The two characters χ of Γ (paper, Section 3.2): the trivial character and the determinant.
+# The two characters χ of Γ (paper, Section 4.2): the trivial character and the determinant.
 const CHARACTERS = ("trivial", "det")
 
 """
@@ -256,7 +256,7 @@ end
     spans_K_n(ring, vectors)
 
 Whether the stored vectors span K^n: the matrix over K with these vectors as columns has
-rank n.  A cell σ is well rounded if Min(σ) spans C^n (paper, Definition 3.2); for vectors in
+rank n.  A cell σ is well rounded if Min(σ) spans C^n (paper, Definition 4.4); for vectors in
 K^n this is the same as spanning K^n.
 """
 function spans_K_n(ring::QuadraticRing, vectors::ZZMatrix)

@@ -1,5 +1,5 @@
-# stars.jl -- paper, Section 4.3.7 "Completeness of R": condition (C3) of Proposition 3.7,
-# verified with Corollary 3.9 for every σ in the support of φ.
+# stars.jl -- paper, Section 5.5.7 "Completeness of R": condition (C3) of Proposition 5.1,
+# verified with Corollary 5.3 for every σ in the support of φ.
 #
 # In:  the forms A_1, A_2, ... of the certificate; for each σ its star, read line by line from a
 #      shard (star_files.jl): the set S0 of top-dimensional cells P = g (cell of A_j), then for
@@ -12,7 +12,7 @@
 """
     check_perfect_forms(cert)
 
-Section 4.3.7, before the three items: every form A_j of the certificate is perfect, with
+Section 5.5.7, before the three items: every form A_j of the certificate is perfect, with
 minimum 1 and Min(A_j) the listed vectors.  Failures are recorded with tag complete.
 """
 function check_perfect_forms(cert::Certificate)
@@ -25,7 +25,7 @@ function check_perfect_forms(cert::Certificate)
             fail!("complete", "perfect form A_$j (entry $(j-1) of perfect_forms): min_vectors: " *
                               "a vector is not the canonical one of +-v, or repeated")
         end
-        # As in Section 4.3.1 "Cells": A_j is positive definite and Min(A_j) = the listed vectors.
+        # As in Section 5.5.1 "Cells": A_j is positive definite and Min(A_j) = the listed vectors.
         reason = problem_with_form(cert.ring, form, min_vectors)
         if !isempty(reason)
             fail!("complete", "perfect form A_$j (entry $(j-1) of perfect_forms): $reason")
@@ -42,7 +42,7 @@ end
     min_vectors_of(cert, P)
 
 Min(P) for the top-dimensional cell P = g (cell of A_j): the vectors g m_l for the minimal
-vectors m_1, m_2, ... of A_j, one per row and in this order (paper, Section 3.1:
+vectors m_1, m_2, ... of A_j, one per row and in this order (paper, Section 4.1:
 Min(g τ) = g Min(τ)).  Row l is "position l" in Min(P).
 """
 min_vectors_of(cert::Certificate, P::TopCell) = apply(P.g, cert.perfect_forms[P.j][2])
@@ -82,8 +82,8 @@ end
 """
     check_facets_of_P(cert, σ, i, min_vectors_P, facets, entries, S0, failures)
 
-Section 4.3.7, second item, for P = P_i: every listed pair (P', g) satisfies the hypothesis
-of Corollary 3.9, and the listed facets of P that contain σ are exactly the computed
+Section 5.5.7, second item, for P = P_i: every listed pair (P', g) satisfies the hypothesis
+of Corollary 5.3, and the listed facets of P that contain σ are exactly the computed
 `facets`.  Returns the number of listed facets.
 """
 function check_facets_of_P(cert::Certificate, σ::Cell, i, min_vectors_P, facets, entries, S0,
@@ -120,7 +120,7 @@ end
 """
     check_faces_of_P(cert, σ, i, min_vectors_P, faces, entries, R_set, R_met, failures)
 
-Section 4.3.7, third item, for P = P_i: every listed (k+1)-face τ has a pair (ρ, h) with ρ
+Section 5.5.7, third item, for P = P_i: every listed (k+1)-face τ has a pair (ρ, h) with ρ
 in R and h ρ = τ, and the listed (k+1)-faces of P that contain σ are exactly the computed
 `faces`.  Adds each such ρ to R_met.  Returns the number of listed faces.
 """
@@ -156,7 +156,7 @@ end
 """
     check_star(cert, σ_id, S0_size, stream, R_set, R_met)
 
-The three items of Section 4.3.7 for the star of σ, whose lines are read from `stream` after
+The three items of Section 5.5.7 for the star of σ, whose lines are read from `stream` after
 its header.  Returns the failures of this star (record_star_failure!, star_files.jl).  Adds
 to R_met the ρ in R that are met as h^-1 τ.
 """
@@ -192,7 +192,7 @@ function check_star(cert::Certificate, σ_id, S0_size, stream::IO, R_set, R_met)
         P = S0[i+1]
         min_vectors_P = rows_up_to_sign(min_vectors_of(cert, P))
         # P = g (cell of A_j), and X -> g X g^* is linear with g q(m_l) g^* = q(g m_l) (paper,
-        # Section 3.1).  So the facets and faces of P that contain σ are, position by position,
+        # Section 4.1).  So the facets and faces of P that contain σ are, position by position,
         # those of the perfect cone of A_j that contain the q(m_l), l in positions_of_σ.
         positions_of_σ = positions_of_σ_in_S0[i+1]
         computed = facets_and_faces_containing_σ(cert, P.j, positions_of_σ, σ)

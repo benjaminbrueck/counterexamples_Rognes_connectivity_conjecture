@@ -1,6 +1,6 @@
 # Certificate files and star files
 
-A *certificate* is the file from which the checker (`README.md`) verifies a nonzero class in $H_k(V^\chi_\bullet)$: it contains the chain $z$, the map $\varphi$ and the set $\mathcal R$ of [BMP, Proposition 3.7 (certificates)], together with the auxiliary data that [BMP, Section 4.3 (The checker)] uses in each step. The star data for the completeness of $\mathcal R$ are in separate *star files*. This file says how the entries are written and what they mean; the mathematics and the notation are those of [BMP, Section 3]. The certificate is read in `src/read_certificate.jl`, the star files in `src/star_files.jl`; anything that does not have the form described here is rejected.
+A *certificate* is the file from which the checker (`README.md`) verifies a nonzero class in $H_k(V^\chi_\bullet)$: it contains the chain $z$, the map $\varphi$ and the set $\mathcal R$ of [BMP, Proposition 5.1 (certificates)], together with the auxiliary data that [BMP, Section 5.5 (The checker)] uses in each step. The star data for the completeness of $\mathcal R$ are in separate *star files*. This file says how the entries are written and what they mean; the mathematics and the notation are those of [BMP, Section 4 and Sections 5.1, 5.2]. The certificate is read in `src/read_certificate.jl`, the star files in `src/star_files.jl`; anything that does not have the form described here is rejected.
 
 Format names: certificate `gl-voronoi-cert/pub1`, star files `gl-voronoi-stars/pub1`.
 
@@ -49,14 +49,14 @@ Files are gzip-compressed if and only if their name ends in `.gz`. No JSON objec
 
 CELL = { "dim": INT,                  # dim σ
          "min_vectors": [VEC, ...],   # Min(σ), one vector of each pair ±v, no repetitions
-         "orientation": [INT, ...],   # positions in min_vectors of v_0, ..., v_dim (paper, 3.2)
-         "form": HERM,                # a form B with m(B) = 1 and Min(B) = Min(σ) (paper, Prop. 3.3)
-         "vanishing_witness": MAT,    # g in Γ_σ with ε_σ(g) ≠ χ(g), so [σ] = 0 (paper, Lemma 3.6)
+         "orientation": [INT, ...],   # positions in min_vectors of v_0, ..., v_dim (paper, 4.2)
+         "form": HERM,                # a form B with m(B) = 1 and Min(B) = Min(σ) (paper, Prop. 4.5)
+         "vanishing_witness": MAT,    # g in Γ_σ with ε_σ(g) ≠ χ(g), so [σ] = 0 (paper, Lemma 4.8)
          "stabiliser_order": INT,     # |Γ_σ|
          "facet_pairs": [ {"tau0": ID, "g": MAT}, ... ] }   # pairs (τ0, g) with g τ0 = τ a facet of σ
 ```
 
-Entries with value $0$ in `z` or `phi` are ignored. A facet pair names the cell $\tau_0$ and the matrix $g$, not the facet: the checker finds the facet $\tau$ of $\sigma$ with $g\,\mathrm{Min}(\tau_0)=\mathrm{Min}(\tau)$ [BMP, Section 4.3.3 (Boundaries)].
+Entries with value $0$ in `z` or `phi` are ignored. A facet pair names the cell $\tau_0$ and the matrix $g$, not the facet: the checker finds the facet $\tau$ of $\sigma$ with $g\,\mathrm{Min}(\tau_0)=\mathrm{Min}(\tau)$ [BMP, Section 5.5.3 (Boundaries)].
 
 Which cells carry which keys:
 
@@ -69,7 +69,7 @@ Which cells carry which keys:
 
 ## 3. Star files
 
-Condition (C3) is verified with [BMP, Corollary 3.9] for each $\sigma=\sigma_i$ [BMP, Section 4.3.7 (Completeness of $\mathcal R$)]. The data for one $\sigma$ are its *star*: the set $\mathcal S_0$, for each $P\in\mathcal S_0$ and each facet $F$ of $P$ containing $\sigma$ a pair $(P',g)$, and for each $(k+1)$-face $\tau$ of $P$ containing $\sigma$ a pair $(\rho,h)$. Every $\sigma_i$ has exactly one star, in one of the star files; several files allow parallel checking.
+Condition (C3) is verified with [BMP, Corollary 5.3] for each $\sigma=\sigma_i$ [BMP, Section 5.5.7 (Completeness of $\mathcal R$)]. The data for one $\sigma$ are its *star*: the set $\mathcal S_0$, for each $P\in\mathcal S_0$ and each facet $F$ of $P$ containing $\sigma$ a pair $(P',g)$, and for each $(k+1)$-face $\tau$ of $P$ containing $\sigma$ a pair $(\rho,h)$. Every $\sigma_i$ has exactly one star, in one of the star files; several files allow parallel checking.
 
 A top-dimensional cell is written as $(j,g)$: the cell $P=g\,P_j$, where $P_j$ is the perfect cone of the form in entry $j$ of `perfect_forms` (counted from 0; this is the form $A_{j+1}$), so $\mathrm{Min}(P)=g\,\mathrm{Min}(A_{j+1})$. If `perfect_forms[j].min_vectors` is $(m_0,m_1,\dots)$, *position* $l$ of $P$ is the vector $g\,m_l$; facets and faces of $P$ are written as lists of positions.
 
@@ -106,7 +106,7 @@ Two entries of `cells` of a certificate with $n=2$, $d=-7$, $\chi=\det$, checkab
 
 *The cells.* The nonzero norms in $\mathcal O(-7)$ are $1,2,4,\dots$, and only $\pm1$ have norm $1$. Hence the identity form of $\tau_0$ = `t0` has minimum $1$ and minimal vectors $\pm e_1,\pm e_2$. For the form $B=\begin{pmatrix}1&-1/2\\-1/2&1\end{pmatrix}$ of $\rho$ = `r0`, $B[v]=\lvert v_1-\tfrac12v_2\rvert^2+\tfrac34\lvert v_2\rvert^2$ has minimum $1$, attained exactly at $\pm e_1,\pm e_2,\pm(e_1+e_2)$. Both sets span $K^2$. Writing $q(v)=vv^\ast$ in the coordinates $(X_{11},X_{22},a,b)$ with $X_{12}=a+bw$ (those of `q_vector` in `src/arithmetic.jl`): $q(e_1)=(1,0,0,0)$, $q(e_2)=(0,1,0,0)$, $q(e_1+e_2)=(1,1,1,0)$, which are linearly independent; so $\tau_0$ is a well-rounded $1$-cell and $\rho$ a well-rounded $2$-cell, with the stored orientations.
 
-*The facet pairs of $\rho$.* For each pair $(\tau_0,g)$: the transported orientation $(ge_1,ge_2)$ of $\tau=g\tau_0$, its positions in `min_vectors` of $\rho$, the vector $v$ of $\rho$ outside $\tau$, the sign $s$ of the permutation taking $(q(e_1),q(e_2),q(e_1+e_2))$ to $(q(v),q(ge_1),q(ge_2))$ (transported versus induced orientation, [BMP, Section 3.2]), $\det g$, and the coefficient $c=\chi(g)\,s$ with $[\tau]=c\,[\tau_0]$.
+*The facet pairs of $\rho$.* For each pair $(\tau_0,g)$: the transported orientation $(ge_1,ge_2)$ of $\tau=g\tau_0$, its positions in `min_vectors` of $\rho$, the vector $v$ of $\rho$ outside $\tau$, the sign $s$ of the permutation taking $(q(e_1),q(e_2),q(e_1+e_2))$ to $(q(v),q(ge_1),q(ge_2))$ (transported versus induced orientation, [BMP, Section 4.2]), $\det g$, and the coefficient $c=\chi(g)\,s$ with $[\tau]=c\,[\tau_0]$.
 
 | $g$ | $(ge_1,ge_2)$ | positions | $v$ | $s$ | $\det g$ | $c$ |
 |---|---|---|---|---|---|---|
@@ -118,4 +118,4 @@ So $[\partial\rho]=(1-1-1)[\tau_0]=-[\tau_0]$ in $V^{\det}_1$ (for the trivial c
 
 ## References
 
-- [BMP] B. Brück, J. Miller, K. I. Piterman, *A counterexample to Rognes' connectivity conjecture*, in preparation. Statements are cited by number and title (numbering preliminary).
+- [BMP] B. Brück, J. Miller, K. I. Piterman, *Counterexamples to Rognes' connectivity conjecture*. Statements are cited by number and title.

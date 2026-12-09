@@ -3,7 +3,7 @@
 #
 # Each output is verified exactly here.  What is trusted is only that it is complete: that
 # polymake's list contains every facet, and that Hecke's list contains every vector v with
-# B[v] <= 1 (paper, end of Section 4.3 "The checker").  Everything else is checked: every
+# B[v] <= 1 (paper, end of Section 5.5 "The checker").  Everything else is checked: every
 # facet returned by polymake is a face of the right dimension, and every vector returned by
 # Hecke is evaluated by the caller (cells.jl).
 

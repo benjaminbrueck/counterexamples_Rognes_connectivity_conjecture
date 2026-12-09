@@ -6,7 +6,7 @@
 # Most tests here only validate the form of the input (tag input).  Two kinds decide mathematics:
 #   matrices of Γ have determinant ±1 (tag input, `read_group_element`), and the stored vectors,
 #   the dimension and the orientation of a cell are as in the paper's step "Cells",
-#   Section 4.3.1 (tag cells, marked in `read_cell`).
+#   Section 5.5.1 (tag cells, marked in `read_cell`).
 
 struct Fail <: Exception
     tag::String
@@ -203,7 +203,7 @@ end
     Cell
 
 A cell σ of the certificate with the data the certificate provides for it (paper,
-Section 4.3 "The checker").
+Section 5.5 "The checker").
 """
 struct Cell
     # the id of σ in the certificate
@@ -221,13 +221,13 @@ struct Cell
     # a form B with Min(B) = Min(σ), as an n x n matrix over K (verified in cells.jl)
     form::Matrix{AbsSimpleNumFieldElem}
     # optional: an element g of the stabiliser Γ_σ with ε_σ(g) != χ(g), so [σ] = 0
-    # (paper, Lemma 3.6); nothing if absent
+    # (paper, Lemma 4.8); nothing if absent
     vanishing_witness::Union{Nothing,GroupElement}
     # |Γ_σ|, given for the cells in the support of φ; 0 if absent
     stabiliser_order::Int
-    # the pairs (τ0 id, g) with g τ0 a facet of σ (paper, Section 4.3.3); nothing if absent
+    # the pairs (τ0 id, g) with g τ0 a facet of σ (paper, Section 5.5.3); nothing if absent
     facet_pairs::Union{Nothing,Vector{Tuple{String,GroupElement}}}
-    # whether Min(σ) spans K^n, that is, whether σ is well rounded (paper, Definition 3.2)
+    # whether Min(σ) spans K^n, that is, whether σ is well rounded (paper, Definition 4.4)
     is_well_rounded::Bool
 end
 
@@ -235,7 +235,7 @@ end
     Certificate
 
 The certificate: the cycle z, the map φ, the list R and the cells they refer to (paper,
-Sections 3.3 and 4.3), and the data for the completeness of R (Section 4.3.7).
+Sections 5.1 and 5.5), and the data for the completeness of R (Section 5.5.7).
 """
 struct Certificate
     # the rank n of Γ = GL_n(O)
@@ -333,7 +333,7 @@ function read_cell(ring::QuadraticRing, n, id, cell_json, cells_json)
         abort("input", "cell $id: dim must be an integer")
     end
 
-    # Mathematics, paper, Section 4.3.1 "Cells" (tag cells).
+    # Mathematics, paper, Section 5.5.1 "Cells" (tag cells).
     # 1. One vector of each pair ±v of Min(σ): nonzero, canonical, not repeated.
     vectors = [row_as_vector(min_vectors, i) for i in 1:nrows(min_vectors)]
     is_canonical = all(!iszero(v) && canonical_up_to_sign(v) == v for v in vectors)
@@ -343,7 +343,7 @@ function read_cell(ring::QuadraticRing, n, id, cell_json, cells_json)
                        "or repeated")
     end
     # 2. dim σ = rank of the q(v) - 1 is the claimed dimension, and the orientation
-    #    (v_0, ..., v_k) gives a basis q(v_0), ..., q(v_k) of R σ̂ (Section 3.2, "Orientations").
+    #    (v_0, ..., v_k) gives a basis q(v_0), ..., q(v_k) of R σ̂ (Section 4.2, "Orientations").
     q_min_vectors = q_vectors(ring, min_vectors)
     dimension = rank(q_min_vectors) - 1
     orientation_basis = q_min_vectors[orientation, :]
@@ -356,7 +356,7 @@ function read_cell(ring::QuadraticRing, n, id, cell_json, cells_json)
 
     # Form of the input: the form B (tested in cells.jl).
     form = read_form(ring, n, cell_json["form"], "cell $id: form")
-    # Mathematics: σ is well rounded iff Min(σ) spans K^n (paper, Definition 3.2).
+    # Mathematics: σ is well rounded iff Min(σ) spans K^n (paper, Definition 4.4).
     is_well_rounded = spans_K_n(ring, min_vectors)
     return Cell(id, min_vectors, q_min_vectors, dimension, orientation, orientation_basis,
                 form, vanishing_witness, stabiliser_order, facet_pairs, is_well_rounded)
@@ -504,7 +504,7 @@ function read_certificate(path)
                        "$(first(unreferenced, 5))")
     end
 
-    # The data for the completeness of R (paper, Section 4.3.7): both or neither.
+    # The data for the completeness of R (paper, Section 5.5.7): both or neither.
     has_forms = haskey(certificate_json, "perfect_forms")
     has_shards = haskey(certificate_json, "star_shards")
     if has_forms != has_shards

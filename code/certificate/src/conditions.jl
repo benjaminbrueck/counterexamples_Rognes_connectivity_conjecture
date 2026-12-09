@@ -1,13 +1,13 @@
-# conditions.jl -- paper, Sections 4.3.4 "The cycle condition (C1)", 4.3.5 "The map φ",
-# 4.3.6 "The cocycle condition (C2)" and 4.3.8 "The pairing (C4)" of Proposition 3.7.
+# conditions.jl -- paper, Sections 5.5.4 "The cycle condition (C1)", 5.5.5 "The map φ",
+# 5.5.6 "The cocycle condition (C2)" and 5.5.8 "The pairing (C4)" of Proposition 5.1.
 #
 # In:  the certificate; boundaries through facet pairs (boundaries.jl) and the search for
 #      equivalences (equivalence.jl).
 # Out: failures with the tag of the step (cycle, phi, cocycle, pairing) and the value φ(z).
-# Guaranteed, if no failure is recorded: (C1); φ is well defined (Section 3.3: the σ_i are
+# Guaranteed, if no failure is recorded: (C1); φ is well defined (Section 5.1: the σ_i are
 #   χ-orientable and pairwise inequivalent); (C2); (C4).  A value φ(τ) = 0 used in (C2) or (C4)
 #   is recorded there as an Obligation and proved in the same step by `prove_obligations`.
-# Cells with a vanishing witness have class 0 (Lemma 3.6) and are skipped in (C1), (C2), (C4).
+# Cells with a vanishing witness have class 0 (Lemma 4.8) and are skipped in (C1), (C2), (C4).
 
 """
     Obligation
@@ -23,13 +23,13 @@ struct Obligation
     min_vectors::ZZMatrix
 end
 
-# ---- Section 4.3.4 "The cycle condition (C1)" ---------------------------------------------------
+# ---- Section 5.5.4 "The cycle condition (C1)" ---------------------------------------------------
 
 """
     check_vanishing_witnesses(cert)
 
 For every cell σ with a vanishing witness g: g is in Γ_σ and ε_σ(g) ≠ χ(g), so [σ] = 0
-(Lemma 3.6).  Failures are recorded with tag cycle.
+(Lemma 4.8).  Failures are recorded with tag cycle.
 """
 function check_vanishing_witnesses(cert::Certificate)
     for σ in values(cert.cells)
@@ -90,7 +90,7 @@ function check_cycle(cert::Certificate)
     end
 end
 
-# ---- Section 4.3.5 "The map φ" ------------------------------------------------------------------
+# ---- Section 5.5.5 "The map φ" ------------------------------------------------------------------
 
 """
     check_φ_cells(cert)
@@ -114,7 +114,7 @@ end
     check_stabilisers_of_φ_cells(cert)
 
 For every σ_i in the support of φ: the whole stabiliser Γ_σ, found by the search of Section
-4.3.2, has the stated order, and ε_σ(g) = χ(g) on it (σ is χ-orientable).  Failures are
+5.5.2, has the stated order, and ε_σ(g) = χ(g) on it (σ is χ-orientable).  Failures are
 recorded with tag phi.
 """
 function check_stabilisers_of_φ_cells(cert::Certificate)
@@ -156,7 +156,7 @@ end
 """
     check_φ_cells_inequivalent(cert)
 
-The σ_i in the support of φ are pairwise not Γ-equivalent, by the search of Section 4.3.2.
+The σ_i in the support of φ are pairwise not Γ-equivalent, by the search of Section 5.5.2.
 Failures are recorded with tag phi.
 """
 function check_φ_cells_inequivalent(cert::Certificate)
@@ -175,7 +175,7 @@ function check_φ_cells_inequivalent(cert::Certificate)
     end
 end
 
-# ---- Section 4.3.6 "The cocycle condition (C2)" -------------------------------------------------
+# ---- Section 5.5.6 "The cocycle condition (C2)" -------------------------------------------------
 
 """
     check_cocycle(cert)
@@ -229,7 +229,7 @@ function check_cocycle(cert::Certificate)
     return obligations
 end
 
-# ---- Section 4.3.8 "The pairing (C4)" -----------------------------------------------------------
+# ---- Section 5.5.8 "The pairing (C4)" -----------------------------------------------------------
 
 """
     pairing_obligations(cert)
@@ -279,7 +279,7 @@ end
 
 Proves the obligations φ(τ) = 0 collected by `check_cocycle` (C2, tag cocycle) or by
 `pairing_obligations` (C4, tag pairing): τ is not Γ-equivalent to any σ_i in the support of φ,
-by the search of Section 4.3.2.  Each set Min(τ) is searched once; sets in `already_proved` are
+by the search of Section 5.5.2.  Each set Min(τ) is searched once; sets in `already_proved` are
 not searched again.  Returns `already_proved` together with the sets searched here.
 """
 function prove_obligations(cert::Certificate, obligations::Vector{Obligation}, tag,
