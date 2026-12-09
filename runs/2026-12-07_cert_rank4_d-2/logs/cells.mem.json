@@ -1,0 +1,14 @@
+{
+ "parent_hwm_gb": 0.2811851501464844,
+ "n_processes": 1,
+ "max_child_hwm_gb": 0.0,
+ "tree_rss_sum_max_gb": 0.280303955078125,
+ "top": [
+  {
+   "pid": 21103,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D8_dim3-6.json --restricted --jobs 1 --cert det 5 <PATH>",
+   "hwm_kb": 294844,
+   "sampled": true
+  }
+ ]
+}

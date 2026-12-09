@@ -1,0 +1,124 @@
+{
+ "select": {
+  "n": 5,
+  "chi": "det",
+  "contributing": {
+   "4": 10497,
+   "5": 138926,
+   "6": 927189
+  },
+  "dropped_noncontrib_rows": {
+   "d_5": [
+    62557,
+    3793
+   ],
+   "d_6": [
+    120743,
+    1778
+   ]
+  },
+  "restricted": {
+   "H": 14330,
+   "rank": 14046,
+   "core": [
+    7,
+    112379
+   ],
+   "core_resolved": true,
+   "zero_rows": 284,
+   "tested": 282,
+   "order": "support",
+   "supp_phi_raw": 10584,
+   "cost_phi_raw": 787058.33,
+   "seconds": 18.2,
+   "H_minus_forbidden": false
+  },
+  "step3": {
+   "local": {
+    "passes": 4,
+    "moves": 180,
+    "seconds": 0.9,
+    "supp_phi": 6447,
+    "cost_phi": 583257.33,
+    "star": {
+     "supp": 6447,
+     "wstar_total": 583257.33,
+     "wstar_max": 15503.0,
+     "n_wstar_ge_100": 1248,
+     "forbidden_in_supp": 0
+    }
+   },
+   "lp": [],
+   "moves_extra": 0,
+   "chosen": "local",
+   "supp_phi": 6447,
+   "cost_phi": 583257.33
+  },
+  "step4": {
+   "rank_d_n": 10231,
+   "free": 128695,
+   "free_detecting": 126738,
+   "supp_phiB": 126738,
+   "seconds": 6.5
+  },
+  "result": {
+   "supp_z": 32,
+   "supp_phi": 6447,
+   "cost_phi": 583257.33,
+   "star": {
+    "supp": 6447,
+    "wstar_total": 583257.33,
+    "wstar_max": 15503.0,
+    "n_wstar_ge_100": 1248,
+    "forbidden_in_supp": 0
+   },
+   "phi(z)": "-10",
+   "max_abs_z": "4",
+   "max_abs_phi": "9"
+  },
+  "seconds_total": 585.8,
+  "weights": {
+   "unit": false,
+   "power": 1.0,
+   "star_cap": null,
+   "forbidden": 0,
+   "kernel_order": "support",
+   "kernel_moves": false
+  },
+  "restrict": {
+   "plane_file": "plane_ranks.json",
+   "min_c": 3,
+   "H": 14330,
+   "bias": 1000.0,
+   "supp_phi_outside_H": 0
+  },
+  "peak_rss_gb_after_select": 1.56
+ },
+ "source": {
+  "file": "vor_N4_D11_dim3-6.json",
+  "sha256": "60a7a4a710c796ddaca205543576a5d5de67a0398fd4dc9c1a0e2e34a41d1a4f"
+ },
+ "verify": {
+  "rho_all": 179216,
+  "rho_contributing": 178223,
+  "cols_checked": 927189,
+  "dd_cols_checked": 927189,
+  "dropped_noncontrib": {
+   "d_5": [
+    62557,
+    3793
+   ],
+   "d_6": [
+    120743,
+    1778
+   ]
+  },
+  "z_noncontrib_rows": 0,
+  "phi(z)": "-10",
+  "supp_z": 32,
+  "supp_phi": 6447,
+  "seconds": 52.0,
+  "verdict": "d_n z = 0, phi o d_{n+1} = 0, phi(z) != 0, d_n d_{n+1} = 0 (exact)"
+ },
+ "peak_rss_gb": 1.56
+}

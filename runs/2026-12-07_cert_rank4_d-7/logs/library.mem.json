@@ -1,0 +1,32 @@
+{
+ "parent_hwm_gb": 0.0031585693359375,
+ "n_processes": 4,
+ "max_child_hwm_gb": 0.19643020629882812,
+ "tree_rss_sum_max_gb": 0.12725067138671875,
+ "top": [
+  {
+   "pid": 18254,
+   "cmd": "python3 perfect_library.py build 4 -7 <WORKDIR>/pc_build/pc_perfect_facets <WORKDIR>/lib/lib_N4_D7.j",
+   "hwm_kb": 205972,
+   "sampled": true
+  },
+  {
+   "pid": 18261,
+   "cmd": "<WORKDIR>/pc_build/pc_perfect_facets pf_N4_D7.nml ",
+   "hwm_kb": 165168,
+   "sampled": true
+  },
+  {
+   "pid": 18273,
+   "cmd": "python3 perfect_library.py check <WORKDIR>/lib/lib_N4_D7.json ",
+   "hwm_kb": 117960,
+   "sampled": true
+  },
+  {
+   "pid": 18252,
+   "cmd": "bash -c python3 perfect_library.py build 4 -7 '<WORKDIR>/pc_build/pc_perfect_facets' '<WORKDIR>/lib/",
+   "hwm_kb": 3312,
+   "sampled": true
+  }
+ ]
+}

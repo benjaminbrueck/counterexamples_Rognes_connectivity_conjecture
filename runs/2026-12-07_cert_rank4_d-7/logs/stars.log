@@ -1,0 +1,241 @@
+2026-12-07 10:52:39 library N=4 D=-7: 120 lines/|Stab| 5040/56 orbits/106300 facets, 34 lines/|Stab| 16/14 orbits/104 facets, 28 lines/|Stab| 14/7 orbits/31 facets, 56 lines/|Stab| 336/18 orbits/2064 facets, 28 lines/|Stab| 42/3 orbits/31 facets
+2026-12-07 10:52:43 library store: 5/5 classes, 7 MB, 3 s
+2026-12-07 10:52:43 library store .cert_N4_D7_det5_stars.library.bin: 5 classes, 7 MB, all classes round-trip, 3 s
+2026-12-07 10:52:43 certificate loaded (3095 cells)
+2026-12-07 10:52:43 shard plan: 16 shards for 199 stars (predictor exponents 2.2, 1.1); predicted vertices (relative units) per shard: max 5.94e+04, mean 4.922e+04, largest star 5.94e+04
+2026-12-07 10:52:43 0 shards complete, 16 to compute
+2026-12-07 10:52:44 rho index: 1976 cells in 1005 invariant groups, 1 s, lines file 0 MB
+2026-12-07 10:52:44 computing 16 shards heaviest first: [0, 1, 2, 3, 4, 5, 6, 7] ...
+10:54:14 star d5_938: 996 vertices, 18770 cofaces, 89.29s
+10:54:15 shard 0 written: cert_N4_D7_det5_stars.stars-0000.json.gz, 1 stars, 996 vertices (predicted 59396.397), 89.5s, peak RSS 129 MB
+2026-12-07 10:54:15 [round 1] shard 0 done (1/16 this round, 90s elapsed, 0 deferred, 0 failed)
+10:54:20 star d5_939: 996 vertices, 18770 cofaces, 94.98s
+10:54:20 shard 1 written: cert_N4_D7_det5_stars.stars-0001.json.gz, 1 stars, 996 vertices (predicted 59396.397), 95.2s, peak RSS 130 MB
+2026-12-07 10:54:20 [round 1] shard 1 done (2/16 this round, 95s elapsed, 0 deferred, 0 failed)
+10:54:50 star d5_226: 340 vertices, 6583 cofaces, 29.45s
+10:55:19 star d5_286: 321 vertices, 5542 cofaces, 29.23s
+10:55:42 star d5_1007: 1026 vertices, 19047 cofaces, 87.37s
+10:55:42 star d5_778: 266 vertices, 4268 cofaces, 23.07s
+10:55:42 shard 2 written: cert_N4_D7_det5_stars.stars-0002.json.gz, 1 stars, 1026 vertices (predicted 49007.94), 87.6s, peak RSS 143 MB
+2026-12-07 10:55:42 [round 1] shard 2 done (3/16 this round, 177s elapsed, 0 deferred, 0 failed)
+10:55:56 star d5_1121: 125 vertices, 2307 cofaces, 13.44s
+10:56:05 star d5_1093: 103 vertices, 1773 cofaces, 9.16s
+10:56:11 star d5_528: 53 vertices, 943 cofaces, 6.48s
+10:56:13 star d5_685: 315 vertices, 6344 cofaces, 30.4s
+10:56:19 star d5_1072: 49 vertices, 842 cofaces, 7.82s
+10:56:23 star d5_1078: 26 vertices, 368 cofaces, 4.19s
+10:56:28 star d5_124: 33 vertices, 422 cofaces, 4.42s
+10:56:30 star d5_453: 27 vertices, 330 cofaces, 2.45s
+10:56:33 star d5_1061: 20 vertices, 318 cofaces, 2.69s
+10:56:35 star d5_114: 23 vertices, 267 cofaces, 2.08s
+10:56:37 star d5_1090: 19 vertices, 217 cofaces, 2.16s
+10:56:39 star d5_1058: 14 vertices, 165 cofaces, 1.9s
+10:56:40 star d5_754: 10 vertices, 110 cofaces, 0.9s
+10:56:40 shard 3 written: cert_N4_D7_det5_stars.stars-0003.json.gz, 15 stars, 1429 vertices (predicted 47681.812), 139.7s, peak RSS 154 MB
+2026-12-07 10:56:40 [round 1] shard 3 done (4/16 this round, 235s elapsed, 0 deferred, 0 failed)
+10:57:00 star d5_450: 492 vertices, 8675 cofaces, 47.06s
+10:57:23 star d5_1127: 211 vertices, 3818 cofaces, 22.97s
+10:57:28 star d5_526: 509 vertices, 9338 cofaces, 47.89s
+10:57:47 star d5_1114: 188 vertices, 3519 cofaces, 24.0s
+10:58:00 star d5_1134: 244 vertices, 5138 cofaces, 32.17s
+10:58:05 star d5_1126: 138 vertices, 2574 cofaces, 18.07s
+10:58:16 star d5_945: 131 vertices, 2146 cofaces, 10.57s
+10:58:24 star d5_1091: 74 vertices, 1167 cofaces, 8.13s
+10:58:24 star d5_1141: 216 vertices, 4369 cofaces, 23.91s
+10:58:30 star d5_154: 51 vertices, 873 cofaces, 6.16s
+10:58:34 star d5_581: 36 vertices, 472 cofaces, 3.58s
+10:58:36 star d5_370: 28 vertices, 342 cofaces, 2.56s
+10:58:39 star d5_671: 28 vertices, 356 cofaces, 2.58s
+10:58:41 star d5_1066: 16 vertices, 250 cofaces, 2.36s
+10:58:43 star d5_20: 21 vertices, 237 cofaces, 2.41s
+10:58:44 star d5_197: 190 vertices, 3393 cofaces, 19.81s
+10:58:45 star d5_567: 15 vertices, 166 cofaces, 1.66s
+10:58:47 star d5_1057: 14 vertices, 165 cofaces, 1.79s
+10:58:48 star d5_753: 10 vertices, 110 cofaces, 0.98s
+10:58:48 shard 4 written: cert_N4_D7_det5_stars.stars-0004.json.gz, 16 stars, 1768 vertices (predicted 47680.397), 185.7s, peak RSS 166 MB
+2026-12-07 10:58:48 [round 1] shard 4 done (5/16 this round, 363s elapsed, 0 deferred, 0 failed)
+10:58:59 star d5_1109: 100 vertices, 2021 cofaces, 15.28s
+10:59:08 star d5_254: 83 vertices, 1258 cofaces, 8.83s
+10:59:14 star d5_153: 51 vertices, 873 cofaces, 5.44s
+10:59:17 star d5_1135: 211 vertices, 4767 cofaces, 28.52s
+10:59:17 star d5_580: 36 vertices, 472 cofaces, 3.05s
+10:59:20 star d5_300: 27 vertices, 331 cofaces, 3.06s
+10:59:23 star d5_615: 22 vertices, 306 cofaces, 2.92s
+10:59:25 star d5_173: 24 vertices, 284 cofaces, 2.24s
+10:59:27 star d5_115: 23 vertices, 267 cofaces, 2.01s
+10:59:28 star d5_1075: 14 vertices, 194 cofaces, 1.49s
+10:59:30 star d5_1056: 14 vertices, 165 cofaces, 1.47s
+10:59:32 star d5_1111: 9 vertices, 105 cofaces, 1.74s
+10:59:32 shard 5 written: cert_N4_D7_det5_stars.stars-0005.json.gz, 15 stars, 1562 vertices (predicted 47680.099), 171.7s, peak RSS 177 MB
+2026-12-07 10:59:32 [round 1] shard 5 done (6/16 this round, 407s elapsed, 0 deferred, 0 failed)
+10:59:53 star d5_283: 404 vertices, 7543 cofaces, 36.57s
+11:00:14 star d5_1128: 211 vertices, 3818 cofaces, 20.88s
+11:00:27 star d5_1108: 114 vertices, 2368 cofaces, 13.01s
+11:00:36 star d5_1083: 102 vertices, 1807 cofaces, 8.96s
+11:00:44 star d5_1088: 82 vertices, 1295 cofaces, 7.74s
+11:00:52 star d5_1082: 71 vertices, 1285 cofaces, 8.13s
+11:00:52 star d5_868: 877 vertices, 15640 cofaces, 80.32s
+11:00:56 star d5_8: 42 vertices, 668 cofaces, 4.38s
+11:01:02 star d5_9: 42 vertices, 668 cofaces, 5.3s
+11:01:05 star d5_372: 31 vertices, 384 cofaces, 3.3s
+11:01:08 star d5_1137: 21 vertices, 317 cofaces, 2.56s
+11:01:10 star d5_724: 23 vertices, 296 cofaces, 2.51s
+11:01:13 star d5_1068: 21 vertices, 254 cofaces, 2.95s
+11:01:15 star d5_21: 21 vertices, 237 cofaces, 2.31s
+11:01:17 star d5_1087: 19 vertices, 234 cofaces, 1.66s
+11:01:18 star d5_1110: 9 vertices, 105 cofaces, 1.1s
+11:01:18 shard 6 written: cert_N4_D7_det5_stars.stars-0006.json.gz, 16 stars, 1424 vertices (predicted 47676.945), 150.2s, peak RSS 184 MB
+2026-12-07 11:01:18 [round 1] shard 6 done (7/16 this round, 513s elapsed, 0 deferred, 0 failed)
+11:01:32 star d5_1145: 335 vertices, 6636 cofaces, 39.5s
+11:01:53 star d5_196: 190 vertices, 3393 cofaces, 20.89s
+11:02:08 star d5_1123: 125 vertices, 2307 cofaces, 15.53s
+11:02:22 star d5_946: 131 vertices, 2146 cofaces, 13.72s
+11:02:29 star d5_1129: 91 vertices, 1406 cofaces, 6.6s
+11:02:35 star d5_735: 769 vertices, 14511 cofaces, 76.63s
+11:02:38 star d5_387: 88 vertices, 1270 cofaces, 9.38s
+11:02:42 star d5_132: 36 vertices, 544 cofaces, 4.04s
+11:02:45 star d5_123: 35 vertices, 440 cofaces, 3.13s
+11:02:47 star d5_1143: 21 vertices, 327 cofaces, 1.46s
+11:02:50 star d5_1060: 20 vertices, 318 cofaces, 3.11s
+11:02:52 star d5_113: 14 vertices, 209 cofaces, 1.7s
+11:02:54 star d5_1074: 14 vertices, 194 cofaces, 1.96s
+11:02:55 star d5_18: 9 vertices, 158 cofaces, 1.45s
+11:02:56 star d5_1013: 7 vertices, 83 cofaces, 1.13s
+11:02:56 shard 7 written: cert_N4_D7_det5_stars.stars-0007.json.gz, 15 stars, 1993 vertices (predicted 47675.336), 204.3s, peak RSS 190 MB
+2026-12-07 11:02:56 [round 1] shard 7 done (8/16 this round, 611s elapsed, 0 deferred, 0 failed)
+11:02:59 star d5_398: 229 vertices, 3970 cofaces, 23.58s
+11:03:19 star d5_1115: 188 vertices, 3519 cofaces, 19.97s
+11:03:32 star d5_1139: 341 vertices, 7008 cofaces, 36.11s
+11:03:34 star d5_1018: 166 vertices, 2752 cofaces, 15.5s
+11:03:46 star d5_891: 133 vertices, 2261 cofaces, 12.08s
+11:03:52 star d5_386: 88 vertices, 1270 cofaces, 5.89s
+11:03:56 star d5_1112: 40 vertices, 649 cofaces, 3.44s
+11:04:02 star d5_1148: 35 vertices, 545 cofaces, 5.93s
+11:04:05 star d5_1077: 30 vertices, 402 cofaces, 3.34s
+11:04:05 star d5_1140: 341 vertices, 7008 cofaces, 32.92s
+11:04:07 star d5_1138: 21 vertices, 317 cofaces, 2.24s
+11:04:10 star d5_1063: 17 vertices, 278 cofaces, 2.29s
+11:04:12 star d5_1069: 21 vertices, 254 cofaces, 2.55s
+11:04:14 star d5_312: 23 vertices, 267 cofaces, 2.23s
+11:04:15 star d5_272: 13 vertices, 148 cofaces, 0.94s
+11:04:16 star d5_1012: 7 vertices, 83 cofaces, 0.66s
+11:04:16 shard 8 written: cert_N4_D7_det5_stars.stars-0008.json.gz, 15 stars, 1780 vertices (predicted 47674.976), 177.6s, peak RSS 205 MB
+2026-12-07 11:04:16 [round 1] shard 8 done (9/16 this round, 691s elapsed, 0 deferred, 0 failed)
+11:04:32 star d5_1132: 310 vertices, 5558 cofaces, 26.94s
+11:04:59 star d5_779: 266 vertices, 4268 cofaces, 26.49s
+11:05:04 star d5_482: 530 vertices, 10050 cofaces, 47.94s
+11:05:10 star d5_1107: 100 vertices, 2021 cofaces, 11.2s
+11:05:18 star d5_1085: 73 vertices, 1261 cofaces, 7.7s
+11:05:28 star d5_1009: 110 vertices, 1603 cofaces, 9.87s
+11:05:31 star d5_1136: 244 vertices, 5138 cofaces, 27.03s
+11:05:35 star d5_78: 69 vertices, 1055 cofaces, 6.79s
+11:05:38 star d5_375: 30 vertices, 458 cofaces, 3.43s
+11:05:40 star d5_470: 24 vertices, 322 cofaces, 2.18s
+11:05:42 star d5_703: 20 vertices, 290 cofaces, 1.59s
+11:05:45 star d5_3: 23 vertices, 369 cofaces, 2.81s
+11:05:47 star d5_1064: 15 vertices, 221 cofaces, 1.97s
+11:05:47 star d5_323: 188 vertices, 3044 cofaces, 15.6s
+11:05:49 star d5_781: 20 vertices, 227 cofaces, 1.95s
+11:05:52 star d5_65: 8 vertices, 116 cofaces, 3.01s
+11:05:53 star d5_66: 8 vertices, 116 cofaces, 1.12s
+11:05:53 shard 9 written: cert_N4_D7_det5_stars.stars-0009.json.gz, 16 stars, 1758 vertices (predicted 47674.053), 176.5s, peak RSS 212 MB
+2026-12-07 11:05:53 [round 1] shard 9 done (10/16 this round, 788s elapsed, 0 deferred, 0 failed)
+11:05:55 star d5_1086: 102 vertices, 1807 cofaces, 8.35s
+11:06:03 star d5_1070: 66 vertices, 1175 cofaces, 7.76s
+11:06:10 star d5_1081: 71 vertices, 1285 cofaces, 7.23s
+11:06:14 star d5_1113: 40 vertices, 649 cofaces, 3.32s
+11:06:16 star d5_824: 27 vertices, 421 cofaces, 2.39s
+11:06:18 star d5_1096: 31 vertices, 427 cofaces, 2.26s
+11:06:21 star d5_287: 34 vertices, 410 cofaces, 2.87s
+11:06:23 star d5_1062: 17 vertices, 278 cofaces, 2.01s
+11:06:25 star d5_69: 17 vertices, 269 cofaces, 1.74s
+11:06:26 star d5_1001: 18 vertices, 207 cofaces, 1.6s
+11:06:28 star d5_948: 10 vertices, 141 cofaces, 1.13s
+11:06:28 star d5_880: 7 vertices, 80 cofaces, 0.49s
+11:06:28 shard 10 written: cert_N4_D7_det5_stars.stars-0010.json.gz, 15 stars, 1402 vertices (predicted 47669.957), 132.0s, peak RSS 213 MB
+2026-12-07 11:06:28 [round 1] shard 10 done (11/16 this round, 823s elapsed, 0 deferred, 0 failed)
+11:06:41 star d5_852: 664 vertices, 11774 cofaces, 47.79s
+11:06:48 star d5_1073: 66 vertices, 1175 cofaces, 7.09s
+11:06:54 star d5_340: 68 vertices, 1108 cofaces, 5.79s
+11:06:57 star d5_232: 46 vertices, 714 cofaces, 3.12s
+11:07:00 star d5_701: 41 vertices, 558 cofaces, 3.56s
+11:07:04 star d5_1076: 30 vertices, 402 cofaces, 3.32s
+11:07:05 star d5_525: 509 vertices, 9338 cofaces, 36.44s
+11:07:06 star d5_371: 28 vertices, 342 cofaces, 2.15s
+11:07:09 star d5_672: 28 vertices, 356 cofaces, 3.11s
+11:07:11 star d5_1067: 16 vertices, 250 cofaces, 1.81s
+11:07:13 star d5_1000: 18 vertices, 207 cofaces, 1.83s
+11:07:14 star d5_947: 10 vertices, 141 cofaces, 1.18s
+11:07:15 star d5_879: 7 vertices, 80 cofaces, 0.65s
+11:07:15 shard 11 written: cert_N4_D7_det5_stars.stars-0011.json.gz, 12 stars, 1022 vertices (predicted 47669.189), 81.6s, peak RSS 219 MB
+2026-12-07 11:07:15 [round 1] shard 11 done (12/16 this round, 870s elapsed, 0 deferred, 0 failed)
+11:07:38 star d5_284: 404 vertices, 7543 cofaces, 33.05s
+11:08:01 star d5_1142: 216 vertices, 4369 cofaces, 22.61s
+11:08:11 star d5_141: 152 vertices, 2683 cofaces, 10.68s
+11:08:17 star d5_736: 769 vertices, 14511 cofaces, 62.28s
+11:08:22 star d5_890: 133 vertices, 2261 cofaces, 10.53s
+11:08:27 star d5_1092: 74 vertices, 1167 cofaces, 5.14s
+11:08:33 star d5_1147: 66 vertices, 1070 cofaces, 6.12s
+11:08:35 star d5_349: 32 vertices, 432 cofaces, 2.28s
+11:08:38 star d5_579: 31 vertices, 393 cofaces, 2.72s
+11:08:41 star d5_614: 22 vertices, 306 cofaces, 2.64s
+11:08:43 star d5_285: 321 vertices, 5542 cofaces, 26.18s
+11:08:44 star d5_826: 27 vertices, 324 cofaces, 2.76s
+11:08:45 star d5_0: 15 vertices, 221 cofaces, 1.87s
+11:08:48 star d5_1089: 19 vertices, 217 cofaces, 2.06s
+11:08:49 star d5_273: 13 vertices, 148 cofaces, 1.18s
+11:08:49 star d5_805: 7 vertices, 73 cofaces, 0.69s
+11:08:49 shard 12 written: cert_N4_D7_det5_stars.stars-0012.json.gz, 15 stars, 1720 vertices (predicted 47661.955), 141.1s, peak RSS 216 MB
+2026-12-07 11:08:49 [round 1] shard 12 done (13/16 this round, 964s elapsed, 0 deferred, 0 failed)
+11:09:03 star d5_760: 227 vertices, 3951 cofaces, 19.78s
+11:09:13 star d5_1133: 211 vertices, 4767 cofaces, 23.43s
+11:09:18 star d5_1124: 153 vertices, 2842 cofaces, 14.73s
+11:09:29 star d5_610: 131 vertices, 1974 cofaces, 11.46s
+11:09:34 star d5_527: 53 vertices, 943 cofaces, 4.87s
+11:09:40 star d5_1071: 49 vertices, 842 cofaces, 5.49s
+11:09:43 star d5_131: 36 vertices, 544 cofaces, 3.61s
+11:09:46 star d5_578: 31 vertices, 393 cofaces, 2.25s
+11:09:48 star d5_452: 27 vertices, 330 cofaces, 1.97s
+11:09:50 star d5_408: 24 vertices, 297 cofaces, 2.61s
+11:09:52 star d5_112: 14 vertices, 209 cofaces, 1.27s
+11:09:53 star d5_966: 10 vertices, 148 cofaces, 0.99s
+11:09:54 star d5_57: 14 vertices, 165 cofaces, 1.35s
+11:09:55 star d5_804: 7 vertices, 73 cofaces, 0.7s
+11:09:55 star d5_451: 492 vertices, 8675 cofaces, 41.61s
+11:09:55 shard 13 written: cert_N4_D7_det5_stars.stars-0013.json.gz, 15 stars, 1866 vertices (predicted 47661.687), 160.0s, peak RSS 219 MB
+2026-12-07 11:09:55 [round 1] shard 13 done (14/16 this round, 1030s elapsed, 0 deferred, 0 failed)
+11:10:11 star d5_397: 229 vertices, 3970 cofaces, 16.22s
+11:10:19 star d5_227: 340 vertices, 6583 cofaces, 24.32s
+11:10:29 star d5_759: 227 vertices, 3951 cofaces, 17.95s
+11:10:39 star d5_1125: 205 vertices, 4107 cofaces, 19.73s
+11:10:43 star d5_142: 152 vertices, 2683 cofaces, 13.96s
+11:10:49 star d5_1084: 73 vertices, 1261 cofaces, 6.07s
+11:10:51 star d5_1106: 114 vertices, 2368 cofaces, 12.16s
+11:10:58 star d5_1008: 110 vertices, 1603 cofaces, 8.6s
+11:11:03 star d5_1146: 66 vertices, 1070 cofaces, 5.65s
+11:11:04 star d5_1122: 153 vertices, 2842 cofaces, 12.6s
+11:11:07 star d5_374: 25 vertices, 373 cofaces, 3.34s
+11:11:09 star d5_471: 24 vertices, 322 cofaces, 1.85s
+11:11:11 star d5_1144: 21 vertices, 327 cofaces, 2.08s
+11:11:13 star d5_827: 27 vertices, 324 cofaces, 2.89s
+11:11:16 star d5_609: 131 vertices, 1974 cofaces, 12.0s
+11:11:16 star d5_1065: 15 vertices, 221 cofaces, 2.28s
+11:11:17 star d5_965: 10 vertices, 148 cofaces, 1.32s
+11:11:19 star d5_56: 14 vertices, 165 cofaces, 1.46s
+11:11:19 star d5_279: 7 vertices, 80 cofaces, 0.47s
+11:11:19 shard 14 written: cert_N4_D7_det5_stars.stars-0014.json.gz, 16 stars, 1703 vertices (predicted 47661.549), 149.6s, peak RSS 221 MB
+2026-12-07 11:11:19 [round 1] shard 14 done (15/16 this round, 1114s elapsed, 0 deferred, 0 failed)
+11:11:20 star d5_954: 68 vertices, 1075 cofaces, 4.5s
+11:11:26 star d5_77: 69 vertices, 1055 cofaces, 5.44s
+11:11:28 star d5_825: 27 vertices, 421 cofaces, 2.12s
+11:11:30 star d5_1097: 31 vertices, 427 cofaces, 2.21s
+11:11:33 star d5_288: 34 vertices, 410 cofaces, 2.61s
+11:11:35 star d5_2: 23 vertices, 369 cofaces, 1.91s
+11:11:36 star d5_1: 15 vertices, 221 cofaces, 1.4s
+11:11:38 star d5_780: 20 vertices, 227 cofaces, 1.65s
+11:11:39 star d5_1059: 14 vertices, 165 cofaces, 1.11s
+11:11:39 star d5_278: 7 vertices, 80 cofaces, 0.5s
+11:11:39 shard 15 written: cert_N4_D7_det5_stars.stars-0015.json.gz, 15 stars, 1251 vertices (predicted 47661.203), 104.5s, peak RSS 222 MB
+2026-12-07 11:11:39 [round 1] shard 15 done (16/16 this round, 1134s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:11:41 wrote <WORKDIR>/cert/cert_N4_D7_det5_stars.json.gz and 16 shards: 199 stars, unmatched cofaces 0, 1146.1s (this invocation)
+2026-12-07 11:11:41 FINAL: DONE (exit code 0, 1146 s)

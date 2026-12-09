@@ -19,7 +19,7 @@ Shard plan (plan_shards; depends only on CERT_IN, --ids/--sample, --shards, --pr
 timing of the computation).  Every star gets a predicted number of vertices v = w^b1 / |Stab sigma|^b2 (up to a
 factor; w = star weight, read from CERT_IN producer.star_weights written by export_cells.py, 1 if absent;
 |Stab sigma| = 'stab_order' of the cell; exponents b1, b2: --pred-exponents, default 1.79,1.08 for D=-8 and 2.2,1.1
-otherwise, the log-log fits of runs/2026-11-19_stars_cost).  The stars are distributed greedily, heaviest first, over
+otherwise, log-log fits of measured star costs).  The stars are distributed greedily, heaviest first, over
 P shards (--shards P, default min(#stars, 256); --shard-size K means P = ceil(#stars / K)) so that the predicted
 vertex sums are about equal; a star whose prediction reaches the average shard load is alone in its shard.  Shards
 are numbered by decreasing predicted load and computed in that order (heaviest first), within a shard the stars are in
@@ -1057,7 +1057,7 @@ def stats_from_shard(F, classes, path, ids, cells):
 
 
 # ------------------------------------------------------------------ shard plan
-PRED_EXPONENTS = {-8: (1.79, 1.08)}   # (b1, b2) of log v = a + b1 log w - b2 log|Stab|, runs/2026-11-19_stars_cost
+PRED_EXPONENTS = {-8: (1.79, 1.08)}   # (b1, b2) of log v = a + b1 log w - b2 log|Stab|, fitted to measured star costs
 PRED_EXPONENTS_DEFAULT = (2.2, 1.1)
 
 
@@ -1322,7 +1322,7 @@ def run_shards(tasks, jobs, lib_path, buckets, lines_path, tasks_per_worker, mem
     max(1, jobs // 2) workers and bound retry_mem_gb (default 2 * mem_gb; 0 = none if mem_gb = 0).  Shards still
     unfinished are reported in the returned failures (resume with a larger bound)."""
     by_k = {t[0]: t for t in tasks}
-    if jobs <= 1 and not mem_gb:   # in-process, as before
+    if jobs <= 1 and not mem_gb:   # in-process
         _worker_init(lib_path, buckets, lines_path, store_path)
         _W['clear_per_shard'] = True
         done, failed = {}, {}

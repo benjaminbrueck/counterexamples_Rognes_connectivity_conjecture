@@ -1,0 +1,21 @@
+2026-12-08 12:02:45 restricted export: N=4 D=-11 chi=det n=5 jobs=64 json=<WORKDIR>/pipe/vor_N4_D11_dim3-6.json selection=<WORKDIR>/sel/sel_N4_D11_det5.json |z|=32 |phi|=6447 iso_limit=8
+2026-12-08 12:04:12 streamed {3: 351, 4: 10987, 5: 140553, 6: 48109}, rho candidates 14756 [87s]
+2026-12-08 12:04:17 streamed {3: 351, 4: 10987, 5: 140553, 6: 248109}, rho candidates 60043 [92s]
+2026-12-08 12:04:20 streamed {3: 351, 4: 10987, 5: 140553, 6: 448109}, rho candidates 95693 [95s]
+2026-12-08 12:04:23 streamed {3: 351, 4: 10987, 5: 140553, 6: 648109}, rho candidates 126881 [98s]
+2026-12-08 12:04:28 streamed {3: 351, 4: 10987, 5: 140553, 6: 848109}, rho candidates 155291 [103s]
+2026-12-08 12:04:30 streamed {3: 351, 4: 10987, 5: 140553, 6: 932254} in 105s; lower cells built (10987, 140553); rho candidates (REF_JSON faces meet supp phi) 179216; peak RSS 3.08 GB
+2026-12-08 12:04:30 inv_index built [105s]
+2026-12-08 12:04:30 stage A: 3585 chunks, 0 already done, 3585 to do, jobs=64
+2026-12-08 12:04:37 stage A: 1/3585 chunks, 7s elapsed, ETA 25376s, worker cpu 3s
+2026-12-08 12:05:38 stage A: 1774/3585 chunks, 68s elapsed, ETA 70s, worker cpu 3803s
+2026-12-08 12:06:39 stage A: 3455/3585 chunks, 129s elapsed, ETA 5s, worker cpu 7668s
+2026-12-08 12:06:54 stage A: 3585/3585 chunks, 144s elapsed, ETA 0s, worker cpu 8099s
+2026-12-08 12:07:08 stage A collected: cells 179248, facets {'rep': 1296234, 'nonWR': 33}, per-facet producer coefficients compared 2378701; self-check B pairs (this re-run, REF_JSON) {'triv': [1109258, 1109258], 'det': [1248987, 1248987]}
+12:07:09 cert: selection sel_N4_D11_det5.json checked against the recomputed coefficients: d_5 z = 0, phi o d_6 = 0 on 178223 chi-orientable cells, phi(z) = -10
+2026-12-08 12:07:09 stage B: 134158 cells (supp phi and facet representatives outside supp z), 2684 chunks
+2026-12-08 12:07:09 stage B: 2684 chunks, 0 already done, 2684 to do, jobs=64
+2026-12-08 12:07:12 stage B: 1/2684 chunks, 3s elapsed, ETA 7070s, worker cpu 0s
+2026-12-08 12:07:22 stage B: 2684/2684 chunks, 13s elapsed, ETA 0s, worker cpu 565s
+2026-12-08 12:07:59 wrote <WORKDIR>/cert/cert_N4_D11_det5.json.gz (79170190 bytes); {'cells_per_dim': {'4': 76, '5': 134114, '6': 179216}, 'cells': 313406, 'supp_z': 32, 'supp_phi': 6447, 'rho': 179216, 'phi_z': '-10', 'facets_checked': {'rep': 1296234, 'nonWR': 33}, 'producer_coefficients_compared': 2378701, 'selfcheckB_pairs': {'triv': [1109258, 1109258], 'det': [1248987, 1248987]}, 'cert_bytes': 79170190, 'cert_uncompressed_sha256': 'acd0077617a4350b8060f1e2fb56ada0aee2df88377fa80ad345e63f1255e399', 'seconds': 314, 'peak_rss_parent_gb': 3.317976, 'peak_rss_children_gb': 3.292264, 'jobs': 64}
+2026-12-08 12:07:59 FINAL: restricted export done, all self-checks passed

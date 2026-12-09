@@ -1,0 +1,26 @@
+{
+ "parent_hwm_gb": 0.00232696533203125,
+ "n_processes": 3,
+ "max_child_hwm_gb": 0.09527587890625,
+ "tree_rss_sum_max_gb": 0.09357833862304688,
+ "top": [
+  {
+   "pid": 19061,
+   "cmd": "python3 sparse_cert.py <WORKDIR>/pipe/vor_N4_D7_dim3-6.json -7 5 --plane-ranks <WORKDIR>/sel/plane_r",
+   "hwm_kb": 99904,
+   "sampled": true
+  },
+  {
+   "pid": 19079,
+   "cmd": "python3 sparse_cert.py --verify-selection <WORKDIR>/pipe/vor_N4_D7_dim3-6.json <WORKDIR>/sel/sel_N4_",
+   "hwm_kb": 29240,
+   "sampled": true
+  },
+  {
+   "pid": 19059,
+   "cmd": "bash run.sh <REPO_ROOT> <WORKDIR> ",
+   "hwm_kb": 2440,
+   "sampled": true
+  }
+ ]
+}

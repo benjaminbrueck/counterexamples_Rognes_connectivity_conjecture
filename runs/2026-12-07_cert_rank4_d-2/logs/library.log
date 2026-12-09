@@ -1,0 +1,86 @@
+driver: 160.1s, 39 classes
+class 0: 120 lines, |Stab| 3840 [26.0s], 347 facet orbits
+class 0: 347 facet orbits, 626460 facets
+class 2: 40 lines, |Stab| 8 [0.0s], 225 facet orbits
+class 2: 225 facet orbits, 875 facets
+class 1: 60 lines, |Stab| 144 [0.3s], 96 facet orbits
+class 1: 96 facet orbits, 6299 facets
+class 6: 26 lines, |Stab| 2 [0.0s], 125 facet orbits
+class 6: 125 facet orbits, 125 facets
+class 7: 31 lines, |Stab| 12 [0.0s], 69 facet orbits
+class 7: 69 facet orbits, 406 facets
+class 3: 56 lines, |Stab| 512 [1.6s], 52 facet orbits
+class 3: 52 facet orbits, 11272 facets
+class 8: 30 lines, |Stab| 10 [0.0s], 57 facet orbits
+class 8: 57 facet orbits, 269 facets
+class 4: 23 lines, |Stab| 2 [0.0s], 46 facet orbits
+class 4: 46 facet orbits, 46 facets
+class 5: 23 lines, |Stab| 2 [0.0s], 46 facet orbits
+class 5: 46 facet orbits, 46 facets
+class 14: 22 lines, |Stab| 2 [0.0s], 46 facet orbits
+class 14: 46 facet orbits, 46 facets
+class 29: 22 lines, |Stab| 2 [0.0s], 40 facet orbits
+class 29: 40 facet orbits, 40 facets
+class 23: 20 lines, |Stab| 2 [0.0s], 40 facet orbits
+class 23: 40 facet orbits, 40 facets
+class 31: 21 lines, |Stab| 2 [0.0s], 31 facet orbits
+class 31: 31 facet orbits, 31 facets
+class 35: 28 lines, |Stab| 4 [0.0s], 21 facet orbits
+class 35: 21 facet orbits, 36 facets
+class 33: 22 lines, |Stab| 2 [0.0s], 27 facet orbits
+class 33: 27 facet orbits, 27 facets
+class 30: 28 lines, |Stab| 24 [0.0s], 22 facet orbits
+class 30: 22 facet orbits, 197 facets
+class 15: 20 lines, |Stab| 2 [0.0s], 26 facet orbits
+class 15: 26 facet orbits, 26 facets
+class 16: 20 lines, |Stab| 2 [0.0s], 26 facet orbits
+class 16: 26 facet orbits, 26 facets
+class 37: 24 lines, |Stab| 4 [0.0s], 21 facet orbits
+class 37: 21 facet orbits, 36 facets
+class 25: 19 lines, |Stab| 2 [0.0s], 19 facet orbits
+class 25: 19 facet orbits, 19 facets
+class 24: 19 lines, |Stab| 2 [0.0s], 19 facet orbits
+class 24: 19 facet orbits, 19 facets
+class 28: 19 lines, |Stab| 2 [0.0s], 19 facet orbits
+class 28: 19 facet orbits, 19 facets
+class 10: 18 lines, |Stab| 2 [0.0s], 18 facet orbits
+class 10: 18 facet orbits, 18 facets
+class 20: 18 lines, |Stab| 2 [0.0s], 18 facet orbits
+class 20: 18 facet orbits, 18 facets
+class 34: 18 lines, |Stab| 2 [0.0s], 18 facet orbits
+class 34: 18 facet orbits, 18 facets
+class 9: 18 lines, |Stab| 2 [0.0s], 18 facet orbits
+class 9: 18 facet orbits, 18 facets
+class 21: 18 lines, |Stab| 2 [0.0s], 18 facet orbits
+class 21: 18 facet orbits, 18 facets
+class 12: 18 lines, |Stab| 2 [0.0s], 18 facet orbits
+class 12: 18 facet orbits, 18 facets
+class 13: 18 lines, |Stab| 2 [0.0s], 18 facet orbits
+class 13: 18 facet orbits, 18 facets
+class 11: 17 lines, |Stab| 2 [0.0s], 17 facet orbits
+class 11: 17 facet orbits, 17 facets
+class 22: 17 lines, |Stab| 2 [0.0s], 17 facet orbits
+class 22: 17 facet orbits, 17 facets
+class 36: 25 lines, |Stab| 8 [0.0s], 10 facet orbits
+class 36: 10 facet orbits, 40 facets
+class 38: 23 lines, |Stab| 6 [0.0s], 11 facet orbits
+class 38: 11 facet orbits, 31 facets
+class 17: 20 lines, |Stab| 6 [0.0s], 9 facet orbits
+class 17: 9 facet orbits, 25 facets
+class 26: 19 lines, |Stab| 6 [0.0s], 8 facet orbits
+class 26: 8 facet orbits, 22 facets
+class 18: 19 lines, |Stab| 6 [0.0s], 8 facet orbits
+class 18: 8 facet orbits, 22 facets
+class 27: 19 lines, |Stab| 6 [0.0s], 8 facet orbits
+class 27: 8 facet orbits, 22 facets
+2026-12-07 09:50:25 verify 37/39 classes (0 skipped), 0.62 classes/s, main max RSS 786 MB, 60s
+class 19: 19 lines, |Stab| 6 [0.0s], 8 facet orbits
+class 19: 8 facet orbits, 22 facets
+class 32: 19 lines, |Stab| 6 [0.0s], 7 facet orbits
+class 32: 7 facet orbits, 19 facets
+2026-12-07 09:50:25 verify FINAL 39/39 classes (0 skipped), 0.65 classes/s, main max RSS 786 MB, 60s
+FINAL: verify N=4 D=-8: 39 classes ok (39 computed, 0 from checkpoints)
+wrote <WORKDIR>/lib/lib_N4_D8.json: 39 classes
+build done [220.6s]
+library N=4 D=-8: 120 lines/|Stab| 3840/347 orbits/626460 facets, 60 lines/|Stab| 144/96 orbits/6299 facets, 40 lines/|Stab| 8/225 orbits/875 facets, 56 lines/|Stab| 512/52 orbits/11272 facets, 23 lines/|Stab| 2/46 orbits/46 facets, 23 lines/|Stab| 2/46 orbits/46 facets, 26 lines/|Stab| 2/125 orbits/125 facets, 31 lines/|Stab| 12/69 orbits/406 facets, 30 lines/|Stab| 10/57 orbits/269 facets, 18 lines/|Stab| 2/18 orbits/18 facets, 18 lines/|Stab| 2/18 orbits/18 facets, 17 lines/|Stab| 2/17 orbits/17 facets, 18 lines/|Stab| 2/18 orbits/18 facets, 18 lines/|Stab| 2/18 orbits/18 facets, 22 lines/|Stab| 2/46 orbits/46 facets, 20 lines/|Stab| 2/26 orbits/26 facets, 20 lines/|Stab| 2/26 orbits/26 facets, 20 lines/|Stab| 6/9 orbits/25 facets, 19 lines/|Stab| 6/8 orbits/22 facets, 19 lines/|Stab| 6/8 orbits/22 facets, 18 lines/|Stab| 2/18 orbits/18 facets, 18 lines/|Stab| 2/18 orbits/18 facets, 17 lines/|Stab| 2/17 orbits/17 facets, 20 lines/|Stab| 2/40 orbits/40 facets, 19 lines/|Stab| 2/19 orbits/19 facets, 19 lines/|Stab| 2/19 orbits/19 facets, 19 lines/|Stab| 6/8 orbits/22 facets, 19 lines/|Stab| 6/8 orbits/22 facets, 19 lines/|Stab| 2/19 orbits/19 facets, 22 lines/|Stab| 2/40 orbits/40 facets, 28 lines/|Stab| 24/22 orbits/197 facets, 21 lines/|Stab| 2/31 orbits/31 facets, 19 lines/|Stab| 6/7 orbits/19 facets, 22 lines/|Stab| 2/27 orbits/27 facets, 18 lines/|Stab| 2/18 orbits/18 facets, 28 lines/|Stab| 4/21 orbits/36 facets, 25 lines/|Stab| 8/10 orbits/40 facets, 24 lines/|Stab| 4/21 orbits/36 facets, 23 lines/|Stab| 6/11 orbits/31 facets
+OK [8.7s]

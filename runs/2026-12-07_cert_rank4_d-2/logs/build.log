@@ -1,0 +1,934 @@
+Cloning into '<WORKDIR>/pc_build/deps/eigen'...
+Note: switching to '0fd6b4f71dd85b2009ee4d1aeb296e2c11fc9d68'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Cloning into '<WORKDIR>/pc_build/deps/bliss'...
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: <PATH>/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: <PATH>/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: <WORKDIR>/pc_build/deps/bliss/build
+[  9%] Building CXX object CMakeFiles/bliss.dir/src/bliss_C.cc.o
+[  9%] Building CXX object CMakeFiles/bliss.dir/src/abstractgraph.cc.o
+[ 13%] Building CXX object CMakeFiles/bliss_static.dir/src/bliss_C.cc.o
+[ 18%] Building CXX object CMakeFiles/bliss_static.dir/src/abstractgraph.cc.o
+[ 22%] Building CXX object CMakeFiles/bliss_static.dir/src/defs.cc.o
+[ 27%] Building CXX object CMakeFiles/bliss_static.dir/src/digraph.cc.o
+[ 31%] Building CXX object CMakeFiles/bliss_static.dir/src/graph.cc.o
+[ 36%] Building CXX object CMakeFiles/bliss.dir/src/defs.cc.o
+[ 40%] Building CXX object CMakeFiles/bliss.dir/src/digraph.cc.o
+[ 45%] Building CXX object CMakeFiles/bliss.dir/src/graph.cc.o
+[ 50%] Building CXX object CMakeFiles/bliss.dir/src/orbit.cc.o
+[ 54%] Building CXX object CMakeFiles/bliss_static.dir/src/orbit.cc.o
+[ 59%] Building CXX object CMakeFiles/bliss.dir/src/partition.cc.o
+[ 63%] Building CXX object CMakeFiles/bliss_static.dir/src/partition.cc.o
+[ 68%] Building CXX object CMakeFiles/bliss_static.dir/src/uintseqhash.cc.o
+[ 72%] Building CXX object CMakeFiles/bliss_static.dir/src/utils.cc.o
+[ 77%] Building CXX object CMakeFiles/bliss.dir/src/uintseqhash.cc.o
+[ 81%] Building CXX object CMakeFiles/bliss.dir/src/utils.cc.o
+[ 86%] Linking CXX static library libbliss_static.a
+[ 90%] Linking CXX shared library libbliss.so
+[ 90%] Built target bliss
+[ 90%] Built target bliss_static
+[ 95%] Building CXX object CMakeFiles/bliss-executable.dir/src/bliss.cc.o
+[100%] Linking CXX executable bliss
+[100%] Built target bliss-executable
+Cloning into '<WORKDIR>/pc_build/deps/nauty'...
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking for gcc option to enable large file support... none needed
+checking for declarations of fseeko and ftello... yes
+checking if gcc supports -O4 -Werror flags... yes
+checking for sys/wait.h that is POSIX.1 compatible... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for vfork.h... no
+checking for signal.h... yes
+checking for stddef.h... yes
+checking for unistd.h... (cached) yes
+checking for sys/types.h... (cached) yes
+checking for sys/wait.h... (cached) yes
+checking for stdlib.h... (cached) yes
+checking for string.h... (cached) yes
+checking for errno.h... yes
+checking for limits.h... yes
+checking for stdint.h... (cached) yes
+checking for endian.h... yes
+checking for pid_t... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether ftell is declared... yes
+checking whether popen is declared... yes
+checking whether getc_unlocked is declared... yes
+checking whether flockfile is declared... yes
+checking whether fseeko is declared... yes
+checking whether gettimeofday is declared... yes
+checking whether fdopen is declared... yes
+checking whether putenv is declared... yes
+checking whether setenv is declared... yes
+checking whether sigaltstack is declared... yes
+checking whether malloc is declared... yes
+checking how to run the C preprocessor... gcc -E
+checking for egrep -e... <PATH>/grep -E
+checking if compiler accepts flexible array members... 1
+checking size of int... 4
+checking size of long... 8
+checking size of long long... 8
+checking size of void*... 8
+checking size of __uint128_t... 16
+checking size of unsigned __int128... 16
+checking for isatty... yes
+checking for time... yes
+checking for gettimeofday... yes
+checking for clock_gettime... yes
+checking for clock... yes
+checking for times... yes
+checking for getrusage... yes
+checking for perror... yes
+checking for pipe... yes
+checking for wait... yes
+checking for popen... yes
+checking for putenv... yes
+checking for setenv... yes
+checking for fork... yes
+checking for vfork... yes
+checking for working fork... yes
+checking for working vfork... (cached) yes
+checking for fseeko... yes
+checking for sigaction... yes
+checking for sigprocmask... yes
+checking for write... yes
+checking for grep that handles long lines and -e... <PATH>/grep
+checking for egrep... <PATH>/grep -E
+checking if popcnt instruction is available and requested... 1
+checking if __builtin_popcount() is supported... 1
+checking if __builtin_popcountl() is supported... 1
+checking if __builtin_popcountll() is supported... 1
+checking if gcc supports -march=native... yes
+CC=gcc
+CFLAGS= -O4
+MORECFLAGS= -mpopcnt -march=native
+checking if lzcnt instruction is available and requested... 1
+checking if __builtin_clz() is supported... 1
+checking if __builtin_clzl() is supported... 1
+checking if __builtin_clzll() is supported... 1
+checking for getc_unlocked... yes
+checking for flockfile... yes
+checking for noreturn attribute... _Noreturn
+checking for thread local storage (TLS) class... _Thread_local
+checking for gsort... no
+checking for sort... sort
+checking if sort supports the -k switch... 1
+checking if sort supports the -S switch... 1
+checking for a race-free mkdir -p... <PATH>/mkdir -p
+checking for a BSD-compatible install... <PATH>/install -c
+checking for gunzip... gunzip
+checking how to print strings... printf
+checking for a sed that does not truncate output... <PATH>/sed
+checking for fgrep... <PATH>/grep -F
+checking for ld used by gcc... <PATH>/ld
+checking if the linker (<PATH>/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... <PATH>/nm -B
+checking the name lister (<PATH>/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for <PATH>/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for gawk... no
+checking for mawk... mawk
+checking command to parse <PATH>/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... <PATH>/dd
+checking how to truncate binary pipes... <PATH>/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (<PATH>/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... yes
+configure: creating ./config.status
+config.status: creating makefile
+config.status: creating nauty.h
+config.status: creating naututil.h
+config.status: creating gtools.h
+config.status: creating nauty.pc
+config.status: creating runalltests
+config.status: executing libtool commands
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o traces.lo traces.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauty.lo nauty.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautil.lo nautil.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nausparse.lo nausparse.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c traces.c  -fPIC -DPIC -o .libs/traces.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nausparse.c  -fPIC -DPIC -o .libs/nausparse.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nauty.c  -fPIC -DPIC -o .libs/nauty.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nautil.c  -fPIC -DPIC -o .libs/nautil.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nautil.c -o nautil.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraph.lo naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c naugraph.c  -fPIC -DPIC -o .libs/naugraph.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nauty.c -o nauty.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nausparse.c -o nausparse.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c naugraph.c -o naugraph.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o schreier.lo schreier.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c schreier.c  -fPIC -DPIC -o .libs/schreier.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naurng.lo naurng.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c naurng.c  -fPIC -DPIC -o .libs/naurng.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c naurng.c -o naurng.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnauty.lo gtnauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c gtnauty.c  -fPIC -DPIC -o .libs/gtnauty.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c schreier.c -o schreier.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinv.lo nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nautinv.c  -fPIC -DPIC -o .libs/nautinv.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtools.lo gtools.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c gtnauty.c -o gtnauty.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c gtools.c  -fPIC -DPIC -o .libs/gtools.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututil.lo naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c naututil.c  -fPIC -DPIC -o .libs/naututil.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nautinv.c -o nautinv.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c gtools.c -o gtools.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c naututil.c -o naututil.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauchromatic.lo nauchromatic.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1.lo gutil1.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nauchromatic.c  -fPIC -DPIC -o .libs/nauchromatic.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c gutil1.c  -fPIC -DPIC -o .libs/gutil1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nauchromatic.c -o nauchromatic.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c gutil1.c -o gutil1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2.lo gutil2.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugroup.lo naugroup.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c gutil2.c  -fPIC -DPIC -o .libs/gutil2.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c naugroup.c  -fPIC -DPIC -o .libs/naugroup.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautycliquer.lo nautycliquer.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nautycliquer.c  -fPIC -DPIC -o .libs/nautycliquer.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c naugroup.c -o naugroup.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c traces.c -o traces.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauconnect.lo nauconnect.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nauconnect.c  -fPIC -DPIC -o .libs/nauconnect.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c gutil2.c -o gutil2.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nauconnect.c -o nauconnect.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c nautycliquer.c -o nautycliquer.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauty1.lo -DMAXN=WORDSIZE nauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE nauty.c  -fPIC -DPIC -o .libs/nauty1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautil1.lo -DMAXN=WORDSIZE nautil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE nautil.c  -fPIC -DPIC -o .libs/nautil1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraph1.lo -DMAXN=WORDSIZE naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE naugraph.c  -fPIC -DPIC -o .libs/naugraph1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE nautil.c -o nautil1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE nauty.c -o nauty1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE naugraph.c -o naugraph1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututil1.lo -DMAXN=WORDSIZE naututil.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinv1.lo -DMAXN=WORDSIZE nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE naututil.c  -fPIC -DPIC -o .libs/naututil1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE nautinv.c  -fPIC -DPIC -o .libs/nautinv1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautyS.lo -DWORDSIZE=16 nauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nauty.c  -fPIC -DPIC -o .libs/nautyS.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE nautinv.c -o nautinv1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nauty.c -o nautyS.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE naututil.c -o naututil1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautilS.lo -DWORDSIZE=16 nautil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nautil.c  -fPIC -DPIC -o .libs/nautilS.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nausparseS.lo -DWORDSIZE=16 nausparse.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nausparse.c  -fPIC -DPIC -o .libs/nausparseS.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nautil.c -o nautilS.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraphS.lo -DWORDSIZE=16 naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 naugraph.c  -fPIC -DPIC -o .libs/naugraphS.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 naugraph.c -o naugraphS.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nausparse.c -o nausparseS.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o schreierS.lo -DWORDSIZE=16 schreier.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 schreier.c  -fPIC -DPIC -o .libs/schreierS.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtoolsS.lo -DWORDSIZE=16 gtools.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 gtools.c  -fPIC -DPIC -o .libs/gtoolsS.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 schreier.c -o schreierS.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututilS.lo -DWORDSIZE=16 naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 naututil.c  -fPIC -DPIC -o .libs/naututilS.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinvS.lo -DWORDSIZE=16 nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nautinv.c  -fPIC -DPIC -o .libs/nautinvS.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 gtools.c -o gtoolsS.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1S.lo -DWORDSIZE=16 gutil1.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 gutil1.c  -fPIC -DPIC -o .libs/gutil1S.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 naututil.c -o naututilS.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2S.lo -DWORDSIZE=16 gutil2.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 gutil1.c -o gutil1S.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 gutil2.c  -fPIC -DPIC -o .libs/gutil2S.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnautyS.lo -DWORDSIZE=16 gtnauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 gtnauty.c  -fPIC -DPIC -o .libs/gtnautyS.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nautinv.c -o nautinvS.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 gutil2.c -o gutil2S.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 gtnauty.c -o gtnautyS.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugroupS.lo -DWORDSIZE=16 naugroup.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 naugroup.c  -fPIC -DPIC -o .libs/naugroupS.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautycliquerS.lo -DWORDSIZE=16 nautycliquer.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 naugroup.c -o naugroupS.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nautycliquer.c  -fPIC -DPIC -o .libs/nautycliquerS.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauchromaticS.lo -DWORDSIZE=16 nauchromatic.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nauchromatic.c  -fPIC -DPIC -o .libs/nauchromaticS.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauconnectS.lo -DWORDSIZE=16 nauconnect.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nauconnect.c  -fPIC -DPIC -o .libs/nauconnectS.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautyS1.lo -DMAXN=WORDSIZE -DWORDSIZE=16 nauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nautycliquer.c -o nautycliquerS.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 nauty.c  -fPIC -DPIC -o .libs/nautyS1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nauchromatic.c -o nauchromaticS.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=16 nauconnect.c -o nauconnectS.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 nauty.c -o nautyS1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautilS1.lo -DMAXN=WORDSIZE -DWORDSIZE=16 nautil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 nautil.c  -fPIC -DPIC -o .libs/nautilS1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraphS1.lo -DMAXN=WORDSIZE -DWORDSIZE=16 naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 naugraph.c  -fPIC -DPIC -o .libs/naugraphS1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututilS1.lo -DMAXN=WORDSIZE -DWORDSIZE=16 naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 naututil.c  -fPIC -DPIC -o .libs/naututilS1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 naugraph.c -o naugraphS1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 nautil.c -o nautilS1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinvS1.lo -DMAXN=WORDSIZE -DWORDSIZE=16 nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 nautinv.c  -fPIC -DPIC -o .libs/nautinvS1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1S1.lo -DMAXN=WORDSIZE -DWORDSIZE=16 gutil1.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2S1.lo -DMAXN=WORDSIZE -DWORDSIZE=16 gutil2.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 gutil2.c  -fPIC -DPIC -o .libs/gutil2S1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 gutil1.c  -fPIC -DPIC -o .libs/gutil1S1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 gutil2.c -o gutil2S1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 gutil1.c -o gutil1S1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 nautinv.c -o nautinvS1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 naututil.c -o naututilS1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnautyS1.lo -DMAXN=WORDSIZE -DWORDSIZE=16 gtnauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 gtnauty.c  -fPIC -DPIC -o .libs/gtnautyS1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautyW.lo -DWORDSIZE=32 nauty.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautilW.lo -DWORDSIZE=32 nautil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nauty.c  -fPIC -DPIC -o .libs/nautyW.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nautil.c  -fPIC -DPIC -o .libs/nautilW.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=16 gtnauty.c -o gtnautyS1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nautil.c -o nautilW.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nauty.c -o nautyW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nausparseW.lo -DWORDSIZE=32 nausparse.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nausparse.c  -fPIC -DPIC -o .libs/nausparseW.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraphW.lo -DWORDSIZE=32 naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 naugraph.c  -fPIC -DPIC -o .libs/naugraphW.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o schreierW.lo -DWORDSIZE=32 schreier.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 schreier.c  -fPIC -DPIC -o .libs/schreierW.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 naugraph.c -o naugraphW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtoolsW.lo -DWORDSIZE=32 gtools.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 gtools.c  -fPIC -DPIC -o .libs/gtoolsW.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 schreier.c -o schreierW.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nausparse.c -o nausparseW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututilW.lo -DWORDSIZE=32 naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 naututil.c  -fPIC -DPIC -o .libs/naututilW.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinvW.lo -DWORDSIZE=32 nautinv.c 
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nautinv.c  -fPIC -DPIC -o .libs/nautinvW.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 gtools.c -o gtoolsW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1W.lo -DWORDSIZE=32 gutil1.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 gutil1.c  -fPIC -DPIC -o .libs/gutil1W.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 gutil1.c -o gutil1W.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 naututil.c -o naututilW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2W.lo -DWORDSIZE=32 gutil2.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 gutil2.c  -fPIC -DPIC -o .libs/gutil2W.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nautinv.c -o nautinvW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnautyW.lo -DWORDSIZE=32 gtnauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 gtnauty.c  -fPIC -DPIC -o .libs/gtnautyW.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 gutil2.c -o gutil2W.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 gtnauty.c -o gtnautyW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugroupW.lo -DWORDSIZE=32 naugroup.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 naugroup.c  -fPIC -DPIC -o .libs/naugroupW.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautycliquerW.lo -DWORDSIZE=32 nautycliquer.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nautycliquer.c  -fPIC -DPIC -o .libs/nautycliquerW.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 naugroup.c -o naugroupW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauchromaticW.lo -DWORDSIZE=32 nauchromatic.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauconnectW.lo -DWORDSIZE=32 nauconnect.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nauchromatic.c  -fPIC -DPIC -o .libs/nauchromaticW.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nauconnect.c  -fPIC -DPIC -o .libs/nauconnectW.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautyW1.lo -DMAXN=WORDSIZE -DWORDSIZE=32 nauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 nauty.c  -fPIC -DPIC -o .libs/nautyW1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nauconnect.c -o nauconnectW.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nauchromatic.c -o nauchromaticW.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 nauty.c -o nautyW1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=32 nautycliquer.c -o nautycliquerW.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautilW1.lo -DMAXN=WORDSIZE -DWORDSIZE=32 nautil.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraphW1.lo -DMAXN=WORDSIZE -DWORDSIZE=32 naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 nautil.c  -fPIC -DPIC -o .libs/nautilW1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 naugraph.c  -fPIC -DPIC -o .libs/naugraphW1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututilW1.lo -DMAXN=WORDSIZE -DWORDSIZE=32 naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 naugraph.c -o naugraphW1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 naututil.c  -fPIC -DPIC -o .libs/naututilW1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 nautil.c -o nautilW1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinvW1.lo -DMAXN=WORDSIZE -DWORDSIZE=32 nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 nautinv.c  -fPIC -DPIC -o .libs/nautinvW1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1W1.lo -DMAXN=WORDSIZE -DWORDSIZE=32 gutil1.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2W1.lo -DMAXN=WORDSIZE -DWORDSIZE=32 gutil2.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 gutil1.c  -fPIC -DPIC -o .libs/gutil1W1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 gutil2.c  -fPIC -DPIC -o .libs/gutil2W1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 gutil1.c -o gutil1W1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 nautinv.c -o nautinvW1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 gutil2.c -o gutil2W1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 naututil.c -o naututilW1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnautyW1.lo -DMAXN=WORDSIZE -DWORDSIZE=32 gtnauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 gtnauty.c  -fPIC -DPIC -o .libs/gtnautyW1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautyL.lo -DWORDSIZE=64 nauty.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautilL.lo -DWORDSIZE=64 nautil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nauty.c  -fPIC -DPIC -o .libs/nautyL.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nautil.c  -fPIC -DPIC -o .libs/nautilL.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=32 gtnauty.c -o gtnautyW1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nautil.c -o nautilL.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nauty.c -o nautyL.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nausparseL.lo -DWORDSIZE=64 nausparse.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraphL.lo -DWORDSIZE=64 naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 naugraph.c  -fPIC -DPIC -o .libs/naugraphL.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nausparse.c  -fPIC -DPIC -o .libs/nausparseL.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o schreierL.lo -DWORDSIZE=64 schreier.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 naugraph.c -o naugraphL.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 schreier.c  -fPIC -DPIC -o .libs/schreierL.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtoolsL.lo -DWORDSIZE=64 gtools.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 gtools.c  -fPIC -DPIC -o .libs/gtoolsL.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututilL.lo -DWORDSIZE=64 naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 naututil.c  -fPIC -DPIC -o .libs/naututilL.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 schreier.c -o schreierL.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nausparse.c -o nausparseL.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinvL.lo -DWORDSIZE=64 nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nautinv.c  -fPIC -DPIC -o .libs/nautinvL.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 gtools.c -o gtoolsL.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1L.lo -DWORDSIZE=64 gutil1.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 gutil1.c  -fPIC -DPIC -o .libs/gutil1L.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 naututil.c -o naututilL.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 gutil1.c -o gutil1L.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2L.lo -DWORDSIZE=64 gutil2.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 gutil2.c  -fPIC -DPIC -o .libs/gutil2L.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nautinv.c -o nautinvL.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnautyL.lo -DWORDSIZE=64 gtnauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 gtnauty.c  -fPIC -DPIC -o .libs/gtnautyL.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 gutil2.c -o gutil2L.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 gtnauty.c -o gtnautyL.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugroupL.lo -DWORDSIZE=64 naugroup.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 naugroup.c  -fPIC -DPIC -o .libs/naugroupL.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautycliquerL.lo -DWORDSIZE=64 nautycliquer.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nautycliquer.c  -fPIC -DPIC -o .libs/nautycliquerL.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 naugroup.c -o naugroupL.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauchromaticL.lo -DWORDSIZE=64 nauchromatic.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nauchromatic.c  -fPIC -DPIC -o .libs/nauchromaticL.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauconnectL.lo -DWORDSIZE=64 nauconnect.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nauconnect.c  -fPIC -DPIC -o .libs/nauconnectL.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautyL1.lo -DMAXN=WORDSIZE -DWORDSIZE=64 nauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 nauty.c  -fPIC -DPIC -o .libs/nautyL1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nauconnect.c -o nauconnectL.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nauchromatic.c -o nauchromaticL.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=64 nautycliquer.c -o nautycliquerL.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 nauty.c -o nautyL1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautilL1.lo -DMAXN=WORDSIZE -DWORDSIZE=64 nautil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 nautil.c  -fPIC -DPIC -o .libs/nautilL1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraphL1.lo -DMAXN=WORDSIZE -DWORDSIZE=64 naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 nautil.c -o nautilL1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 naugraph.c  -fPIC -DPIC -o .libs/naugraphL1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututilL1.lo -DMAXN=WORDSIZE -DWORDSIZE=64 naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 naututil.c  -fPIC -DPIC -o .libs/naututilL1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 naugraph.c -o naugraphL1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinvL1.lo -DMAXN=WORDSIZE -DWORDSIZE=64 nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 nautinv.c  -fPIC -DPIC -o .libs/nautinvL1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1L1.lo -DMAXN=WORDSIZE -DWORDSIZE=64 gutil1.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2L1.lo -DMAXN=WORDSIZE -DWORDSIZE=64 gutil2.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 gutil1.c  -fPIC -DPIC -o .libs/gutil1L1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 gutil2.c  -fPIC -DPIC -o .libs/gutil2L1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 gutil1.c -o gutil1L1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 nautinv.c -o nautinvL1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 gutil2.c -o gutil2L1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 naututil.c -o naututilL1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnautyL1.lo -DMAXN=WORDSIZE -DWORDSIZE=64 gtnauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 gtnauty.c  -fPIC -DPIC -o .libs/gtnautyL1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautyQ1.lo -DMAXN=WORDSIZE -DWORDSIZE=128 nauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 nauty.c  -fPIC -DPIC -o .libs/nautyQ1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautilQ1.lo -DMAXN=WORDSIZE -DWORDSIZE=128 nautil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 nautil.c  -fPIC -DPIC -o .libs/nautilQ1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=64 gtnauty.c -o gtnautyL1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 nautil.c -o nautilQ1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nausparseQ.lo -DWORDSIZE=128 nausparse.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nausparse.c  -fPIC -DPIC -o .libs/nausparseQ.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 nauty.c -o nautyQ1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraphQ1.lo -DMAXN=WORDSIZE -DWORDSIZE=128 naugraph.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 naugraph.c  -fPIC -DPIC -o .libs/naugraphQ1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o schreierQ.lo -DWORDSIZE=128 schreier.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 schreier.c  -fPIC -DPIC -o .libs/schreierQ.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 naugraph.c -o naugraphQ1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtoolsQ.lo -DWORDSIZE=128 gtools.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 gtools.c  -fPIC -DPIC -o .libs/gtoolsQ.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututilQ1.lo -DMAXN=WORDSIZE -DWORDSIZE=128 naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 naututil.c  -fPIC -DPIC -o .libs/naututilQ1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nausparse.c -o nausparseQ.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 schreier.c -o schreierQ.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinvQ1.lo -DMAXN=WORDSIZE -DWORDSIZE=128 nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 nautinv.c  -fPIC -DPIC -o .libs/nautinvQ1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1Q1.lo -DMAXN=WORDSIZE -DWORDSIZE=128 gutil1.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 gtools.c -o gtoolsQ.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 gutil1.c  -fPIC -DPIC -o .libs/gutil1Q1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 nautinv.c -o nautinvQ1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 naututil.c -o naututilQ1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 gutil1.c -o gutil1Q1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2Q1.lo -DMAXN=WORDSIZE -DWORDSIZE=128 gutil2.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 gutil2.c  -fPIC -DPIC -o .libs/gutil2Q1.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnautyQ1.lo -DMAXN=WORDSIZE -DWORDSIZE=128 gtnauty.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugroupQ.lo -DWORDSIZE=128 naugroup.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 gtnauty.c  -fPIC -DPIC -o .libs/gtnautyQ1.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 naugroup.c  -fPIC -DPIC -o .libs/naugroupQ.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 naugroup.c -o naugroupQ.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 gutil2.c -o gutil2Q1.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DMAXN=WORDSIZE -DWORDSIZE=128 gtnauty.c -o gtnautyQ1.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautycliquerQ.lo -DWORDSIZE=128 nautycliquer.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauchromaticQ.lo -DWORDSIZE=128 nauchromatic.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nautycliquer.c  -fPIC -DPIC -o .libs/nautycliquerQ.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nauchromatic.c  -fPIC -DPIC -o .libs/nauchromaticQ.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nauconnectQ.lo -DWORDSIZE=128 nauconnect.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nauconnect.c  -fPIC -DPIC -o .libs/nauconnectQ.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautyQ.lo -DWORDSIZE=128 nauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nauchromatic.c -o nauchromaticQ.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nauty.c  -fPIC -DPIC -o .libs/nautyQ.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nautycliquer.c -o nautycliquerQ.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nauconnect.c -o nauconnectQ.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautilQ.lo -DWORDSIZE=128 nautil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nautil.c  -fPIC -DPIC -o .libs/nautilQ.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nauty.c -o nautyQ.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nautil.c -o nautilQ.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naugraphQ.lo -DWORDSIZE=128 naugraph.c
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o naututilQ.lo -DWORDSIZE=128 naututil.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 naugraph.c  -fPIC -DPIC -o .libs/naugraphQ.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 naututil.c  -fPIC -DPIC -o .libs/naututilQ.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o nautinvQ.lo -DWORDSIZE=128 nautinv.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nautinv.c  -fPIC -DPIC -o .libs/nautinvQ.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 naugraph.c -o naugraphQ.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil1Q.lo -DWORDSIZE=128 gutil1.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 gutil1.c  -fPIC -DPIC -o .libs/gutil1Q.o
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gutil2Q.lo -DWORDSIZE=128 gutil2.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 gutil2.c  -fPIC -DPIC -o .libs/gutil2Q.o
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 naututil.c -o naututilQ.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 gutil1.c -o gutil1Q.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 gutil2.c -o gutil2Q.o >/dev/null 2>&1
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 nautinv.c -o nautinvQ.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=compile gcc  -O4  -mpopcnt -march=native -c  -o gtnautyQ.lo -DWORDSIZE=128 gtnauty.c
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 gtnauty.c  -fPIC -DPIC -o .libs/gtnautyQ.o
+gcc  -O4  -mpopcnt -march=native -o showg showg.c 
+libtool: compile:  gcc -O4 -mpopcnt -march=native -c -DWORDSIZE=128 gtnauty.c -o gtnautyQ.o >/dev/null 2>&1
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o dreadnaut dreadnaut.c naututil.o \
+	nautinv.o gtools.o traces.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o dreadnaut dreadnaut.c naututil.o nautinv.o gtools.o traces.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnauty.la nauty.lo nautil.lo nausparse.lo naugraph.lo schreier.lo naurng.lo gtnauty.lo nautinv.lo gtools.lo traces.lo naututil.lo nauchromatic.lo \
+     gutil1.lo gutil2.lo naugroup.lo nautycliquer.lo nauconnect.lo
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nauty.o .libs/nautil.o .libs/nausparse.o .libs/naugraph.o .libs/schreier.o .libs/naurng.o .libs/gtnauty.o .libs/nautinv.o .libs/gtools.o .libs/traces.o .libs/naututil.o .libs/nauchromatic.o .libs/gutil1.o .libs/gutil2.o .libs/naugroup.o .libs/nautycliquer.o .libs/nauconnect.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnauty-2.9.3.so -o .libs/libnauty-2.9.3.so
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnauty1.la nauty1.lo nautil1.lo nausparse.lo naugraph1.lo schreier.lo naurng.lo traces.lo gtools.lo naututil1.lo \
+   nautinv1.lo gutil1.lo gutil2.lo gtnauty.lo naugroup.lo \
+   nautycliquer.lo nauchromatic.lo nauconnect.lo
+libtool: link: (cd ".libs" && rm -f "libnauty.so" && ln -s "libnauty-2.9.3.so" "libnauty.so")
+libtool: link: ar cr .libs/libnauty.a  nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o traces.o naututil.o nauchromatic.o gutil1.o gutil2.o naugroup.o nautycliquer.o nauconnect.o
+libtool: link: ranlib .libs/libnauty.a
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nauty1.o .libs/nautil1.o .libs/nausparse.o .libs/naugraph1.o .libs/schreier.o .libs/naurng.o .libs/traces.o .libs/gtools.o .libs/naututil1.o .libs/nautinv1.o .libs/gutil1.o .libs/gutil2.o .libs/gtnauty.o .libs/naugroup.o .libs/nautycliquer.o .libs/nauchromatic.o .libs/nauconnect.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnauty1-2.9.3.so -o .libs/libnauty1-2.9.3.so
+libtool: link: ( cd ".libs" && rm -f "libnauty.la" && ln -s "../libnauty.la" "libnauty.la" )
+if [ -e .libs/libnauty.a ] ; then cp .libs/libnauty.a nauty.a ; fi
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnautyS.la nautyS.lo nautilS.lo nausparseS.lo naugraphS.lo schreierS.lo naurng.lo traces.lo gtoolsS.lo naututilS.lo \
+   nautinvS.lo gutil1S.lo gutil2S.lo gtnautyS.lo naugroupS.lo \
+   nautycliquerS.lo nauchromaticS.lo nauconnectS.lo
+libtool: link: (cd ".libs" && rm -f "libnauty1.so" && ln -s "libnauty1-2.9.3.so" "libnauty1.so")
+libtool: link: ar cr .libs/libnauty1.a  nauty1.o nautil1.o nausparse.o naugraph1.o schreier.o naurng.o traces.o gtools.o naututil1.o nautinv1.o gutil1.o gutil2.o gtnauty.o naugroup.o nautycliquer.o nauchromatic.o nauconnect.o
+libtool: link: ranlib .libs/libnauty1.a
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nautyS.o .libs/nautilS.o .libs/nausparseS.o .libs/naugraphS.o .libs/schreierS.o .libs/naurng.o .libs/traces.o .libs/gtoolsS.o .libs/naututilS.o .libs/nautinvS.o .libs/gutil1S.o .libs/gutil2S.o .libs/gtnautyS.o .libs/naugroupS.o .libs/nautycliquerS.o .libs/nauchromaticS.o .libs/nauconnectS.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnautyS-2.9.3.so -o .libs/libnautyS-2.9.3.so
+libtool: link: ( cd ".libs" && rm -f "libnauty1.la" && ln -s "../libnauty1.la" "libnauty1.la" )
+if [ -e .libs/libnauty1.a ] ; then cp .libs/libnauty1.a nauty1.a ; fi
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnautyS1.la nautyS1.lo nautilS1.lo nausparseS.lo naugraphS1.lo schreierS.lo naurng.lo traces.lo gtoolsS.lo naututilS1.lo \
+   nautinvS1.lo gutil1S1.lo gutil2S1.lo gtnautyS1.lo naugroupS.lo \
+   nautycliquerS.lo nauchromaticS.lo nauconnectS.lo
+libtool: link: (cd ".libs" && rm -f "libnautyS.so" && ln -s "libnautyS-2.9.3.so" "libnautyS.so")
+libtool: link: ar cr .libs/libnautyS.a  nautyS.o nautilS.o nausparseS.o naugraphS.o schreierS.o naurng.o traces.o gtoolsS.o naututilS.o nautinvS.o gutil1S.o gutil2S.o gtnautyS.o naugroupS.o nautycliquerS.o nauchromaticS.o nauconnectS.o
+libtool: link: ranlib .libs/libnautyS.a
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nautyS1.o .libs/nautilS1.o .libs/nausparseS.o .libs/naugraphS1.o .libs/schreierS.o .libs/naurng.o .libs/traces.o .libs/gtoolsS.o .libs/naututilS1.o .libs/nautinvS1.o .libs/gutil1S1.o .libs/gutil2S1.o .libs/gtnautyS1.o .libs/naugroupS.o .libs/nautycliquerS.o .libs/nauchromaticS.o .libs/nauconnectS.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnautyS1-2.9.3.so -o .libs/libnautyS1-2.9.3.so
+libtool: link: (cd ".libs" && rm -f "libnautyS1.so" && ln -s "libnautyS1-2.9.3.so" "libnautyS1.so")
+libtool: link: ( cd ".libs" && rm -f "libnautyS.la" && ln -s "../libnautyS.la" "libnautyS.la" )
+if [ -e .libs/libnautyS.a ] ; then cp .libs/libnautyS.a nautyS.a ; fi
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnautyW.la nautyW.lo nautilW.lo nausparseW.lo naugraphW.lo schreierW.lo naurng.lo traces.lo gtoolsW.lo naututilW.lo \
+   nautinvW.lo gutil1W.lo gutil2W.lo gtnautyW.lo naugroupW.lo \
+   nautycliquerW.lo nauchromaticW.lo nauconnectW.lo
+libtool: link: ar cr .libs/libnautyS1.a  nautyS1.o nautilS1.o nausparseS.o naugraphS1.o schreierS.o naurng.o traces.o gtoolsS.o naututilS1.o nautinvS1.o gutil1S1.o gutil2S1.o gtnautyS1.o naugroupS.o nautycliquerS.o nauchromaticS.o nauconnectS.o
+libtool: link: ranlib .libs/libnautyS1.a
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nautyW.o .libs/nautilW.o .libs/nausparseW.o .libs/naugraphW.o .libs/schreierW.o .libs/naurng.o .libs/traces.o .libs/gtoolsW.o .libs/naututilW.o .libs/nautinvW.o .libs/gutil1W.o .libs/gutil2W.o .libs/gtnautyW.o .libs/naugroupW.o .libs/nautycliquerW.o .libs/nauchromaticW.o .libs/nauconnectW.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnautyW-2.9.3.so -o .libs/libnautyW-2.9.3.so
+libtool: link: ( cd ".libs" && rm -f "libnautyS1.la" && ln -s "../libnautyS1.la" "libnautyS1.la" )
+if [ -e .libs/libnautyS1.a ] ; then cp .libs/libnautyS1.a nautyS1.a ; fi
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnautyW1.la nautyW1.lo nautilW1.lo nausparseW.lo naugraphW1.lo schreierW.lo naurng.lo traces.lo gtoolsW.lo naututilW1.lo \
+   nautinvW1.lo gutil1W1.lo gutil2W1.lo gtnautyW1.lo naugroupW.lo \
+   nautycliquerW.lo nauchromaticW.lo nauconnectW.lo
+libtool: link: (cd ".libs" && rm -f "libnautyW.so" && ln -s "libnautyW-2.9.3.so" "libnautyW.so")
+libtool: link: ar cr .libs/libnautyW.a  nautyW.o nautilW.o nausparseW.o naugraphW.o schreierW.o naurng.o traces.o gtoolsW.o naututilW.o nautinvW.o gutil1W.o gutil2W.o gtnautyW.o naugroupW.o nautycliquerW.o nauchromaticW.o nauconnectW.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnautyL.la nautyL.lo nautilL.lo nausparseL.lo naugraphL.lo schreierL.lo naurng.lo traces.lo gtoolsL.lo naututilL.lo \
+   nautinvL.lo gutil1L.lo gutil2L.lo gtnautyL.lo naugroupL.lo \
+   nautycliquerL.lo nauchromaticL.lo nauconnectL.lo
+libtool: link: ranlib .libs/libnautyW.a
+libtool: link: ( cd ".libs" && rm -f "libnautyW.la" && ln -s "../libnautyW.la" "libnautyW.la" )
+if [ -e .libs/libnautyW.a ] ; then cp .libs/libnautyW.a nautyW.a ; fi
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nautyW1.o .libs/nautilW1.o .libs/nausparseW.o .libs/naugraphW1.o .libs/schreierW.o .libs/naurng.o .libs/traces.o .libs/gtoolsW.o .libs/naututilW1.o .libs/nautinvW1.o .libs/gutil1W1.o .libs/gutil2W1.o .libs/gtnautyW1.o .libs/naugroupW.o .libs/nautycliquerW.o .libs/nauchromaticW.o .libs/nauconnectW.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnautyW1-2.9.3.so -o .libs/libnautyW1-2.9.3.so
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnautyL1.la nautyL1.lo nautilL1.lo nausparseL.lo naugraphL1.lo schreierL.lo naurng.lo traces.lo gtoolsL.lo naututilL1.lo \
+   nautinvL1.lo gutil1L1.lo gutil2L1.lo gtnautyL1.lo naugroupL.lo \
+   nautycliquerL.lo nauchromaticL.lo nauconnectL.lo
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nautyL.o .libs/nautilL.o .libs/nausparseL.o .libs/naugraphL.o .libs/schreierL.o .libs/naurng.o .libs/traces.o .libs/gtoolsL.o .libs/naututilL.o .libs/nautinvL.o .libs/gutil1L.o .libs/gutil2L.o .libs/gtnautyL.o .libs/naugroupL.o .libs/nautycliquerL.o .libs/nauchromaticL.o .libs/nauconnectL.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnautyL-2.9.3.so -o .libs/libnautyL-2.9.3.so
+libtool: link: (cd ".libs" && rm -f "libnautyW1.so" && ln -s "libnautyW1-2.9.3.so" "libnautyW1.so")
+libtool: link: ar cr .libs/libnautyW1.a  nautyW1.o nautilW1.o nausparseW.o naugraphW1.o schreierW.o naurng.o traces.o gtoolsW.o naututilW1.o nautinvW1.o gutil1W1.o gutil2W1.o gtnautyW1.o naugroupW.o nautycliquerW.o nauchromaticW.o nauconnectW.o
+libtool: link: (cd ".libs" && rm -f "libnautyL.so" && ln -s "libnautyL-2.9.3.so" "libnautyL.so")
+libtool: link: ranlib .libs/libnautyW1.a
+libtool: link: ar cr .libs/libnautyL.a  nautyL.o nautilL.o nausparseL.o naugraphL.o schreierL.o naurng.o traces.o gtoolsL.o naututilL.o nautinvL.o gutil1L.o gutil2L.o gtnautyL.o naugroupL.o nautycliquerL.o nauchromaticL.o nauconnectL.o
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nautyL1.o .libs/nautilL1.o .libs/nausparseL.o .libs/naugraphL1.o .libs/schreierL.o .libs/naurng.o .libs/traces.o .libs/gtoolsL.o .libs/naututilL1.o .libs/nautinvL1.o .libs/gutil1L1.o .libs/gutil2L1.o .libs/gtnautyL1.o .libs/naugroupL.o .libs/nautycliquerL.o .libs/nauchromaticL.o .libs/nauconnectL.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnautyL1-2.9.3.so -o .libs/libnautyL1-2.9.3.so
+libtool: link: ranlib .libs/libnautyL.a
+libtool: link: ( cd ".libs" && rm -f "libnautyW1.la" && ln -s "../libnautyW1.la" "libnautyW1.la" )
+if [ -e .libs/libnautyW1.a ] ; then cp .libs/libnautyW1.a nautyW1.a ; fi
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnautyQ1.la nautyQ1.lo nautilQ1.lo nausparseQ.lo naugraphQ1.lo schreierQ.lo naurng.lo traces.lo gtoolsQ.lo naututilQ1.lo \
+   nautinvQ1.lo gutil1Q1.lo gutil2Q1.lo gtnautyQ1.lo naugroupQ.lo \
+   nautycliquerQ.lo nauchromaticQ.lo nauconnectQ.lo
+libtool: link: (cd ".libs" && rm -f "libnautyL1.so" && ln -s "libnautyL1-2.9.3.so" "libnautyL1.so")
+libtool: link: ar cr .libs/libnautyL1.a  nautyL1.o nautilL1.o nausparseL.o naugraphL1.o schreierL.o naurng.o traces.o gtoolsL.o naututilL1.o nautinvL1.o gutil1L1.o gutil2L1.o gtnautyL1.o naugroupL.o nautycliquerL.o nauchromaticL.o nauconnectL.o
+libtool: link: ( cd ".libs" && rm -f "libnautyL.la" && ln -s "../libnautyL.la" "libnautyL.la" )
+if [ -e .libs/libnautyL.a ] ; then cp .libs/libnautyL.a nautyL.a ; fi
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native  -rpath <WORKDIR>/pc_build/deps/nauty-install/lib -release 2.9.3  -o libnautyQ.la nautyQ.lo nautilQ.lo nausparseQ.lo naugraphQ.lo schreierQ.lo naurng.lo traces.lo gtoolsQ.lo naututilQ.lo \
+   nautinvQ.lo gutil1Q.lo gutil2Q.lo gtnautyQ.lo naugroupQ.lo \
+   nautycliquerQ.lo nauchromaticQ.lo nauconnectQ.lo
+libtool: link: ranlib .libs/libnautyL1.a
+libtool: link: ( cd ".libs" && rm -f "libnautyL1.la" && ln -s "../libnautyL1.la" "libnautyL1.la" )
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nautyQ1.o .libs/nautilQ1.o .libs/nausparseQ.o .libs/naugraphQ1.o .libs/schreierQ.o .libs/naurng.o .libs/traces.o .libs/gtoolsQ.o .libs/naututilQ1.o .libs/nautinvQ1.o .libs/gutil1Q1.o .libs/gutil2Q1.o .libs/gtnautyQ1.o .libs/naugroupQ.o .libs/nautycliquerQ.o .libs/nauchromaticQ.o .libs/nauconnectQ.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnautyQ1-2.9.3.so -o .libs/libnautyQ1-2.9.3.so
+if [ -e .libs/libnautyL1.a ] ; then cp .libs/libnautyL1.a nautyL1.a ; fi
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o copyg copyg.c gtools.o
+libtool: link: gcc -shared  -fPIC -DPIC  .libs/nautyQ.o .libs/nautilQ.o .libs/nausparseQ.o .libs/naugraphQ.o .libs/schreierQ.o .libs/naurng.o .libs/traces.o .libs/gtoolsQ.o .libs/naututilQ.o .libs/nautinvQ.o .libs/gutil1Q.o .libs/gutil2Q.o .libs/gtnautyQ.o .libs/naugroupQ.o .libs/nautycliquerQ.o .libs/nauchromaticQ.o .libs/nauconnectQ.o    -O4 -mpopcnt -march=native   -Wl,-soname -Wl,libnautyQ-2.9.3.so -o .libs/libnautyQ-2.9.3.so
+libtool: link: (cd ".libs" && rm -f "libnautyQ1.so" && ln -s "libnautyQ1-2.9.3.so" "libnautyQ1.so")
+libtool: link: ar cr .libs/libnautyQ1.a  nautyQ1.o nautilQ1.o nausparseQ.o naugraphQ1.o schreierQ.o naurng.o traces.o gtoolsQ.o naututilQ1.o nautinvQ1.o gutil1Q1.o gutil2Q1.o gtnautyQ1.o naugroupQ.o nautycliquerQ.o nauchromaticQ.o nauconnectQ.o
+libtool: link: (cd ".libs" && rm -f "libnautyQ.so" && ln -s "libnautyQ-2.9.3.so" "libnautyQ.so")
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o listg listg.c gtools.o nautil.o
+libtool: link: ar cr .libs/libnautyQ.a  nautyQ.o nautilQ.o nausparseQ.o naugraphQ.o schreierQ.o naurng.o traces.o gtoolsQ.o naututilQ.o nautinvQ.o gutil1Q.o gutil2Q.o gtnautyQ.o naugroupQ.o nautycliquerQ.o nauchromaticQ.o nauconnectQ.o
+libtool: link: ranlib .libs/libnautyQ1.a
+libtool: link: gcc -O4 -mpopcnt -march=native -o copyg copyg.c gtools.o 
+libtool: link: ranlib .libs/libnautyQ.a
+libtool: link: ( cd ".libs" && rm -f "libnautyQ1.la" && ln -s "../libnautyQ1.la" "libnautyQ1.la" )
+if [ -e .libs/libnautyQ1.a ] ; then cp .libs/libnautyQ1.a nautyQ1.a ; fi
+libtool: link: ( cd ".libs" && rm -f "libnautyQ.la" && ln -s "../libnautyQ.la" "libnautyQ.la" )
+libtool: link: gcc -O4 -mpopcnt -march=native -o listg listg.c gtools.o nautil.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o labelg labelg.c naututil.o traces.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+if [ -e .libs/libnautyQ.a ] ; then cp .libs/libnautyQ.a nautyQ.a ; fi
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o dretog dretog.c naututil.o gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o labelg labelg.c naututil.o traces.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o dretog dretog.c naututil.o gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o amtog amtog.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o amtog amtog.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o geng -DMAXN=WORDSIZE -DWORDSIZE=32 geng.c gtoolsW.o nautyW1.o \
+	nautilW1.o naugraphW1.o schreierW.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o geng -DMAXN=WORDSIZE -DWORDSIZE=32 geng.c gtoolsW.o nautyW1.o nautilW1.o naugraphW1.o schreierW.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o complg complg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o NRswitchg NRswitchg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o complg complg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o biplabg biplabg.c gutil1.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o NRswitchg NRswitchg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o biplabg biplabg.c gutil1.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o addedgeg addedgeg.c gutil1.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o deledgeg deledgeg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o countg testg.c gutil1.o gutil2.o nautycliquer.o \
+     nauchromatic.o nauconnect.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o addedgeg addedgeg.c gutil1.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o deledgeg deledgeg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o countg testg.c gutil1.o gutil2.o nautycliquer.o nauchromatic.o nauconnect.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o pickg testg.c gtools.o gtnauty.o gutil1.o \
+        gutil2.o nautinv.o nautycliquer.o nauchromatic.o \
+	nauconnect.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o genrang genrang.c \
+	gtools.o naututil.o nautinv.o gtnauty.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o pickg testg.c gtools.o gtnauty.o gutil1.o gutil2.o nautinv.o nautycliquer.o nauchromatic.o nauconnect.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o genrang genrang.c gtools.o naututil.o nautinv.o gtnauty.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o newedgeg newedgeg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o catg catg.c gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o newedgeg newedgeg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o catg catg.c gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o genbg -DMAXN=WORDSIZE -DWORDSIZE=32 genbg.c gtoolsW.o schreierW.o \
+	nautyW1.o nautilW1.o naugraphW1.o naurng.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o directg directg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o naugroup.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o gentreeg gentreeg.c gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o genbg -DMAXN=WORDSIZE -DWORDSIZE=32 genbg.c gtoolsW.o schreierW.o nautyW1.o nautilW1.o naugraphW1.o naurng.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o directg directg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o naugroup.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o gentreeg gentreeg.c gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o genquarticg -DWORDSIZE=64 genquarticg.c gtoolsL.o nautyL1.o \
+	nautilL1.o naugraphL1.o schreierL.o naurng.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o underlyingg underlyingg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o genquarticg -DWORDSIZE=64 genquarticg.c gtoolsL.o nautyL1.o nautilL1.o naugraphL1.o schreierL.o naurng.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o underlyingg underlyingg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o assembleg assembleg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o gengL -DMAXN=WORDSIZE -DWORDSIZE=64 geng.c gtoolsL.o nautyL1.o \
+	nautilL1.o naugraphL1.o schreierL.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o assembleg assembleg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o gengL -DMAXN=WORDSIZE -DWORDSIZE=64 geng.c gtoolsL.o nautyL1.o nautilL1.o naugraphL1.o schreierL.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o addptg addptg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o addptg addptg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o ransubg ransubg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o ransubg ransubg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o ranlabg ranlabg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o multig multig.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o naugroup.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o ranlabg ranlabg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o planarg planarg.c planarity.c gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o multig multig.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o naugroup.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o planarg planarg.c planarity.c gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o gentourng -DMAXN=24 -DWORDSIZE=32 gentourng.c gtoolsW.o nautyW1.o \
+	nautilW1.o naugraphW1.o schreierW.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o gentourng -DMAXN=24 -DWORDSIZE=32 gentourng.c gtoolsW.o nautyW1.o nautilW1.o naugraphW1.o schreierW.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o linegraphg linegraphg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o linegraphg linegraphg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o watercluster2 -DMAXN=WORDSIZE -DWORDSIZE=32 watercluster2.c \
+         gtoolsW.o nautyW1.o nautilW1.o nausparseW.o naugraphW1.o schreierW.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o watercluster2 -DMAXN=WORDSIZE -DWORDSIZE=32 watercluster2.c gtoolsW.o nautyW1.o nautilW1.o nausparseW.o naugraphW1.o schreierW.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o dretodot dretodot.c naututil.o gtools.o \
+    traces.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o -lm
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o subdivideg subdivideg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o dretodot dretodot.c naututil.o gtools.o traces.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o  -lm
+libtool: link: gcc -O4 -mpopcnt -march=native -o subdivideg subdivideg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o vcolg vcolg.c naututil.o gutil2.o naugroup.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o vcolg vcolg.c naututil.o gutil2.o naugroup.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o delptg delptg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o delptg delptg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o cubhamg cubhamg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o cubhamg cubhamg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o twohamg twohamg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o twohamg twohamg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o hamheuristic hamheuristic.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o hamheuristic hamheuristic.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o converseg converseg.c nautinv.o gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o converseg converseg.c nautinv.o gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o distgraphg distgraphg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o genposetg -DMAXN=WORDSIZE -DWORDSIZE=16 genposetg.c gtoolsS.o nautyS1.o nautilS1.o nausparseS.o naugraphS1.o schreierS.o naurng.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o nbrhoodg nbrhoodg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o genposetg -DMAXN=WORDSIZE -DWORDSIZE=16 genposetg.c gtoolsS.o nautyS1.o nautilS1.o nausparseS.o naugraphS1.o schreierS.o naurng.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o nbrhoodg nbrhoodg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o distgraphg distgraphg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o genspecialg genspecialg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o naututil.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o edgetransg edgetransg.c naututil.o naugroup.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o genspecialg genspecialg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o naututil.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o edgetransg edgetransg.c naututil.o naugroup.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o genbgL -DMAXN=WORDSIZE -DWORDSIZE=64 -DMAXN1=30 genbg.c gtoolsL.o \
+    schreierL.o naurng.o nautyL1.o nautilL1.o naugraphL1.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o uniqg uniqg.c nausha.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o traces.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o genbgL -DMAXN=WORDSIZE -DWORDSIZE=64 -DMAXN1=30 genbg.c gtoolsL.o schreierL.o naurng.o nautyL1.o nautilL1.o naugraphL1.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o uniqg uniqg.c nausha.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o traces.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o ancestorg ancestorg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o ancestorg ancestorg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o productg productg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o productg productg.c gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o dimacs2g dimacs2g.c naututil.o gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o dimacs2g dimacs2g.c naututil.o gtools.o nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o countneg countneg.c gtools.o
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o genktreeg -DMAXN=WORDSIZE genktreeg.c gtools.o nauty1.o nautil1.o nausparse.o naugraph1.o schreier.o naurng.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o countneg countneg.c gtools.o 
+libtool: link: gcc -O4 -mpopcnt -march=native -o genktreeg -DMAXN=WORDSIZE genktreeg.c gtools.o nauty1.o nautil1.o nausparse.o naugraph1.o schreier.o naurng.o 
+<PATH>/bash ./libtool --mode=link gcc  -O4  -mpopcnt -march=native   -o shortg shortg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o naututil.o traces.o
+libtool: link: gcc -O4 -mpopcnt -march=native -o shortg shortg.c nauty.o nautil.o nausparse.o naugraph.o schreier.o naurng.o gtnauty.o nautinv.o gtools.o naututil.o traces.o 
+<PATH>/mkdir -p <WORKDIR>/pc_build/deps/nauty-install/bin <WORKDIR>/pc_build/deps/nauty-install/include <WORKDIR>/pc_build/deps/nauty-install/lib <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig
+<PATH>/install -c copyg listg labelg dretog amtog geng complg showg NRswitchg biplabg addedgeg deledgeg countg pickg genrang newedgeg catg genbg directg gentreeg genquarticg underlyingg assembleg gengL addptg ransubg ranlabg multig planarg gentourng linegraphg watercluster2 dretodot subdivideg vcolg delptg cubhamg twohamg hamheuristic converseg distgraphg genposetg nbrhoodg genspecialg edgetransg genbgL dreadnaut uniqg ancestorg productg dimacs2g countneg genktreeg shortg <WORKDIR>/pc_build/deps/nauty-install/bin
+<PATH>/install -c -m 644 gtools.h nauty.h naututil.h nausparse.h naurng.h gutils.h naugroup.h nautinv.h schreier.h nautycliquer.h traces.h nauchromatic.h naugstrings.h planarity.h nauconnect.h namedgraphs.h nautaux.h nausha.h <WORKDIR>/pc_build/deps/nauty-install/include
+<PATH>/bash ./libtool --mode=install <PATH>/install -c libnauty.la libnauty1.la libnautyS.la libnautyS1.la libnautyW.la libnautyW1.la libnautyL.la libnautyL1.la libnautyQ1.la libnautyQ.la <WORKDIR>/pc_build/deps/nauty-install/lib
+libtool: install: <PATH>/install -c .libs/libnauty-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnauty-2.9.3.so libnauty.so || { rm -f libnauty.so && ln -s libnauty-2.9.3.so libnauty.so; }; })
+libtool: install: <PATH>/install -c .libs/libnauty.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty.la
+libtool: install: <PATH>/install -c .libs/libnauty1-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty1-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnauty1-2.9.3.so libnauty1.so || { rm -f libnauty1.so && ln -s libnauty1-2.9.3.so libnauty1.so; }; })
+libtool: install: <PATH>/install -c .libs/libnauty1.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty1.la
+libtool: install: <PATH>/install -c .libs/libnautyS-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnautyS-2.9.3.so libnautyS.so || { rm -f libnautyS.so && ln -s libnautyS-2.9.3.so libnautyS.so; }; })
+libtool: install: <PATH>/install -c .libs/libnautyS.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS.la
+libtool: install: <PATH>/install -c .libs/libnautyS1-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS1-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnautyS1-2.9.3.so libnautyS1.so || { rm -f libnautyS1.so && ln -s libnautyS1-2.9.3.so libnautyS1.so; }; })
+libtool: install: <PATH>/install -c .libs/libnautyS1.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS1.la
+libtool: install: <PATH>/install -c .libs/libnautyW-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnautyW-2.9.3.so libnautyW.so || { rm -f libnautyW.so && ln -s libnautyW-2.9.3.so libnautyW.so; }; })
+libtool: install: <PATH>/install -c .libs/libnautyW.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW.la
+libtool: install: <PATH>/install -c .libs/libnautyW1-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW1-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnautyW1-2.9.3.so libnautyW1.so || { rm -f libnautyW1.so && ln -s libnautyW1-2.9.3.so libnautyW1.so; }; })
+libtool: install: <PATH>/install -c .libs/libnautyW1.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW1.la
+libtool: install: <PATH>/install -c .libs/libnautyL-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnautyL-2.9.3.so libnautyL.so || { rm -f libnautyL.so && ln -s libnautyL-2.9.3.so libnautyL.so; }; })
+libtool: install: <PATH>/install -c .libs/libnautyL.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL.la
+libtool: install: <PATH>/install -c .libs/libnautyL1-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL1-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnautyL1-2.9.3.so libnautyL1.so || { rm -f libnautyL1.so && ln -s libnautyL1-2.9.3.so libnautyL1.so; }; })
+libtool: install: <PATH>/install -c .libs/libnautyL1.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL1.la
+libtool: install: <PATH>/install -c .libs/libnautyQ1-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ1-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnautyQ1-2.9.3.so libnautyQ1.so || { rm -f libnautyQ1.so && ln -s libnautyQ1-2.9.3.so libnautyQ1.so; }; })
+libtool: install: <PATH>/install -c .libs/libnautyQ1.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ1.la
+libtool: install: <PATH>/install -c .libs/libnautyQ-2.9.3.so <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ-2.9.3.so
+libtool: install: (cd <WORKDIR>/pc_build/deps/nauty-install/lib && { ln -s -f libnautyQ-2.9.3.so libnautyQ.so || { rm -f libnautyQ.so && ln -s libnautyQ-2.9.3.so libnautyQ.so; }; })
+libtool: install: <PATH>/install -c .libs/libnautyQ.lai <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ.la
+libtool: install: <PATH>/install -c .libs/libnauty.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty.a
+libtool: install: <PATH>/install -c .libs/libnauty1.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty1.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty1.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty1.a
+libtool: install: <PATH>/install -c .libs/libnautyS.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS.a
+libtool: install: <PATH>/install -c .libs/libnautyS1.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS1.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS1.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyS1.a
+libtool: install: <PATH>/install -c .libs/libnautyW.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW.a
+libtool: install: <PATH>/install -c .libs/libnautyW1.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW1.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW1.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyW1.a
+libtool: install: <PATH>/install -c .libs/libnautyL.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL.a
+libtool: install: <PATH>/install -c .libs/libnautyL1.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL1.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL1.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyL1.a
+libtool: install: <PATH>/install -c .libs/libnautyQ1.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ1.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ1.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ1.a
+libtool: install: <PATH>/install -c .libs/libnautyQ.a <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ.a
+libtool: install: chmod 644 <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ.a
+libtool: install: ranlib <WORKDIR>/pc_build/deps/nauty-install/lib/libnautyQ.a
+libtool: finish: PATH="<PATH>" ldconfig -n <WORKDIR>/pc_build/deps/nauty-install/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   <WORKDIR>/pc_build/deps/nauty-install/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '<PATH>/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+<PATH>/bash ./libtool --mode=finish <WORKDIR>/pc_build/deps/nauty-install/lib
+libtool: finish: PATH="<PATH>" ldconfig -n <WORKDIR>/pc_build/deps/nauty-install/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   <WORKDIR>/pc_build/deps/nauty-install/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '<PATH>/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+for lib in libnauty.la libnauty1.la libnautyS.la libnautyS1.la libnautyW.la libnautyW1.la libnautyL.la libnautyL1.la libnautyQ1.la libnautyQ.la ; do \
+   case ${lib} in \
+      libnauty.la) sed -e 's/LIBS/-lnauty/' -e 's/CFLGS//' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnauty.pc ;; \
+      libnauty1.la) sed -e 's/LIBS/-lnauty1/' -e 's/CFLGS/-DMAXN=WORDSIZE/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnauty1.pc ;; \
+      libnautyS.la) sed -e 's/LIBS/-lnautyS/' -e 's/CFLGS/-DWORDSIZE=16/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnautyS.pc ;; \
+      libnautyS1.la) sed -e 's/LIBS/-lnautyS1/' -e 's/CFLGS/-DWORDSIZE=16 -DMAXN=WORDSIZE/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnautyS1.pc ;; \
+      libnautyW.la) sed -e 's/LIBS/-lnautyW/' -e 's/CFLGS/-DWORDSIZE=32/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnautyW.pc ;; \
+      libnautyW1.la) sed -e 's/LIBS/-lnautyW1/' -e 's/CFLGS/-DWORDSIZE=32 -DMAXN=WORDSIZE/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnautyW1.pc ;; \
+      libnautyL.la) sed -e 's/LIBS/-lnautyL/' -e 's/CFLGS/-DWORDSIZE=64/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnautyL.pc ;; \
+      libnautyL1.la) sed -e 's/LIBS/-lnautyL1/' -e 's/CFLGS/-DWORDSIZE=64 -DMAXN=WORDSIZE/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnautyL1.pc ;; \
+      libnautyQ.la) sed -e 's/LIBS/-lnautyQ/' -e 's/CFLGS/-DWORDSIZE=128/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnautyQ.pc ;; \
+      libnautyQ1.la) sed -e 's/LIBS/-lnautyQ1/' -e 's/CFLGS/-DWORDSIZE=128 -DMAXN=WORDSIZE/' \
+               nauty.pc > <WORKDIR>/pc_build/deps/nauty-install/lib/pkgconfig/libnautyQ1.pc ;; \
+      *) echo "Unknown library" ${lib} ;; \
+   esac ; done
+Cloning into '<WORKDIR>/pc_build/polyhedral_common'...
+Submodule 'basic_common_cpp' (https://github.com/MathieuDutSik/basic_common_cpp.git) registered for path 'basic_common_cpp'
+Submodule 'permutalib' (https://github.com/MathieuDutSik/permutalib) registered for path 'permutalib'
+Cloning into '<WORKDIR>/pc_build/polyhedral_common/basic_common_cpp'...
+Cloning into '<WORKDIR>/pc_build/polyhedral_common/permutalib'...
+Submodule path 'basic_common_cpp': checked out '2bf62eb1050663739bb43b1aa2bb541f0240ca51'
+Submodule 'array-hash' (https://github.com/Tessil/array-hash) registered for path 'basic_common_cpp/array-hash'
+Submodule 'hopscotch-map' (https://github.com/Tessil/hopscotch-map) registered for path 'basic_common_cpp/hopscotch-map'
+Submodule 'robin-hood-hashing' (https://github.com/martinus/robin-hood-hashing) registered for path 'basic_common_cpp/robin-hood-hashing'
+Submodule 'robin-map' (https://github.com/Tessil/robin-map) registered for path 'basic_common_cpp/robin-map'
+Submodule 'sparse-map' (https://github.com/Tessil/sparse-map) registered for path 'basic_common_cpp/sparse-map'
+Cloning into '<WORKDIR>/pc_build/polyhedral_common/basic_common_cpp/array-hash'...
+Cloning into '<WORKDIR>/pc_build/polyhedral_common/basic_common_cpp/hopscotch-map'...
+Cloning into '<WORKDIR>/pc_build/polyhedral_common/basic_common_cpp/robin-hood-hashing'...
+Cloning into '<WORKDIR>/pc_build/polyhedral_common/basic_common_cpp/robin-map'...
+Cloning into '<WORKDIR>/pc_build/polyhedral_common/basic_common_cpp/sparse-map'...
+Submodule path 'basic_common_cpp/array-hash': checked out '06f7c454ef18f16ab2af0073733a5639d95d537e'
+Submodule path 'basic_common_cpp/hopscotch-map': checked out '2bdc14c19e2fdfd000dc8649fa1b60f9d2810ce7'
+Submodule path 'basic_common_cpp/robin-hood-hashing': checked out '7697343363af4cc3f42cab17be49e6af9ab181e2'
+Submodule path 'basic_common_cpp/robin-map': checked out '91362aab8f2c63ef90bf7c21fb2c3283ded5ae48'
+Submodule path 'basic_common_cpp/sparse-map': checked out '475bcc60bd07708e97f25232c5bb51e12427a887'
+Submodule path 'permutalib': checked out 'ffb9eb45d418e48dd64de6f304e2d7bacb45d337'
+
+compile PERF_SerialPerfectComputation.cpp
+g++ -std=c++20 -Wall -Wextra -O3 -o PERF_SerialPerfectComputation.o -I../src_basic -I../src_number -I../src_matrix -I../src_comb -I../src_graph -I../src_group -I../src_latt -I../src_poly -I../permutalib/src -I../src_lorentzian -I../src_short -I../src_isotropy -I../src_dualdesc -I../src_enum_schemes -I../src_polydecomp -I../src_sparse_solver -I. -I<PATH>/include -I<WORKDIR>/pc_build/deps/bliss/src -I<PATH>/include -isystem <WORKDIR>/pc_build/deps/eigen -I<WORKDIR>/pc_build/deps/nauty-install/include -I<PATH>/include -I<PATH>/openmpi -I<PATH>/openmpi  -I../basic_common_cpp/sparse-map/include/tsl/ -I../basic_common_cpp/robin-map/include/tsl/ -I../basic_common_cpp/hopscotch-map/include/tsl/ -DGMP_POOL  -MMD -MP -c PERF_SerialPerfectComputation.cpp
+PERF_SerialPerfectComputation.cpp: In instantiation of 'void process_A(const FullNamelist&, std::ostream&) [with T = __gmp_expr<__mpq_struct [1], __mpq_struct [1]>; Tint = __gmp_expr<__mpz_struct [1], __mpz_struct [1]>; Tgroup = permutalib::Group<permutalib::SingleSidedPerm<unsigned int>, __gmp_expr<__mpz_struct [1], __mpz_struct [1]> >; std::ostream = std::basic_ostream<char>]':
+PERF_SerialPerfectComputation.cpp:477:36:   required from 'void process_B(const FullNamelist&) [with T = __gmp_expr<__mpq_struct [1], __mpq_struct [1]>; Tint = __gmp_expr<__mpz_struct [1], __mpz_struct [1]>]'
+PERF_SerialPerfectComputation.cpp:486:27:   required from 'process_D(const FullNamelist&)::<lambda()> [with T = __gmp_expr<__mpq_struct [1], __mpq_struct [1]>; Tint = __gmp_expr<__mpz_struct [1], __mpz_struct [1]>]'
+../src_number/Arithmetic_dispatch_types.h:89:48:   required from 'void add_rational_integer_arithmetics_by_library(ArithmeticDispatch&, F) [with bool with_boost = true; F = process_D(const FullNamelist&)::<lambda()>]'
+PERF_SerialPerfectComputation.cpp:484:46:   required from here
+PERF_SerialPerfectComputation.cpp:62:29: warning: loop variable 'key' of type 'const std::string&' {aka 'const std::__cxx11::basic_string<char>&'} binds to a temporary constructed from type 'const char* const' [-Wrange-loop-construct]
+   62 |     for (std::string const& key : {"FileGroupGeneratorRelation", "FileFaceSearch", "FileCellLowerBoundary", "FileCellUpperBoundary", "FileListLowerBoundary", "FileChainPartialContractingHomotopy", "FileChainBoundary", "FileChainSimplification"}) {
+      |                             ^~~
+PERF_SerialPerfectComputation.cpp:62:29: note: use non-reference type 'const std::string' {aka 'const std::__cxx11::basic_string<char>'} to make the copy explicit or 'const char* const&' to prevent copying
+
+link PERF_SerialPerfectComputation
+g++ -std=c++20 -Wall -Wextra -O3   PERF_SerialPerfectComputation.o -lm -lgmp -lgmpxx -pthread -L<WORKDIR>/pc_build/deps/bliss/build -lbliss -Wl,-rpath,<WORKDIR>/pc_build/deps/bliss/build -lboost_serialization <WORKDIR>/pc_build/deps/nauty-install/lib/libnauty.a -L<PATH>/lib -lmpi  -lboost_mpi -o PERF_SerialPerfectComputation
+OK: <WORKDIR>/pc_build/polyhedral_common/src_perfect/PERF_SerialPerfectComputation
+OK: <WORKDIR>/pc_build/pc_perfect_facets

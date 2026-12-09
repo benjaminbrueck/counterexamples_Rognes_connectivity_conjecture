@@ -1,0 +1,104 @@
+{
+  "certificate": "<WORKDIR>/cert/cert_N4_D8_det5_stars.json.gz",
+  "chi": "det",
+  "counts": {
+    "cells: forms B with Min(B) = Min(sigma) verified": 11521,
+    "complete: (k+1)-faces containing sigma": 1532235,
+    "complete: cells of R met as (k+1)-faces": 5915,
+    "complete: cells of S0": 104921,
+    "complete: facets containing sigma": 2757082,
+    "complete: stars": 300
+  },
+  "d": -2,
+  "expect": "4,-2,det,5",
+  "failures": [],
+  "k": 5,
+  "n": 4,
+  "phi(z)": "-2",
+  "polymake": "4.15 ppl.convex_hull",
+  "sha256": "2e455346203219cb11d68a8c7cdbb2b1601e9cc1fe3d2c19fbbfa4786f252152",
+  "star_shards": [
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0000.json.gz",
+      "sha256": "3e719c1da1c01d56c33dfac7254ae33dc138b6058b0bb9ea52a3231ff89994ea"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0001.json.gz",
+      "sha256": "7a0d56006797b17865d696755add26f19c676d515e38ddc9c21586774676f152"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0002.json.gz",
+      "sha256": "7386d3fd180835a1c06c29d0d890e047f15a10458858a17dc4b54be9135d895e"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0003.json.gz",
+      "sha256": "1548b82ed1e8113b5eb745bcef30d19b0d93dac13200d52258709d59fd5decc7"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0004.json.gz",
+      "sha256": "943e4efa50ff3d69ef76ad73b21c187f85a1948f9f497089bec3d2a705db316d"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0005.json.gz",
+      "sha256": "2caa2bc44c106ddbed8751729b208e6587b3edf9302f7490bd0d5f94edd6bb43"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0006.json.gz",
+      "sha256": "f5f7a26a624eb7e9f89eebcbce101eac57ca21155daf3b5c308cac0fec054f9d"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0007.json.gz",
+      "sha256": "3259d1ff4e939fae75a0e780c77af782145beb9521a8f247eb74195f5499466f"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0008.json.gz",
+      "sha256": "8a52732d2648d604915e0354f5fa3eeaba9eea44ae30e03695a269531a8af999"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0009.json.gz",
+      "sha256": "e51d1ab1aa9cdd04ed8ca4436afb088eb1edbf3df44b261fec3d78c3c2444842"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0010.json.gz",
+      "sha256": "d998ea817d33d0d5c0c958d380afeb78f0997906ce1329ab84a227e2926df76f"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0011.json.gz",
+      "sha256": "25be8722300f58ae9d5d99b232b9b91e9d1c0744987e15eac23eb10217a0099a"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0012.json.gz",
+      "sha256": "6b2c3cb0aba834de8af1151552b9a4eeae4d0126f8acbe872e32ca34fd14cb8f"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0013.json.gz",
+      "sha256": "4516f10b6c18fe09919d39412f1b5a4b426cd1becc2158bca65ef924f925e7c4"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0014.json.gz",
+      "sha256": "8f1266bf41229af0d4649d02d654dfd11e27cbfa96245eeab701a5421b22ea18"
+    },
+    {
+      "path": "cert_N4_D8_det5_stars.stars-0015.json.gz",
+      "sha256": "92a6f6cd60a219ef44625f53b57d6a0704d5416b673f094f6b71cf56448c51f7"
+    }
+  ],
+  "star_shards_checked": true,
+  "trusted": [
+    "inputs: the Voronoi decomposition (cells = faces of perfect cones; a well-rounded set Min(B), B positive definite, is the set of minimal vectors of a cell, by Koecher, Math. Ann. 141 (1960), Satz 1), the separation lemma for perfect cones and the star lemma derived from it (Corollary 3.9, step complete), the boundary sign rule; H_k(V^chi) = H_{k-n+1}(GL_n(O); St_n(O) (x) Q_chi) (Voronoi homology = Steinberg homology)",
+    "completeness of polymake's facet lists (steps boundaries and complete: facets containing sigma)",
+    "completeness of Hecke's short_vectors (steps cells and complete: perfect forms)",
+    "correctness of FLINT/Nemo, AbstractAlgebra, JSON.jl, CodecZlib, SHA and of this checker",
+    "the contents of the work directory: results of child processes found there for the same certificate and checker are reused"
+  ],
+  "verdict": "PASS",
+  "wall_time_s": {
+    "cells": 8.5,
+    "cocycle": 72.1,
+    "complete": 1864.1,
+    "cycle": 0.2,
+    "input": 7.2,
+    "pairing": 0.0,
+    "phi": 9.4
+  }
+}

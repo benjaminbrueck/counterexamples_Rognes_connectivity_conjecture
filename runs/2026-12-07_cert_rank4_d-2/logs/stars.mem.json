@@ -1,0 +1,14 @@
+{
+ "parent_hwm_gb": 0.9291152954101562,
+ "n_processes": 1,
+ "max_child_hwm_gb": 0.0,
+ "tree_rss_sum_max_gb": 0.768218994140625,
+ "top": [
+  {
+   "pid": 21159,
+   "cmd": "python3 export_stars.py <WORKDIR>/cert/cert_N4_D8_det5.json.gz <WORKDIR>/cert/cert_N4_D8_det5_stars.",
+   "hwm_kb": 974248,
+   "sampled": true
+  }
+ ]
+}

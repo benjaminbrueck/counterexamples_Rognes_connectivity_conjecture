@@ -1,0 +1,32 @@
+{
+ "parent_hwm_gb": 0.22350311279296875,
+ "n_processes": 4,
+ "max_child_hwm_gb": 0.2169647216796875,
+ "tree_rss_sum_max_gb": 0.570159912109375,
+ "top": [
+  {
+   "pid": 19127,
+   "cmd": "python3 export_stars.py <WORKDIR>/cert/cert_N4_D7_det5.json.gz <WORKDIR>/cert/cert_N4_D7_det5_stars.",
+   "hwm_kb": 234360,
+   "sampled": true
+  },
+  {
+   "pid": 19143,
+   "cmd": "<PATH>/python3 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=6, pipe_handle=11) --multi",
+   "hwm_kb": 227504,
+   "sampled": true
+  },
+  {
+   "pid": 19136,
+   "cmd": "<PATH>/python3 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=6, pipe_handle=8) --multip",
+   "hwm_kb": 226768,
+   "sampled": true
+  },
+  {
+   "pid": 19135,
+   "cmd": "<PATH>/python3 -c from multiprocessing.resource_tracker import main;main(5) ",
+   "hwm_kb": 15056,
+   "sampled": true
+  }
+ ]
+}

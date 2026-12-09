@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 0.003204345703125,
+ "n_processes": 19,
+ "max_child_hwm_gb": 1.6467170715332031,
+ "tree_rss_sum_max_gb": 1.7929878234863281,
+ "top": [
+  {
+   "pid": 18368,
+   "cmd": "python3 vor_pipeline.py -8 <WORKDIR>/pipe 3 ",
+   "hwm_kb": 1726708,
+   "sampled": true
+  },
+  {
+   "pid": 18387,
+   "cmd": "<PATH>/python3 -c import sys; from multiprocessing.forkserver import main; main(10, 11, ['__main__'], sys_argv=s",
+   "hwm_kb": 332636,
+   "sampled": true
+  },
+  {
+   "pid": 20980,
+   "cmd": "<PATH>/python3 -c import sys; from multiprocessing.forkserver import main; main(10, 11, ['__main__'], sys_argv=s",
+   "hwm_kb": 173564,
+   "sampled": true
+  },
+  {
+   "pid": 20978,
+   "cmd": "<PATH>/python3 -c import sys; from multiprocessing.forkserver import main; main(10, 11, ['__main__'], sys_argv=s",
+   "hwm_kb": 173384,
+   "sampled": true
+  },
+  {
+   "pid": 20979,
+   "cmd": "<PATH>/python3 -c import sys; from multiprocessing.forkserver import main; main(10, 11, ['__main__'], sys_argv=s",
+   "hwm_kb": 173184,
+   "sampled": true
+  },
+  {
+   "pid": 18388,
+   "cmd": "<PATH>/python3 -c import sys; from multiprocessing.forkserver import main; main(10, 11, ['__main__'], sys_argv=s",
+   "hwm_kb": 128076,
+   "sampled": true
+  }
+ ]
+}

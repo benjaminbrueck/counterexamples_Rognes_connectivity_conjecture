@@ -1,0 +1,15 @@
+2026-12-07T09:41:10Z START build
+2026-12-07T09:46:59Z END build exit 0
+2026-12-07T09:46:59Z START library
+2026-12-07T09:48:11Z END library exit 0
+2026-12-07T09:48:11Z START enum
+2026-12-07T10:51:57Z END enum exit 0
+2026-12-07T10:51:57Z START select
+2026-12-07T10:52:05Z END select exit 0
+2026-12-07T10:52:05Z START cells
+2026-12-07T10:52:35Z END cells exit 0
+2026-12-07T10:52:35Z START stars
+2026-12-07T11:11:42Z END stars exit 0
+2026-12-07T11:11:42Z START check
+2026-12-07T11:38:14Z END check exit 0
+2026-12-07T11:38:14Z FINAL: build=exit0(348s) library=exit0(72s) enum=exit0(3826s) select=exit0(8s) cells=exit0(30s) stars=exit0(1147s) check=exit0(1592s)

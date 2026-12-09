@@ -14,7 +14,7 @@ next to them (shard_<sha256 prefix>.jsonl.gz, copy_shard_*.jsonl.gz), plus expec
 case -> {"what", "file", "tags", "options"}.
 Static controls (committed files that this script does not write; their expected.json entries are copied from the
 committed expected.json): input_duplicate_key (a hand-edited text: the repeated key "k" inserted in the stored key
-order of the certificate, which the fixtures, written with sorted keys, no longer record), pairing_z_boundary_n2_d-7_det,
+order of the certificate, which the fixtures, written with sorted keys, do not record), pairing_z_boundary_n2_d-7_det,
 pairing_z_boundary_n3_d-2_trivial, phi_equivalent_cells, pairing_z_cell_equivalent_to_phi_cell, phi_not_chi_orientable,
 phi_stabiliser_order_wrong, cocycle_unpaired_facet_equivalent_to_phi_cell.
 Usage: python3 make_negative_controls.py [--fixtures DIR] [--out DIR]     Runtime: seconds.

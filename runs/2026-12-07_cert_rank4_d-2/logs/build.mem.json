@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 0.002117156982421875,
+ "n_processes": 318,
+ "max_child_hwm_gb": 4.1933746337890625,
+ "tree_rss_sum_max_gb": 4.203609466552734,
+ "top": [
+  {
+   "pid": 18077,
+   "cmd": "<PATH>/cc1plus -quiet -I ../src_basic -I ../src_number -I ../src_matrix -I ../src_comb -I ",
+   "hwm_kb": 4397072,
+   "sampled": true
+  },
+  {
+   "pid": 18221,
+   "cmd": "<PATH>/cc1plus -quiet -I <WORKDIR>/pc_build/polyhedral_common/src_perfect -I <PATH>",
+   "hwm_kb": 3469036,
+   "sampled": true
+  },
+  {
+   "pid": 18116,
+   "cmd": "as -I ../src_basic -I ../src_number -I ../src_matrix -I ../src_comb -I ../src_graph -I ../src_group -I ../src_latt -I ..",
+   "hwm_kb": 189808,
+   "sampled": true
+  },
+  {
+   "pid": 8788,
+   "cmd": "<PATH>/cc1 -quiet -imultiarch x86_64-linux-gnu -D PIC traces.c -D_FORTIFY_SOURCE=3 -march=",
+   "hwm_kb": 172124,
+   "sampled": true
+  },
+  {
+   "pid": 9378,
+   "cmd": "<PATH>/cc1 -quiet -imultiarch x86_64-linux-gnu traces.c -D_FORTIFY_SOURCE=3 -march=granite",
+   "hwm_kb": 165808,
+   "sampled": true
+  },
+  {
+   "pid": 6175,
+   "cmd": "<PATH>/cc1plus -quiet -imultiarch x86_64-linux-gnu -MD CMakeFiles/bliss.dir/src/abstractgr",
+   "hwm_kb": 109724,
+   "sampled": true
+  }
+ ]
+}

@@ -46,7 +46,7 @@ METHOD (all decisions in exact Python integers / fractions.Fraction; no floating
     smallest support is taken.
  5. Independent verification (verify_file): re-reads the input file and checks, cell by cell and without any
     elimination data (three passes over the file, so the result does not depend on the order of its blocks;
-    CLI --verify-selection, old name --verify), d_n z = 0, phi o d_{n+1} = 0 on every contributing (n+1)-cell, phi(z) != 0, that z and phi
+    CLI --verify-selection, also accepted as --verify), d_n z = 0, phi o d_{n+1} = 0 on every contributing (n+1)-cell, phi(z) != 0, that z and phi
     live on contributing n-cells, and d_n o d_{n+1} = 0 on the contributing complex; it also counts the rho
     cells (all (n+1)-orbits listing a cell of supp phi among their faces, as export_cells.build_cert defines rho).
 
@@ -78,7 +78,7 @@ the class avoids the forbidden cells, the result contains some (reported as 'for
 valid selection.  Option --kernel-order cost (restricted mode): the kernel vectors are tested in order of exact
 weighted cost instead of the reachability support bound; --kernel-moves: the kernel vectors found to be coboundaries
 (exact test) are added to the local-search moves.  None of these options enters a decision: phi stays an exact
-cocycle in a fixed class (moves are exact coboundaries), and z, phi(z) and verify_file are exact as before.
+cocycle in a fixed class (moves are exact coboundaries), and z, phi(z) and verify_file are exact.
 Reported per selection ('star' stats): sum, max of wstar over supp phi, number of cells with wstar >= 100, number of
 forbidden cells.
 

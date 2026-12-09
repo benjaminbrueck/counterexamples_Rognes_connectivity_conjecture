@@ -1,0 +1,29 @@
+{
+ "verify": {
+  "rho_all": 5915,
+  "rho_contributing": 5719,
+  "cols_checked": 30577,
+  "dd_cols_checked": 30577,
+  "dropped_noncontrib": {
+   "d_5": [
+    5958,
+    559
+   ],
+   "d_6": [
+    10961,
+    238
+   ]
+  },
+  "z_noncontrib_rows": 0,
+  "phi(z)": "-2",
+  "supp_z": 4,
+  "supp_phi": 300,
+  "seconds": 1.3,
+  "verdict": "d_n z = 0, phi o d_{n+1} = 0, phi(z) != 0, d_n d_{n+1} = 0 (exact)"
+ },
+ "source": {
+  "file": "vor_N4_D8_dim3-6.json",
+  "sha256": "fa8fdca75a17128f5413a2f988d81d8b9f580bbb2043f058b28add89d10b4257"
+ },
+ "peak_rss_gb": 0.08
+}

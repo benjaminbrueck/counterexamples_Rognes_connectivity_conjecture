@@ -1,0 +1,54 @@
+2026-12-07T11:38:31Z START build
+2026-12-07T11:44:27Z END build
+d=57 D=57 S=1 P=-14
+2026-12-07T11:44:27Z d=57 start (cap 86400s)
+2026-12-07T12:28:09Z d=57 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 43:41.98
+d=19 D=76 S=0 P=-19
+2026-12-07T12:28:09Z d=19 start (cap 86400s)
+2026-12-07T12:54:44Z d=19 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 26:35.58
+d=69 D=69 S=1 P=-17
+2026-12-07T12:54:44Z d=69 start (cap 86400s)
+2026-12-07T12:56:23Z d=69 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:38.66
+d=14 D=56 S=0 P=-14
+2026-12-07T12:56:23Z d=14 start (cap 86400s)
+2026-12-07T12:57:02Z d=14 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:39.16
+d=33 D=33 S=1 P=-8
+2026-12-07T12:57:02Z d=33 start (cap 86400s)
+2026-12-07T12:57:33Z d=33 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.33
+d=41 D=41 S=1 P=-10
+2026-12-07T12:57:33Z d=41 start (cap 86400s)
+2026-12-07T12:58:14Z d=41 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.03
+d=11 D=44 S=0 P=-11
+2026-12-07T12:58:14Z d=11 start (cap 86400s)
+2026-12-07T12:58:23Z d=11 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.34
+d=37 D=37 S=1 P=-9
+2026-12-07T12:58:23Z d=37 start (cap 86400s)
+2026-12-07T12:58:34Z d=37 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.17
+d=29 D=29 S=1 P=-7
+2026-12-07T12:58:34Z d=29 start (cap 86400s)
+2026-12-07T12:58:38Z d=29 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.41
+d=7 D=28 S=0 P=-7
+2026-12-07T12:58:38Z d=7 start (cap 86400s)
+2026-12-07T12:58:41Z d=7 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.59
+d=6 D=24 S=0 P=-6
+2026-12-07T12:58:41Z d=6 start (cap 86400s)
+2026-12-07T12:58:44Z d=6 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.52
+d=17 D=17 S=1 P=-4
+2026-12-07T12:58:44Z d=17 start (cap 86400s)
+2026-12-07T12:58:47Z d=17 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.97
+d=21 D=21 S=1 P=-5
+2026-12-07T12:58:47Z d=21 start (cap 86400s)
+2026-12-07T12:58:48Z d=21 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.37
+d=13 D=13 S=1 P=-3
+2026-12-07T12:58:48Z d=13 start (cap 86400s)
+2026-12-07T12:58:49Z d=13 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.83
+d=3 D=12 S=0 P=-3
+2026-12-07T12:58:49Z d=3 start (cap 86400s)
+2026-12-07T12:58:50Z d=3 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.44
+d=2 D=8 S=0 P=-2
+2026-12-07T12:58:50Z d=2 start (cap 86400s)
+2026-12-07T12:58:50Z d=2 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.20
+d=5 D=5 S=1 P=-1
+2026-12-07T12:58:50Z d=5 start (cap 86400s)
+2026-12-07T12:58:50Z d=5 exit 0 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.18
+2026-12-07T12:58:50Z FINAL: run.sh finished for d=57 19 69 14 33 41 11 37 29 7 6 17 21 13 3 2 5 exit 0

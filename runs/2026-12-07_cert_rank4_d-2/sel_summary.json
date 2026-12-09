@@ -1,0 +1,149 @@
+{
+ "select": {
+  "n": 5,
+  "chi": "det",
+  "contributing": {
+   "4": 561,
+   "5": 5686,
+   "6": 30577
+  },
+  "dropped_noncontrib_rows": {
+   "d_5": [
+    5958,
+    559
+   ],
+   "d_6": [
+    10961,
+    238
+   ]
+  },
+  "restricted": {
+   "H": 904,
+   "rank": 874,
+   "core": [
+    2,
+    525
+   ],
+   "core_resolved": true,
+   "zero_rows": 30,
+   "tested": 30,
+   "order": "support",
+   "supp_phi_raw": 423,
+   "cost_phi_raw": 29848.42,
+   "seconds": 0.2,
+   "H_minus_forbidden": false
+  },
+  "step3": {
+   "local": {
+    "passes": 4,
+    "moves": 17,
+    "seconds": 0.0,
+    "supp_phi": 300,
+    "cost_phi": 25108.75,
+    "star": {
+     "supp": 300,
+     "wstar_total": 25108.75,
+     "wstar_max": 1768.0,
+     "n_wstar_ge_100": 50,
+     "forbidden_in_supp": 0
+    }
+   },
+   "lp": [
+    {
+     "guess": 399,
+     "exact": 399,
+     "exact_outside_guess": 0,
+     "after_local": 407,
+     "cost": 32481.17,
+     "seconds": 0.1
+    },
+    {
+     "guess": 399,
+     "exact": 399,
+     "exact_outside_guess": 0,
+     "after_local": 407,
+     "cost": 32481.17,
+     "seconds": 0.1
+    },
+    {
+     "guess": 300,
+     "exact": 300,
+     "exact_outside_guess": 0,
+     "after_local": 300,
+     "cost": 25108.75,
+     "seconds": 0.1
+    }
+   ],
+   "moves_extra": 0,
+   "chosen": "local",
+   "supp_phi": 300,
+   "cost_phi": 25108.75
+  },
+  "step4": {
+   "rank_d_n": 543,
+   "free": 5143,
+   "free_detecting": 4586,
+   "supp_phiB": 4586,
+   "seconds": 0.1
+  },
+  "result": {
+   "supp_z": 4,
+   "supp_phi": 300,
+   "cost_phi": 25108.75,
+   "star": {
+    "supp": 300,
+    "wstar_total": 25108.75,
+    "wstar_max": 1768.0,
+    "n_wstar_ge_100": 50,
+    "forbidden_in_supp": 0
+   },
+   "phi(z)": "-2",
+   "max_abs_z": "2",
+   "max_abs_phi": "2"
+  },
+  "seconds_total": 8.7,
+  "weights": {
+   "unit": false,
+   "power": 1.0,
+   "star_cap": null,
+   "forbidden": 0,
+   "kernel_order": "support",
+   "kernel_moves": false
+  },
+  "restrict": {
+   "plane_file": "plane_ranks.json",
+   "min_c": 3,
+   "H": 904,
+   "bias": 1000.0,
+   "supp_phi_outside_H": 0
+  },
+  "peak_rss_gb_after_select": 0.15
+ },
+ "source": {
+  "file": "vor_N4_D8_dim3-6.json",
+  "sha256": "fa8fdca75a17128f5413a2f988d81d8b9f580bbb2043f058b28add89d10b4257"
+ },
+ "verify": {
+  "rho_all": 5915,
+  "rho_contributing": 5719,
+  "cols_checked": 30577,
+  "dd_cols_checked": 30577,
+  "dropped_noncontrib": {
+   "d_5": [
+    5958,
+    559
+   ],
+   "d_6": [
+    10961,
+    238
+   ]
+  },
+  "z_noncontrib_rows": 0,
+  "phi(z)": "-2",
+  "supp_z": 4,
+  "supp_phi": 300,
+  "seconds": 1.4,
+  "verdict": "d_n z = 0, phi o d_{n+1} = 0, phi(z) != 0, d_n d_{n+1} = 0 (exact)"
+ },
+ "peak_rss_gb": 0.18
+}

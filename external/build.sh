@@ -10,7 +10,7 @@
 # The pinned commit is read from external/polyhedral_common/COMMIT.
 # Method: upstream's legacy Makefile in src_perfect/ (the top-level CMakeLists.txt requires cmake >= 3.30).
 #   Only PERF_SerialPerfectComputation is built (make PROGRAM=...); other programs: see README.md.
-# Environment overrides (all optional; defaults = Debian/Ubuntu system paths, as before):
+# Environment overrides (all optional; defaults = Debian/Ubuntu system paths):
 #   GMP_INCDIR (/usr/include), GMP_CXX_LINK ("-lgmp -lgmpxx"), BOOST_INCDIR (/usr/include),
 #   BOOST_LINK ("-lboost_serialization"), MPI_LINK_CPP ("-lboost_mpi"): passed to upstream's Makefile as they are
 #     (for non-system libraries put -L<dir> -Wl,-rpath,<dir> into the *_LINK variables).

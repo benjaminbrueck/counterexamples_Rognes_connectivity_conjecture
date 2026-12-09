@@ -3,7 +3,7 @@
 Usage:
   python3 make_orbit_table.py [--n N] OUT_PREFIX SOURCE [SOURCE ...]
     writes OUT_PREFIX.json (every number with its source file and sha256) and OUT_PREFIX.md (table).
-  e.g.  python3 code/bottomup/make_orbit_table.py runs/orbit_counts runs/2026-11-12_bu_D8/summary.json ...
+  e.g.  python3 code/bottomup/make_orbit_table.py OUT runs/2026-12-07_cert_rank4_d-2/logs/enum.log ...
 
 Notation: D = discriminant of the code (D=-8 is the ring O(d) with d=-2 in the paper's notation), n = rank,
 k = cell dimension, chi = trivial character ('triv', "orientable") or determinant ('det', "det-orientable").

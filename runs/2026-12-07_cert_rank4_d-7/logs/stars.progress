@@ -1,0 +1,26 @@
+2026-12-07 10:52:39 library N=4 D=-7: 120 lines/|Stab| 5040/56 orbits/106300 facets, 34 lines/|Stab| 16/14 orbits/104 facets, 28 lines/|Stab| 14/7 orbits/31 facets, 56 lines/|Stab| 336/18 orbits/2064 facets, 28 lines/|Stab| 42/3 orbits/31 facets
+2026-12-07 10:52:43 library store: 5/5 classes, 7 MB, 3 s
+2026-12-07 10:52:43 library store .cert_N4_D7_det5_stars.library.bin: 5 classes, 7 MB, all classes round-trip, 3 s
+2026-12-07 10:52:43 certificate loaded (3095 cells)
+2026-12-07 10:52:43 shard plan: 16 shards for 199 stars (predictor exponents 2.2, 1.1); predicted vertices (relative units) per shard: max 5.94e+04, mean 4.922e+04, largest star 5.94e+04
+2026-12-07 10:52:43 0 shards complete, 16 to compute
+2026-12-07 10:52:44 rho index: 1976 cells in 1005 invariant groups, 1 s, lines file 0 MB
+2026-12-07 10:52:44 computing 16 shards heaviest first: [0, 1, 2, 3, 4, 5, 6, 7] ...
+2026-12-07 10:54:15 [round 1] shard 0 done (1/16 this round, 90s elapsed, 0 deferred, 0 failed)
+2026-12-07 10:54:20 [round 1] shard 1 done (2/16 this round, 95s elapsed, 0 deferred, 0 failed)
+2026-12-07 10:55:42 [round 1] shard 2 done (3/16 this round, 177s elapsed, 0 deferred, 0 failed)
+2026-12-07 10:56:40 [round 1] shard 3 done (4/16 this round, 235s elapsed, 0 deferred, 0 failed)
+2026-12-07 10:58:48 [round 1] shard 4 done (5/16 this round, 363s elapsed, 0 deferred, 0 failed)
+2026-12-07 10:59:32 [round 1] shard 5 done (6/16 this round, 407s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:01:18 [round 1] shard 6 done (7/16 this round, 513s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:02:56 [round 1] shard 7 done (8/16 this round, 611s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:04:16 [round 1] shard 8 done (9/16 this round, 691s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:05:53 [round 1] shard 9 done (10/16 this round, 788s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:06:28 [round 1] shard 10 done (11/16 this round, 823s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:07:15 [round 1] shard 11 done (12/16 this round, 870s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:08:49 [round 1] shard 12 done (13/16 this round, 964s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:09:55 [round 1] shard 13 done (14/16 this round, 1030s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:11:19 [round 1] shard 14 done (15/16 this round, 1114s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:11:39 [round 1] shard 15 done (16/16 this round, 1134s elapsed, 0 deferred, 0 failed)
+2026-12-07 11:11:41 wrote <WORKDIR>/cert/cert_N4_D7_det5_stars.json.gz and 16 shards: 199 stars, unmatched cofaces 0, 1146.1s (this invocation)
+2026-12-07 11:11:41 FINAL: DONE (exit code 0, 1146 s)

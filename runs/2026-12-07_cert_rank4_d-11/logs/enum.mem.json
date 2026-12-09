@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 0.0037689208984375,
+ "n_processes": 72554,
+ "max_child_hwm_gb": 44.80196762084961,
+ "tree_rss_sum_max_gb": 76.45923233032227,
+ "top": [
+  {
+   "pid": 1745870,
+   "cmd": "python3 vor_pipeline.py -11 <WORKDIR>/pipe 20 --class-mem-gb 30 ",
+   "hwm_kb": 46978268,
+   "sampled": true
+  },
+  {
+   "pid": 1745999,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.forkserver import main; main(10, 11, ['__main__'], **{'sys",
+   "hwm_kb": 2705956,
+   "sampled": true
+  },
+  {
+   "pid": 1733981,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.forkserver import main; main(10, 11, ['__main__'], **{'sys",
+   "hwm_kb": 2533492,
+   "sampled": true
+  },
+  {
+   "pid": 1733986,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.forkserver import main; main(10, 11, ['__main__'], **{'sys",
+   "hwm_kb": 2533320,
+   "sampled": true
+  },
+  {
+   "pid": 1733988,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.forkserver import main; main(10, 11, ['__main__'], **{'sys",
+   "hwm_kb": 2533128,
+   "sampled": true
+  },
+  {
+   "pid": 1733989,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.forkserver import main; main(10, 11, ['__main__'], **{'sys",
+   "hwm_kb": 2533068,
+   "sampled": true
+  }
+ ]
+}

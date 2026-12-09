@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 34.87467956542969,
+ "n_processes": 293,
+ "max_child_hwm_gb": 15.87514877319336,
+ "tree_rss_sum_max_gb": 370.5474739074707,
+ "top": [
+  {
+   "pid": 4117350,
+   "cmd": "<PATH>/julia --project=<REPO_ROOT>/code/certificate <PATH>",
+   "hwm_kb": 36568752,
+   "sampled": true
+  },
+  {
+   "pid": 4121832,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -",
+   "hwm_kb": 16646300,
+   "sampled": true
+  },
+  {
+   "pid": 4121831,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -",
+   "hwm_kb": 15035208,
+   "sampled": true
+  },
+  {
+   "pid": 4121833,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -",
+   "hwm_kb": 14785464,
+   "sampled": true
+  },
+  {
+   "pid": 4121834,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -",
+   "hwm_kb": 14644528,
+   "sampled": true
+  },
+  {
+   "pid": 4121835,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -",
+   "hwm_kb": 13338396,
+   "sampled": true
+  }
+ ]
+}

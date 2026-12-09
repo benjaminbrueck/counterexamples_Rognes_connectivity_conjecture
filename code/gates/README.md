@@ -39,7 +39,7 @@ Purpose: first end-to-end test, including the determinant twist. DGGHSY has **no
 the target for the pipeline and are cross-checkable against the literature on Bianchi groups.
 
 Voronoi complex of $\mathrm{GL}_2(\mathcal O_D)$: cells of $n=1,2,3$ (projective dimension; top $n=N^2-1=3$).
-Cell orbit counts per dimension: to be fixed by the first reference run (not given in DGGHSY).
+Cell orbit counts per dimension: not given in DGGHSY.
 
 Expected rational cohomology (degrees $0,1,2$ of $\mathrm{GL}_2(\mathcal O_D)$):
 
@@ -187,5 +187,3 @@ Stabiliser orders, Table 12:
 - $n=13$: 2^2 (13), 2^6 3^1 (1), 2^3 (7), 2^2 3^1 (4), 2^4 (1), 2^3 3^1 (2), 2^6 (1), 2^5 3^2 (1), 2^9 (1)
 - $n=14$: 2^3 3^1 (2), 2^4 (2), 2^5 3^1 5^1 (1), 2^2 5^1 (1), 2^7 3^1 (1)
 - $n=15$: 2^10 3^2 5^1 (1), 2^11 3^1 (1)
-
-Pipeline outcomes: see the run folders under ../../runs/.

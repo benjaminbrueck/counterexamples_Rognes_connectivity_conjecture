@@ -6,7 +6,7 @@ Usage: python3 vor_pipeline.py D OUTDIR [workers=3] [--stage1-only | --stage2-on
     so the stages can run as separate jobs with different resources: rerun without the flag to continue)
   e.g. setsid nohup python3 vor_pipeline.py -7 /path/to/outdir 3 &
 Resume: rerun the same command; finished prefix files (stage 1) and
-    per-class files (stage 2; also the old layout chunk_*.json / cls/c*_*.json) are skipped, except per-class
+    per-class files (stage 2; also checkpoints written as chunk_*.json / cls/c*_*.json) are skipped, except per-class
     files k*.json recording an undecided class, which are recomputed (and overwritten).
 Stages: (1) basis classes: feasible rank-3 prefixes (C5), last column reduced by prefix symmetries (C6),
     sub-configuration filter on the 3-subsets containing the last coordinate (C5), exact canonical keys;
@@ -41,7 +41,7 @@ Stage 2 memory guard (--class-mem-gb G, default off = one multiprocessing Pool, 
     'worker died: ...' (+ time), exactly like other undecided classes: recomputed on resume (e.g. with a larger G),
     stage 3 refused ('STOP' line) while any is left.  The per-class computation and every decided record are the
     same as without the option.  Children raise their oom_score_adj (500), so a cgroup OOM kill hits a child before
-    the main process, and they exit when the parent dies (lifeline pipe; prctl PR_SET_PDEATHSIG on Linux).  Without the option the Pool code path is unchanged.  A budget needs the child to be
+    the main process, and they exit when the parent dies (lifeline pipe; prctl PR_SET_PDEATHSIG on Linux).  Without the option the Pool code path is used.  A budget needs the child to be
     polled in time: a class that allocates more than G within one poll interval (0.05 s) can overshoot G.
 Stage 2 intra-class checkpoints: stage2/ckpt/k<j>.rn<0|1>.pkl (class index j; rn = round_notpd retry flag), written
     atomically (tmp file, fsync, os.replace) by vor_lib.BasisPolytope.cells between frontier steps at most every
@@ -51,7 +51,7 @@ Stage 2 intra-class checkpoints: stage2/ckpt/k<j>.rn<0|1>.pkl (class index j; rn
     key, search parameters and constants, group order, constraints and stats at entry, sha256 of vor_lib.py,
     NOTPD_KMAX, scipy version) or that does not load is ignored.  Leftover '*.tmp' files in stage2/cls and
     stage2/ckpt are deleted at the start of stage 2.  The record's 'time' and 'cpu' cover only the resumed part.
-Stage 2 record 'stats' keys beyond the earlier ones: cert_lp (certificates found by the exact LP on a float support),
+Stage 2 record 'stats' keys: cert_lp (certificates found by the exact LP on a float support),
     cut_capped (cut rounds stopped at CERT_CAP bad lines), sv_lll (short-vector enumerations redone in an LLL basis
     after SV_NODE_BUDGET nodes).
 Memory (main process, stage 2): finished records are accounted (counts) on the fly; with --stage2-only none is kept,
@@ -224,7 +224,7 @@ def cost_rank(item):
 
 
 def stage2_class(args):
-    """One basis class -> record (identical computation to the old chunked worker).  Checkpoint: per-class file."""
+    """One basis class -> record (one checkpoint file per class).  Checkpoint: per-class file."""
     D, j, key, hs, idx, cpath = args
     if os.path.exists(cpath):
         rec = json.load(open(cpath))
@@ -234,11 +234,10 @@ def stage2_class(args):
     t, c0 = time.time(), time.process_time()
     h = des_h(hs)
     rec = {'key': key, 'index': idx, 'feasible': False, 'cells': []}
-    # First attempt = the former computation.  Only if it raises OverflowError (float() of an integer >= 2^1024
+    # First attempt without round_notpd.  Only if it raises OverflowError (float() of an integer >= 2^1024
     # in the float LP filter, caused by long 'notpd' cutting vectors, vor_lib.short_vectors) the class is
-    # recomputed from scratch with round_notpd=True (short cutting vectors; every decision exact as before).
-    # Before, any exception ended the class as undecided, so classes that did not raise are computed and
-    # recorded exactly as before (the key 'overflow_retry' exists only in recomputed records).
+    # recomputed from scratch with round_notpd=True (short cutting vectors; every decision exact).
+    # Any other exception ends the class as undecided (the key 'overflow_retry' exists only in recomputed records).
     ckdir = os.path.join(os.path.dirname(os.path.dirname(cpath)), 'ckpt')   # stage2/ckpt/k<j>.rn<0|1>.pkl
     ckp = lambda r: os.path.join(ckdir, os.path.basename(cpath)[:-5] + f'.rn{int(r)}.pkl')
     for rn in (False, True):
@@ -407,7 +406,7 @@ def remove_orphan_tmp(s2dir):
 
 
 def load_old_layout(items, s2dir):
-    """Records of the old chunked layout (chunk_*.json, cls/c<chunk>_<pos>.json); chunk c held items[c*CHUNK:...].
+    """Records of checkpoints in the chunked layout (chunk_*.json, cls/c<chunk>_<pos>.json); chunk c held items[c*CHUNK:...].
     Only records whose key equals the current item's key are accepted; undecided records are dropped, so that the
     class is recomputed (its new record goes to the per-class layout, which is read first on later resumes)."""
     got = {}
@@ -488,7 +487,7 @@ def main(D, outdir, workers, stage1_only=False, stage2_only=False, class_mem_gb=
     def keep(j, r):                                       # account, then keep only what stage 3 needs
         account(r)
         byidx[j] = None if stage2_only else {'cells': r['cells']}
-    old = load_old_layout(items, s2dir)                   # old layout (chunk files, c*_*.json) still honoured
+    old = load_old_layout(items, s2dir)                   # chunk files and c*_*.json are also read
     nold = len(old)
     for j, r in old.items():
         keep(j, r)
@@ -497,7 +496,7 @@ def main(D, outdir, workers, stage1_only=False, stage2_only=False, class_mem_gb=
     for j, (key, hs, idx) in enumerate(items):
         if j in byidx:
             continue
-        cpath = os.path.join(cdir, f'k{j:06d}.json')      # new layout: per-class file named by class index
+        cpath = os.path.join(cdir, f'k{j:06d}.json')      # per-class file named by class index
         if os.path.exists(cpath):
             r = json.load(open(cpath))
             if r['key'] == key and 'undecided' not in r:      # undecided records are recomputed

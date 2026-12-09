@@ -1,0 +1,38 @@
+{
+ "parent_hwm_gb": 0.12043380737304688,
+ "n_processes": 5,
+ "max_child_hwm_gb": 0.09571075439453125,
+ "tree_rss_sum_max_gb": 0.307861328125,
+ "top": [
+  {
+   "pid": 19095,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D7_dim3-6.json --restricted --jobs 2 --cert det 5 <PATH>",
+   "hwm_kb": 126284,
+   "sampled": true
+  },
+  {
+   "pid": 19103,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D7_dim3-6.json --restricted --jobs 2 --cert det 5 <PATH>",
+   "hwm_kb": 100360,
+   "sampled": true
+  },
+  {
+   "pid": 19104,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D7_dim3-6.json --restricted --jobs 2 --cert det 5 <PATH>",
+   "hwm_kb": 100076,
+   "sampled": true
+  },
+  {
+   "pid": 19112,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D7_dim3-6.json --restricted --jobs 2 --cert det 5 <PATH>",
+   "hwm_kb": 94028,
+   "sampled": true
+  },
+  {
+   "pid": 19113,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D7_dim3-6.json --restricted --jobs 2 --cert det 5 <PATH>",
+   "hwm_kb": 93752,
+   "sampled": true
+  }
+ ]
+}

@@ -4,7 +4,7 @@
 #   PC_BUILD_DIR: the directory written by external/build.sh (default: <repo>/.scratch/pc_build); it must contain
 #                 polyhedral_common/ (at the pinned commit) and deps/{eigen,bliss,nauty-install}.
 #   OUT_BINARY:   default PC_BUILD_DIR/pc_perfect_facets
-# Environment overrides (optional; defaults = system paths of Debian/Ubuntu, unchanged behaviour):
+# Environment overrides (optional; defaults = system paths of Debian/Ubuntu):
 #   GMP_INCDIR (/usr/include), BOOST_INCDIR (/usr/include), GMP_CXX_LINK ("-lgmp -lgmpxx"),
 #   BOOST_LINK ("-lboost_serialization"), MPI_LINK_CPP ("-lboost_mpi"),
 #   MPI_CFLAGS / MPI_LIBS (flags of the MPI installation, e.g. from `mpicxx --showme:compile|link`; default:

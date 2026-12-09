@@ -291,8 +291,8 @@ def find_ref_json(path):
 
 def load_stage2(outdir):
     """certified faces of the stage-2 checkpoints, in class order: (frozenset lines, point, wdim) list;
-    all layouts (old: chunk_*.json lists and per-class cls/c<chunk>_<pos>.json of unfinished chunks;
-    new: cls/k<index>.json per class); duplicates of a class (same key) are read once."""
+    all layouts (chunk_*.json lists and per-class cls/c<chunk>_<pos>.json of unfinished chunks;
+    cls/k<index>.json per class); duplicates of a class (same key) are read once."""
     s2 = os.path.join(outdir, 'stage2')
     recs = {}
     for p in sorted(glob.glob(os.path.join(s2, 'chunk_*.json'))):

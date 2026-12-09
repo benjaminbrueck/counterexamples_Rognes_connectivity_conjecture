@@ -12,8 +12,8 @@ Code accompanying the paper "Counterexamples to Rognes' connectivity conjecture"
 
 **Testing the checker.** Install as in `code/certificate/README.md`; the test suite runs on small certificates in about fifteen minutes.
 
-**Generating and checking a certificate** from scratch (build, perfect-form library, enumeration, selection, certificate, star data, check): `runs/2026-12-07_cert_rank4_d-7/run.sh`; usage, prerequisites, expected time and memory per step in the folder's `README.md`. For $d=-7$ about 2.5 h on 4 cores and 16 GB.
+**Generating and checking a certificate** from scratch (build, perfect-form library, enumeration, selection, certificate, star data, check): `runs/2026-12-07_cert_rank4_d-7/run.sh`; usage, prerequisites, expected time and memory per step in the folder's `README.md`. For $d=-7$ about 2 h on 4 cores and 16 GB.
 
 **Real quadratic rings.** `runs/2026-12-07_gl2_real_quadratic/` computes, with one program of polyhedral_common (`PERF_SerialPerfectComputation`, same pinned commit as `external/`), the Voronoi complex of $\mathrm{GL}_2(\mathcal O_F)$ and its rational Betti numbers (trivial coefficients, exact arithmetic) for 18 real quadratic rings $F=\mathbb Q(\sqrt d)$; the paper uses $b_2$. No certificate and no checker here: the result rests on the program.
 
-**Results.** The run folders contain the scripts; their summaries (verdicts, the value $\varphi(z)$, cell counts, measured resources, checksums of the large outputs) are added after the final runs. The large outputs (certificates, star data, enumeration output) will be published in a separate data record.
+**Results.** The run folders contain the scripts and the records of the runs from which the paper's numbers are taken: summaries (verdicts, the value $\varphi(z)$, cell counts, measured resources, checksums of the large outputs), logs, and the selection files. The large outputs (certificates, star data, enumeration output) will be published in a separate data record.

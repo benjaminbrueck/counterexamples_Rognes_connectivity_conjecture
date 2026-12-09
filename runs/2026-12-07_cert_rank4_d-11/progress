@@ -1,0 +1,24 @@
+2026-12-07T10:00:26Z SKIP build (driver binary exists)
+2026-12-07T10:00:26Z START library
+2026-12-07T17:04:17Z END library exit 0
+2026-12-07T17:04:17Z START enum
+2026-12-08T10:35:15Z END enum exit 0
+2026-12-08T10:35:15Z START select
+2026-12-08T11:02:44Z END select exit 0
+2026-12-08T11:02:44Z START cells
+2026-12-08T11:08:01Z END cells exit 0
+2026-12-08T11:08:01Z START stars
+2026-12-08T16:07:01Z END stars exit 0
+2026-12-08T16:07:01Z START check
+2026-12-08T16:07:03Z END check exit 1
+2026-12-08T16:07:03Z FAILED check (exit 1)
+2026-12-08T16:07:03Z FINAL: build=exit0(0s) library=exit0(25431s) enum=exit0(63058s) select=exit0(1649s) cells=exit0(316s) stars=exit0(17940s) check=exit1(2s)
+2026-12-08T22:11:19Z SKIP build (done)
+2026-12-08T22:11:19Z SKIP library (done)
+2026-12-08T22:11:19Z SKIP enum (done)
+2026-12-08T22:11:19Z SKIP select (done)
+2026-12-08T22:11:19Z SKIP cells (done)
+2026-12-08T22:11:19Z SKIP stars (done)
+2026-12-08T22:11:19Z START check
+2026-12-09T01:17:49Z END check exit 0
+2026-12-09T01:17:49Z FINAL: build=exit0(0s) library=exit0(25431s) enum=exit0(63058s) select=exit0(1649s) cells=exit0(316s) stars=exit0(17940s) check=exit0(11190s)

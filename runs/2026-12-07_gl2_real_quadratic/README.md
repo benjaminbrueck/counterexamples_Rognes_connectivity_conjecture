@@ -43,7 +43,7 @@ list of 18 is missing, or an input does not have verdict PASS.
 
 ## Outputs
 In this folder: `progress`, `env.txt` (commit and tag of the repository that was run, its remote URL, program sha256, versions,
-machine, cores, memory, `JOBS`), `build_env.txt` (record of the build), `build.log`, `summary.json`, `summarize.log`.
+machine, cores, memory, `JOBS`), `build_env.txt` (record of the build), `build.log`, `summary.json`, `summarize.log`; in the recorded run the second invocation ($d=73$) wrote its own copies in `logs/` (`*_d73.*`). Paths in these files are replaced by `<HOME>` (home directory), `<PATH>` (other absolute paths), `<REPO_ROOT>`, `<RUN_DIR>` (this folder) and `<WORKDIR>`. In the recorded run the operating-system kernel version written by the scripts was replaced by `<not recorded>` in `env.txt`, `build_env.txt` and their copies; nothing else was changed.
 Raw outputs stay in `WORKDIR/raw`; `summary.json` records their sha256 and size.
 
 ### summary.json
@@ -55,14 +55,14 @@ every ring has exit code 0, normal termination, no warnings, the $d\circ d=0$ te
 `rank_arithmetic`, sha256 and size of `d<d>.homology`, `d<d>.norb` (orbit counts) and `d<d>.cells` (cell list). The merged file
 has `environments` (one per invocation) and `invocation` in every ring entry.
 
-## Expected runtime and memory (measured in earlier runs of the same program, one core each, 4-core container with 15 GiB RAM)
-- Every ring except the three below: under 2 min and under 1.6 GB (2026-11-29/30).
-- $d=19$: 27 min; $d=57$: 45 min (2026-11-29).
-- $d=73$: 12 h 31 min (45075 s, alone on the machine), peak memory 12.5 GiB (13117864 kB), almost all of it in the homology step;
-  a 16 GB machine is marginal (2026-11-30).
-- Repeated runs gave byte-identical output files (checked for $d=6,14,37$ and for the cell list of $d=73$).
+## Runtime and memory of the recorded run
 
-## Results of the earlier runs (2026-11-29/30), for comparison
+One core per ring (`JOBS=1`), on a 4-core machine with 16473404 kB memory (Intel Xeon, `env.txt`). Numbers are from `summary.json`, `results[d].wall_s` and `peak_rss_MB` (GNU time, maximum resident set size in kB divided by 1024, i.e. MiB). The run had two invocations: the 17 rings other than $d=73$ in one (`invocation` 0; the 17 rings run one after the other), $d=73$ alone in the other (`invocation` 1, separate `env.txt` record, Intel Xeon at 2.10 GHz).
+- Every ring except the three below: under 2 min (longest: $d=69$, 98.7 s) and under 201 MiB.
+- $d=19$: 1595.6 s (26 min 36 s), 1124 MiB; $d=57$: 2622.0 s (43 min 42 s), 1540 MiB.
+- $d=73$: 50468 s (14 h 01 min 08 s), 12810.5 MiB (about 12.5 GiB).
+
+## Results (orbit counts and Betti numbers per ring)
 | d | D | orbits n=1..5 | perfect form classes | $b_1,\dots,b_5$ |
 |---|---|---|---|---|
 | 2 | 8 | 1, 5, 6, 4, 2 | 2 | 0,1,1,0,0 |

@@ -1,0 +1,16 @@
+2026-12-07 12:28:13 restricted export: N=4 D=-8 chi=det n=5 jobs=1 json=<WORKDIR>/pipe/vor_N4_D8_dim3-6.json selection=<WORKDIR>/sel/sel_N4_D8_det5.json |z|=4 |phi|=300 iso_limit=8
+2026-12-07 12:28:16 streamed {3: 43, 4: 661, 5: 5984, 6: 31537} in 3s; lower cells built (661, 5984); rho candidates (REF_JSON faces meet supp phi) 5915; peak RSS 0.26 GB
+2026-12-07 12:28:16 inv_index built [3s]
+2026-12-07 12:28:16 stage A: 119 chunks, 0 already done, 119 to do, jobs=1
+2026-12-07 12:28:17 stage A: 1/119 chunks, 1s elapsed, ETA 134s, worker cpu 1s
+2026-12-07 12:29:17 stage A: 55/119 chunks, 61s elapsed, ETA 71s, worker cpu 61s
+2026-12-07 12:30:18 stage A: 110/119 chunks, 123s elapsed, ETA 10s, worker cpu 121s
+2026-12-07 12:30:34 stage A: 119/119 chunks, 138s elapsed, ETA 0s, worker cpu 137s
+2026-12-07 12:30:35 stage A collected: cells 5919, facets {'rep': 41910, 'nonWR': 0}, per-facet producer coefficients compared 66719; self-check B pairs (this re-run, REF_JSON) {'triv': [26545, 26545], 'det': [37617, 37617]}
+12:30:35 cert: selection sel_N4_D8_det5.json checked against the recomputed coefficients: d_5 z = 0, phi o d_6 = 0 on 5719 chi-orientable cells, phi(z) = -2
+2026-12-07 12:30:35 stage B: 5602 cells (supp phi and facet representatives outside supp z), 113 chunks
+2026-12-07 12:30:35 stage B: 113 chunks, 0 already done, 113 to do, jobs=1
+2026-12-07 12:30:35 stage B: 1/113 chunks, 0s elapsed, ETA 26s, worker cpu 0s
+2026-12-07 12:30:51 stage B: 113/113 chunks, 16s elapsed, ETA 0s, worker cpu 16s
+2026-12-07 12:30:52 wrote <WORKDIR>/cert/cert_N4_D8_det5.json.gz (1568188 bytes); {'cells_per_dim': {'4': 10, '5': 5596, '6': 5915}, 'cells': 11521, 'supp_z': 4, 'supp_phi': 300, 'rho': 5915, 'phi_z': '-2', 'facets_checked': {'rep': 41910, 'nonWR': 0}, 'producer_coefficients_compared': 66719, 'selfcheckB_pairs': {'triv': [26545, 26545], 'det': [37617, 37617]}, 'cert_bytes': 1568188, 'cert_uncompressed_sha256': '6b92037925c529f25a93835f97cb95ce5b6b8bb5352689b0dc6bd8eddf427fa6', 'seconds': 159, 'peak_rss_parent_gb': 0.294844, 'peak_rss_children_gb': 0.0, 'jobs': 1}
+2026-12-07 12:30:52 FINAL: restricted export done, all self-checks passed

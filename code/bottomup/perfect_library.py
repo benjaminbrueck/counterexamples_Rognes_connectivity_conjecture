@@ -33,9 +33,8 @@ Stages and restart behaviour:
  * assemble: requires driver.done and valid checkpoints of all classes; writes the library JSON (key order and
    json.dump call as in build, driver_seconds taken from driver.done).
  * Neighbour identification (V4): the neighbour of a facet record is tested for equivalence with the class j printed
-   by polyhedral_common only (exact find_isos, first_only).  Earlier versions searched all classes if that failed;
-   every result other than j was an error anyway, so the only change is that the failure message is
-   'neighbour not equivalent to class j' without scanning the other classes.
+   by polyhedral_common only (exact find_isos, first_only); if that fails, the failure message is
+   'neighbour not equivalent to class j' (the other classes are not scanned).
  * distinct (V5, optional; needed only for a class count): pairwise GL_N(O)-inequivalence of all classes of a
    library.  Classes are bucketed by exact invariants independent of the class numbering (number of lines,
    |Stab|, number of facets, sorted facet-orbit sizes, determinant of the form); only pairs inside a bucket are
@@ -531,7 +530,7 @@ class DriverData:
 
 
 class ClassWork:
-    """everything verified for one class i (what build used to do for class i); neighbour cells built on demand."""
+    """everything verified for one class i (the checks of the build for class i); neighbour cells built on demand."""
 
     def __init__(self, F, N, dd, cache_size=128):
         self.F, self.N, self.dd = F, N, dd

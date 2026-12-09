@@ -1,0 +1,149 @@
+{
+ "select": {
+  "n": 5,
+  "chi": "det",
+  "contributing": {
+   "4": 160,
+   "5": 1039,
+   "6": 4457
+  },
+  "dropped_noncontrib_rows": {
+   "d_5": [
+    1381,
+    205
+   ],
+   "d_6": [
+    2299,
+    130
+   ]
+  },
+  "restricted": {
+   "H": 246,
+   "rank": 232,
+   "core": [
+    7,
+    584
+   ],
+   "core_resolved": true,
+   "zero_rows": 14,
+   "tested": 14,
+   "order": "support",
+   "supp_phi_raw": 209,
+   "cost_phi_raw": 14576.5,
+   "seconds": 0.0,
+   "H_minus_forbidden": false
+  },
+  "step3": {
+   "local": {
+    "passes": 3,
+    "moves": 12,
+    "seconds": 0.0,
+    "supp_phi": 199,
+    "cost_phi": 13998.0,
+    "star": {
+     "supp": 199,
+     "wstar_total": 13998.0,
+     "wstar_max": 623.0,
+     "n_wstar_ge_100": 44,
+     "forbidden_in_supp": 0
+    }
+   },
+   "lp": [
+    {
+     "guess": 207,
+     "exact": 207,
+     "exact_outside_guess": 0,
+     "after_local": 199,
+     "cost": 13998.0,
+     "seconds": 0.0
+    },
+    {
+     "guess": 207,
+     "exact": 207,
+     "exact_outside_guess": 0,
+     "after_local": 199,
+     "cost": 13998.0,
+     "seconds": 0.0
+    },
+    {
+     "guess": 199,
+     "exact": 199,
+     "exact_outside_guess": 0,
+     "after_local": 199,
+     "cost": 13998.0,
+     "seconds": 0.0
+    }
+   ],
+   "moves_extra": 0,
+   "chosen": "local",
+   "supp_phi": 199,
+   "cost_phi": 13998.0
+  },
+  "step4": {
+   "rank_d_n": 148,
+   "free": 891,
+   "free_detecting": 603,
+   "supp_phiB": 603,
+   "seconds": 0.0
+  },
+  "result": {
+   "supp_z": 2,
+   "supp_phi": 199,
+   "cost_phi": 13998.0,
+   "star": {
+    "supp": 199,
+    "wstar_total": 13998.0,
+    "wstar_max": 623.0,
+    "n_wstar_ge_100": 44,
+    "forbidden_in_supp": 0
+   },
+   "phi(z)": "-16",
+   "max_abs_z": "2",
+   "max_abs_phi": "24"
+  },
+  "seconds_total": 0.5,
+  "weights": {
+   "unit": false,
+   "power": 1.0,
+   "star_cap": null,
+   "forbidden": 0,
+   "kernel_order": "support",
+   "kernel_moves": false
+  },
+  "restrict": {
+   "plane_file": "plane_ranks.json",
+   "min_c": 3,
+   "H": 246,
+   "bias": 1000.0,
+   "supp_phi_outside_H": 0
+  },
+  "peak_rss_gb_after_select": 0.09
+ },
+ "source": {
+  "file": "vor_N4_D7_dim3-6.json",
+  "sha256": "c47db5d8ec515c8994e367b59f312c114a3942f09bd572cfeec6956172a613bd"
+ },
+ "verify": {
+  "rho_all": 1976,
+  "rho_contributing": 1812,
+  "cols_checked": 4457,
+  "dd_cols_checked": 4457,
+  "dropped_noncontrib": {
+   "d_5": [
+    1381,
+    205
+   ],
+   "d_6": [
+    2299,
+    130
+   ]
+  },
+  "z_noncontrib_rows": 0,
+  "phi(z)": "-16",
+  "supp_z": 2,
+  "supp_phi": 199,
+  "seconds": 0.2,
+  "verdict": "d_n z = 0, phi o d_{n+1} = 0, phi(z) != 0, d_n d_{n+1} = 0 (exact)"
+ },
+ "peak_rss_gb": 0.1
+}

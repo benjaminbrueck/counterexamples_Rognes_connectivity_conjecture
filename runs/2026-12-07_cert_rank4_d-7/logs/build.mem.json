@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 0.002185821533203125,
+ "n_processes": 364,
+ "max_child_hwm_gb": 4.193264007568359,
+ "tree_rss_sum_max_gb": 4.20343017578125,
+ "top": [
+  {
+   "pid": 18083,
+   "cmd": "<PATH>/cc1plus -quiet -I ../src_basic -I ../src_number -I ../src_matrix -I ../src_comb -I ",
+   "hwm_kb": 4396956,
+   "sampled": true
+  },
+  {
+   "pid": 18210,
+   "cmd": "<PATH>/cc1plus -quiet -I <WORKDIR>/pc_build/polyhedral_common/src_perfect -I <PATH>",
+   "hwm_kb": 3453156,
+   "sampled": true
+  },
+  {
+   "pid": 18105,
+   "cmd": "as -I ../src_basic -I ../src_number -I ../src_matrix -I ../src_comb -I ../src_graph -I ../src_group -I ../src_latt -I ..",
+   "hwm_kb": 184424,
+   "sampled": true
+  },
+  {
+   "pid": 8785,
+   "cmd": "<PATH>/cc1 -quiet -imultiarch x86_64-linux-gnu -D PIC traces.c -D_FORTIFY_SOURCE=3 -march=",
+   "hwm_kb": 176276,
+   "sampled": true
+  },
+  {
+   "pid": 9380,
+   "cmd": "<PATH>/cc1 -quiet -imultiarch x86_64-linux-gnu traces.c -D_FORTIFY_SOURCE=3 -march=granite",
+   "hwm_kb": 155524,
+   "sampled": true
+  },
+  {
+   "pid": 16997,
+   "cmd": "<PATH>/cc1 -quiet -imultiarch x86_64-linux-gnu -D MAXN=WORDSIZE -D WORDSIZE=16 genposetg.c",
+   "hwm_kb": 127212,
+   "sampled": true
+  }
+ ]
+}

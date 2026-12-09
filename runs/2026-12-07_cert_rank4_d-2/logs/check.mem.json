@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 3.8281021118164062,
+ "n_processes": 18,
+ "max_child_hwm_gb": 2.8681640625,
+ "tree_rss_sum_max_gb": 7.726825714111328,
+ "top": [
+  {
+   "pid": 22056,
+   "cmd": "julia --project=<REPO_ROOT>/code/certificate <REPO_ROOT>/code/certificate/src/VoronoiCert.jl <PATH>",
+   "hwm_kb": 4014056,
+   "sampled": true
+  },
+  {
+   "pid": 22654,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -g1 --project=<REPO_ROOT>/code/c",
+   "hwm_kb": 3007488,
+   "sampled": true
+  },
+  {
+   "pid": 22528,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -g1 --project=<REPO_ROOT>/code/c",
+   "hwm_kb": 2862444,
+   "sampled": true
+  },
+  {
+   "pid": 23032,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -g1 --project=<REPO_ROOT>/code/c",
+   "hwm_kb": 2685988,
+   "sampled": true
+  },
+  {
+   "pid": 22229,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -g1 --project=<REPO_ROOT>/code/c",
+   "hwm_kb": 2661012,
+   "sampled": true
+  },
+  {
+   "pid": 22111,
+   "cmd": "<PATH>/julia -C native -J<PATH>/sys.so -g1 --project=<REPO_ROOT>/code/c",
+   "hwm_kb": 2607268,
+   "sampled": true
+  }
+ ]
+}

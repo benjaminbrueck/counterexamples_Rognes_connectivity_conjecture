@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 0.00257110595703125,
+ "n_processes": 24,
+ "max_child_hwm_gb": 13.810096740722656,
+ "tree_rss_sum_max_gb": 13.812667846679688,
+ "top": [
+  {
+   "pid": 1745379,
+   "cmd": "python3 perfect_library.py check <WORKDIR>/lib/lib_N4_D11.json ",
+   "hwm_kb": 14480936,
+   "sampled": true
+  },
+  {
+   "pid": 1744719,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.forkserver import main; main(10, 11, ['__main__'], **{'sys",
+   "hwm_kb": 10674232,
+   "sampled": true
+  },
+  {
+   "pid": 1745334,
+   "cmd": "python3 perfect_library.py assemble 4 -11 <WORKDIR>/lib/work <PATH>",
+   "hwm_kb": 1422536,
+   "sampled": true
+  },
+  {
+   "pid": 1724607,
+   "cmd": "<WORKDIR>/pc_build/pc_perfect_facets_lite pf_N4_D11.nml ",
+   "hwm_kb": 1165116,
+   "sampled": true
+  },
+  {
+   "pid": 1744721,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.forkserver import main; main(10, 11, ['__main__'], **{'sys",
+   "hwm_kb": 1156900,
+   "sampled": true
+  },
+  {
+   "pid": 1744731,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.forkserver import main; main(10, 11, ['__main__'], **{'sys",
+   "hwm_kb": 853164,
+   "sampled": true
+  }
+ ]
+}

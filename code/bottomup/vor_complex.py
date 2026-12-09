@@ -8,7 +8,7 @@ Checks done here: every spanning facet of every listed cone is itself a listed c
 signs independent of the transporting element (all isomorphisms tried); d o d = 0 exactly; mass formula.
 Facet matching in boundaries (and the duplicate test in classify): candidate representatives are restricted by
 exact Gamma-invariants (inv_key, lattice_key, sub_key; proofs in their docstrings) instead of a linear scan;
-find_isos still decides, on the equivalent-possible candidates in the original order, so all outputs are unchanged.
+find_isos still decides, on the equivalent-possible candidates in the original order, so the outputs do not depend on the invariants.
 Per-cell kernels (for parallel callers; the serial functions use the same kernels): classify_bucket (the duplicate
 test inside one bucket of equal Cell.inv; buckets are independent) with bydim_from_reps; stab_data / set_stab;
 cell_faces (the boundary of one cell from its lines, its contrib and the lower-dimensional representatives).

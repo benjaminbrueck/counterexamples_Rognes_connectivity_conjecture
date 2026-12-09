@@ -40,24 +40,24 @@ Prerequisites: a Linux machine with the system packages of `external/install_dep
 
 ## Outputs
 
-In this folder: `progress` (time-stamped; last line `FINAL: ...` with the exit status and wall time of each step), `env.txt` (commit and tag of the repository that was run, its remote URL, versions of compiler, Julia and Python packages, machine, cores, memory, jobs), `build_env.txt` (the build's own record), `logs/<step>.{log,time,mem.json}` (output; wall seconds and exit status; peak memory of the process tree), `check_summary.json` (the checker's summary), the selection files, and `summary.json`. Paths in these files are replaced by `<WORKDIR>` and `<REPO_ROOT>`.
+In this folder: `progress` (time-stamped; last line `FINAL: ...` with the exit status and wall time of each step), `env.txt` (commit and tag of the repository that was run, its remote URL, versions of compiler, Julia and Python packages, machine, cores, memory, jobs), `logs/<step>.{log,time,mem.json}` (output; wall seconds and exit status; peak memory of the process tree), `check_summary.json` (the checker's summary), the selection files, and `summary.json`. This recorded run has no `build_env.txt` (the script copied it before the build had written it); the output of the build is in `logs/build.log` and the compiler versions are in `env.txt`. Paths in these files are replaced by `<HOME>` (home directory), `<PATH>` (other absolute paths), `<REPO_ROOT>`, `<RUN_DIR>` (this folder) and `<WORKDIR>`. Command lines in `logs/*.mem.json` are cut at 120 characters by the memory monitor; a path cut off at the end is replaced by `<PATH>`. In the recorded run the operating-system kernel version written by the scripts was replaced by `<not recorded>` in `env.txt` and its copies; nothing else was changed.
 
 `summary.json` (written by `summarize.py`): `verdict` (PASS only if every step exited 0 and the checker verdict is PASS; otherwise FAIL with the reasons in `overall.problems`), `exit_codes`, $\varphi(z)$ and all counts from the checker's summary, per step the measured wall time and peak memory (`memwatch.py` samples `/proc`; shortest steps may be recorded as 0), cores and jobs, commit and tag, the selection summaries, and the size and sha256 of every large output (enumeration output, library, selection, certificate, star shards; for the two certificate files also the sha256 of the uncompressed content). Large files stay in `WORKDIR`.
 
-## Expected runtime and memory (measured in earlier runs of the same steps)
+## Runtime and memory of the recorded run
 
-Machine of the measurements: 4 cores, 15-16 GB RAM, container. Dates are those of the measurements.
+Machine: 4 cores, 16473404 kB memory, Intel(R) Xeon(R) Processor @ 2.30GHz. Workers per step (`jobs`): enum=3 library=1 cells=1 stars=1 check=2 shards=16.
 
-| step | expected wall time | measured | peak memory |
-|---|---|---|---|
-| build | about 6-9 min (as for d = -7) | 376 s for d = -7 (2026-11-28) | not recorded |
-| library | about 4 min | 247 s (2026-11-20); 228 s earlier | not recorded |
-| enum | about 6-8 h | not measured with the current code. Earlier code, 3-4 workers (2026-11-12): stage 1 919 s, stage 2 about 4.5 h, stage 3 3345 s on one core | stage 3 about 2-3 GB (earlier code, not profiled in production) |
-| select | under 1 min | 35 s (2026-11-19) | not recorded |
-| cells | about 4 min | 218 s with 1 job (2026-11-20) | process-tree sum 2.8 GB, single process 2.3 GB (2026-11-20) |
-| stars | about 70-80 min | 4588 s with 1 job (2026-11-20) | parent 0.93 GB (2026-11-20); process-tree sum 6.2 GB in an earlier run with the same job count (2026-11-20) |
-| check | about 51 min | 3059 s with 2 jobs (2026-11-20) | parent 4.51 GB, largest child 3.30 GB, process-tree sum 9.12 GB (2026-11-20) |
+Numbers are from `summary.json` (wall seconds and peak memory per step, measured by `memwatch.py`, which divides kB by 1048576: the values are GiB). Peak memory is given as parent process / largest single child process / maximum over time of the summed resident memory of the process tree.
 
-Total: about 9-11 h (sum of the rows; the enumeration dominates). The step times of the current code were measured for the steps after the enumeration only; the enumeration time is from the earlier code.
+| step | wall time | peak memory in GiB (parent / largest child / process-tree sum) |
+|---|---|---|
+| build | 5 min 22 s (322.4 s) | 0.002 / 4.193 / 4.204 |
+| library | 3 min 52 s (232.3 s) | 0.003 / 0.772 / 0.766 |
+| enum | 2 h 37 min (9419.7 s) | 0.003 / 1.647 / 1.793 |
+| select | 36 s (36.1 s) | 0.002 / 0.142 / 0.145 |
+| cells | 2 min 42 s (162.2 s) | 0.281 / 0 / 0.28 |
+| stars | 57 min (3426.7 s) | 0.929 / 0 / 0.768 |
+| check | 33 min (1993.7 s) | 3.828 / 2.868 / 7.727 |
 
-In the run of 2026-11-20 (a different selection): 11521 cells, support of z 4 cells, support of phi 300 cells, 5915 cells in R, phi(z) = -2. The counts of the new run will differ with the selection; the exact verification and the checker's verdict decide.
+Total wall time: 4 h 19 min (15593.1 s), the sum of the steps above.

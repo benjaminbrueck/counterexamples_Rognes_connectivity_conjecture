@@ -1,0 +1,16 @@
+date_utc: 2026-12-07T09:38:42Z
+commit: 14d4f57ac57a2bd3d44ce86071c5b66c3d145667
+tag: freeze
+remote: https://github.com/benjaminbrueck/counterexamples_rognes_connectivity_conjecture
+working_tree_modified: no
+polyhedral_common_commit: 4f505fd4034db6abb9e1bd0c7a88fbe0c7ea3b04
+program_sha256: bad2f21725f50503c19ce668e2086ce23883efa484ddeddac2d9826b2f75b71e
+rings: 73
+jobs: 1
+cap_s: 86400
+kernel: <not recorded>
+cpu_model: Intel(R) Xeon(R) Processor @ 2.10GHz
+cores: 4
+memory_total_kb: 16473404
+compiler: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+python: Python 3.13.18

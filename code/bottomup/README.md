@@ -37,7 +37,7 @@ This code was developed independently; no code is shared with those works, and i
 - `make_orbit_table.py`: table of orbit counts, orientable counts, boundary ranks and $H_k$ per $d$ from run summaries, progress logs or full JSONs (`python3 make_orbit_table.py OUT_PREFIX SOURCE...`; `--selftest`); writes `OUT_PREFIX.md` and `OUT_PREFIX.json` with source path and sha256 of every number.
 - `pilot.py`: timing/feasibility pilot for `vor_pipeline.py`.
 - `COMPLETENESS.md`: the completeness argument as a standalone text.
-- `TESTS.md`: list of the tests of this code with run folders.
+- `TESTS.md`: list of the tests of this code with the code that performs them.
 - `requirements.txt`: tested versions (Python 3.13, numpy, scipy, python-flint).
 
 Nothing is written into this folder; every output location is an argument.
@@ -87,7 +87,7 @@ python3 sparse_cert.py INPUT CHI N --out SEL.json --restrict PLANES.json MINC [-
                        [--weight-power P] [--kernel-order support|cost] [--kernel-moves]
 ```
 - `INPUT`: JSON of `vor_complex.dump_json` (plain or `.gz`, streamed) or a per-cell export of `export_cells.py`. `CHI`: coefficient system (e.g. det); `N`: degree $n$ of the class.
-- `--verify-selection` (old name `--verify` still accepted): re-reads `INPUT` (three passes, so the result does not depend on the order of the cell blocks in the file) and checks, without elimination data, $d_nz=0$, $\varphi\circ d_{n+1}=0$ on every contributing $(n+1)$-cell, $\varphi(z)\ne0$, $d_n\circ d_{n+1}=0$, and counts the `rho` cells. It runs after every selection unless `--no-verify`.
+- `--verify-selection` (also accepted as `--verify`): re-reads `INPUT` (three passes, so the result does not depend on the order of the cell blocks in the file) and checks, without elimination data, $d_nz=0$, $\varphi\circ d_{n+1}=0$ on every contributing $(n+1)$-cell, $\varphi(z)\ne0$, $d_n\circ d_{n+1}=0$, and counts the `rho` cells. It runs after every selection unless `--no-verify`.
 - `--plane-ranks OUT`: writes the plane rank $c$ of each contributing $n$-cell (input for `--restrict`).
 - `--restrict PLANES MINC`: searches the cocycle among the $n$-cells with plane rank $c\ge$ `MINC`: the left kernel of $d_{n+1}$ restricted to those rows is computed (each vector is a cocycle of the whole complex) and its basis vectors are tested exactly for being coboundaries; the first non-coboundary is the starting cocycle. The subset is a search heuristic, not part of the proof. If no basis vector is a non-coboundary, the search reports failure.
 - `--bias B` (with `--restrict`): heuristic weights of $n$-cells outside the subset are multiplied by `B`.

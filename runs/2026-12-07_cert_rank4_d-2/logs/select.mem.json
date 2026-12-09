@@ -1,0 +1,32 @@
+{
+ "parent_hwm_gb": 0.002323150634765625,
+ "n_processes": 4,
+ "max_child_hwm_gb": 0.14218521118164062,
+ "tree_rss_sum_max_gb": 0.14450836181640625,
+ "top": [
+  {
+   "pid": 21078,
+   "cmd": "python3 sparse_cert.py <WORKDIR>/pipe/vor_N4_D8_dim3-6.json det 5 --out <WORKDIR>/sel/sel_N4_D8_det5",
+   "hwm_kb": 149092,
+   "sampled": true
+  },
+  {
+   "pid": 21066,
+   "cmd": "python3 sparse_cert.py <WORKDIR>/pipe/vor_N4_D8_dim3-6.json -8 5 --plane-ranks <WORKDIR>/sel/plane_r",
+   "hwm_kb": 124980,
+   "sampled": true
+  },
+  {
+   "pid": 21087,
+   "cmd": "python3 sparse_cert.py --verify-selection <WORKDIR>/pipe/vor_N4_D8_dim3-6.json <WORKDIR>/sel/sel_N4_",
+   "hwm_kb": 53316,
+   "sampled": true
+  },
+  {
+   "pid": 21064,
+   "cmd": "bash runs/2026-12-07_cert_rank4_d-2/run.sh <REPO_ROOT> <WORKDIR> ",
+   "hwm_kb": 2436,
+   "sampled": true
+  }
+ ]
+}

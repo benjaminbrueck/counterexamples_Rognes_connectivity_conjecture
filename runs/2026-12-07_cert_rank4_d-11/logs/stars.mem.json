@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 14.891613006591797,
+ "n_processes": 66,
+ "max_child_hwm_gb": 2.2129592895507812,
+ "tree_rss_sum_max_gb": 122.17236328125,
+ "top": [
+  {
+   "pid": 1738385,
+   "cmd": "python3 export_stars.py <WORKDIR>/cert/cert_N4_D11_det5.json.gz <PATH>",
+   "hwm_kb": 15614988,
+   "sampled": true
+  },
+  {
+   "pid": 1739131,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=6, pipe_han",
+   "hwm_kb": 2320456,
+   "sampled": true
+  },
+  {
+   "pid": 1739130,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=6, pipe_han",
+   "hwm_kb": 2314620,
+   "sampled": true
+  },
+  {
+   "pid": 1739122,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=6, pipe_han",
+   "hwm_kb": 2286208,
+   "sampled": true
+  },
+  {
+   "pid": 1739123,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=6, pipe_han",
+   "hwm_kb": 2276908,
+   "sampled": true
+  },
+  {
+   "pid": 1739132,
+   "cmd": "<HOME>/venv_vor/bin/python3 -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=6, pipe_han",
+   "hwm_kb": 2235420,
+   "sampled": true
+  }
+ ]
+}

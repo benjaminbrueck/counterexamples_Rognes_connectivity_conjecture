@@ -8,7 +8,7 @@
   `basic_common_cpp` `2bf62eb1050663739bb43b1aa2bb541f0240ca51`, `permutalib`
   `ffb9eb45d418e48dd64de6f304e2d7bacb45d337` (plus the hash-map submodules of `basic_common_cpp`; all listed in
   the `env.txt` that `build.sh` writes).
-- Upstream code is never edited; `patches/` is empty (no patch needed so far).
+- Upstream code is never edited; `patches/` is empty.
 
 ### Dependencies (versions used for the build on Ubuntu 24.04.5)
 

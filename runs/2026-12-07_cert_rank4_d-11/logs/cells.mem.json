@@ -1,0 +1,44 @@
+{
+ "parent_hwm_gb": 3.1683616638183594,
+ "n_processes": 129,
+ "max_child_hwm_gb": 3.141693115234375,
+ "tree_rss_sum_max_gb": 204.20720672607422,
+ "top": [
+  {
+   "pid": 1738009,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D11_dim3-6.json --restricted --jobs 64 --cert ",
+   "hwm_kb": 3322268,
+   "sampled": true
+  },
+  {
+   "pid": 1738319,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D11_dim3-6.json --restricted --jobs 64 --cert ",
+   "hwm_kb": 3294304,
+   "sampled": true
+  },
+  {
+   "pid": 1738286,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D11_dim3-6.json --restricted --jobs 64 --cert ",
+   "hwm_kb": 3294204,
+   "sampled": true
+  },
+  {
+   "pid": 1738285,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D11_dim3-6.json --restricted --jobs 64 --cert ",
+   "hwm_kb": 3294204,
+   "sampled": true
+  },
+  {
+   "pid": 1738282,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D11_dim3-6.json --restricted --jobs 64 --cert ",
+   "hwm_kb": 3294204,
+   "sampled": true
+  },
+  {
+   "pid": 1738281,
+   "cmd": "python3 export_cells.py <WORKDIR>/pipe/vor_N4_D11_dim3-6.json --restricted --jobs 64 --cert ",
+   "hwm_kb": 3294204,
+   "sampled": true
+  }
+ ]
+}

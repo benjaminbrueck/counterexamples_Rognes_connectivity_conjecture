@@ -40,24 +40,26 @@ Prerequisites: a Linux machine with the system packages of `external/install_dep
 
 ## Outputs
 
-In this folder: `progress` (time-stamped; last line `FINAL: ...` with the exit status and wall time of each step), `env.txt` (commit and tag of the repository that was run, its remote URL, versions of compiler, Julia and Python packages, machine, cores, memory, jobs), `build_env.txt` (the build's own record), `logs/<step>.{log,time,mem.json}` (output; wall seconds and exit status; peak memory of the process tree), `check_summary.json` (the checker's summary), the selection files, and `summary.json`. Paths in these files are replaced by `<WORKDIR>` and `<REPO_ROOT>`.
+In this folder: `progress` (time-stamped; last line `FINAL: ...` with the exit status and wall time of each step), `env.txt` (commit and tag of the repository that was run, its remote URL, versions of compiler, Julia and Python packages, machine, cores, memory, jobs), `build_env.txt` (the build's own record), `logs/<step>.{log,time,mem.json}` (output; wall seconds and exit status; peak memory of the process tree), `check_summary.json` (the checker's summary), the selection files, and `summary.json`. Paths in these files are replaced by `<HOME>` (home directory), `<PATH>` (other absolute paths), `<REPO_ROOT>`, `<RUN_DIR>` (this folder) and `<WORKDIR>`. Command lines in `logs/*.mem.json` are cut at 120 characters by the memory monitor; a path cut off at the end is replaced by `<PATH>`. In the recorded run the steps ran on 64 cores of a cluster node (the scheduler's allocation); `env.txt` and `summary.json` say `cores: 1` because `nproc` honours `OMP_NUM_THREADS=1`, which the job set for the worker processes, and `env.txt` describes the node of the last job (the check step; the earlier steps ran in a separate job on another node of the same cluster partition). In the recorded run the operating-system kernel version written by the scripts was replaced by `<not recorded>` in `env.txt`, `build_env.txt` and their copies; nothing else was changed.
 
 `summary.json` (written by `summarize.py`): `verdict` (PASS only if every step exited 0 and the checker verdict is PASS; otherwise FAIL with the reasons in `overall.problems`), `exit_codes`, $\varphi(z)$ and all counts from the checker's summary, per step the measured wall time and peak memory (`memwatch.py` samples `/proc`; shortest steps may be recorded as 0), cores and jobs, commit and tag, the selection summaries, and the size and sha256 of every large output (enumeration output, library, selection, certificate, star shards; for the two certificate files also the sha256 of the uncompressed content). Large files stay in `WORKDIR`.
 
-## Expected runtime and memory (measured in earlier runs of the same steps)
+## Runtime and memory of the recorded run
 
-Machine of the measurements: measured on cluster nodes (AMD EPYC, 64 cores used by the later steps) as noted per row. Dates are those of the measurements.
+Machine: cluster node(s) with AMD EPYC 9654 96-Core Processor; total memory of the node 1584807488 kB (about 1.5 TiB); `env.txt` and `summary.json` say `cores: 1` (see Outputs: 64 cores were allocated). Workers per step (`jobs`): enum=20 library=16 cells=64 stars=64 check=62 shards=256.
 
-| step | expected wall time | measured | peak memory |
-|---|---|---|---|
-| build | not measured for this ring | not applicable: the driver is the same as for the other rings (376 s for d = -7, 2026-11-28) | not recorded |
-| library | about 9.3 h | driver 8 h 15 min on 1 core, then verification 1 h 03 min on 16 cores (2026-11-17/18) | driver 1.2 GB; verification 14.9 GB |
-| enum | not measured end to end (see the parts) | stage 1 16748 s on 3 cores; stage 2 final part 2 h 33 min on 20 cores, in total about 100-200 core-hours; stage 3 1 h 34 min on 32 cores, 18.1 CPU-h (2026-11-13 to 2026-11-17) | stage 2 final part 10.5 GB; stage 3 main process 45 GB, whole job 104 GB |
-| select | about 33 min | plane ranks about 18 min, selection about 14 min, verification 35 s, one core (2026-11-18) | 1.56 GB |
-| cells | about 6 min | 355 s with 64 workers (2026-11-20) | not recorded |
-| stars | about 4.8 h | 17347 s with 64 workers and 256 shards (2026-11-20) | whole job 87.3 GB (maximum resident, all processes); worker peak 2.26 GB |
-| check | about 3.9 h | 14030 s with 62 child processes (2026-11-20) | whole job 470.6 GiB (maximum resident, all processes) |
+Numbers are from `summary.json` (wall seconds and peak memory per step, measured by `memwatch.py`, which divides kB by 1048576: the values are GiB). Peak memory is given as parent process / largest single child process / maximum over time of the summed resident memory of the process tree.
 
-Total: not measured end to end; the rows sum to roughly 35-40 h on a 64-core node. The steps were measured as separate jobs with the code and inputs of that time; the sums are estimates, not a measurement of one end-to-end run.
+| step | wall time | peak memory in GiB (parent / largest child / process-tree sum) |
+|---|---|---|
+| build | built beforehand; not timed | not recorded |
+| library | 7 h 03 min (25430.6 s) | 0.003 / 13.81 / 13.813 |
+| enum | 17 h 30 min (63058.3 s) | 0.004 / 44.802 / 76.459 |
+| select | 27 min (1649 s) | 0.003 / 1.486 / 1.476 |
+| cells | 5 min 16 s (316.4 s) | 3.168 / 3.142 / 204.207 |
+| stars | 4 h 59 min (17940.2 s) | 14.892 / 2.213 / 122.172 |
+| check | 3 h 06 min (11190.1 s) | 34.875 / 15.875 / 370.547 |
 
-In the run of 2026-11-20 (a different selection): 313406 cells, support of z 32 cells, support of phi 6447 cells, 179216 cells in R, phi(z) = -10, 6447 stars with 22921854 vertices. The counts of the new run will differ with the selection; the exact verification and the checker's verdict decide.
+Total wall time: 33 h 13 min (119584.6 s), the sum of the steps above; the run consisted of two scheduler jobs, so the sum excludes time in the queue.
+
+The `select` step took plane ranks 931 s, selection 667 s, verification 51 s; the `library` step: driver 23949 s, verify 802 s, assemble check 679 s (`summary.json`, `substeps_s`).

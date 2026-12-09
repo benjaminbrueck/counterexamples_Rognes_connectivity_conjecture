@@ -112,8 +112,8 @@ Q0, Q1 = fmpq(0), fmpq(1)
 # reported infeasible/unbounded; or no exact decision) the next attempt runs; after the last one the face is
 # Undecided (exception, never a silent rejection).  Settings change speed, the stored rational point and which
 # lattice vectors are added to S, never a decision.  First attempt: dual simplex without presolve (about 1.7x
-# faster per LP on rank-4 relint LPs, same optimal values); then the previous chain highs/highs-ipm/highs-ds
-# with HiGHS defaults, so every LP decided before is still decided.  Tolerances: HiGHS defaults (1e-7).
+# faster per LP on rank-4 relint LPs, same optimal values); then the chain highs/highs-ipm/highs-ds
+# with HiGHS defaults.  Tolerances: HiGHS defaults (1e-7).
 # Only if all of them fail: BasisPolytope.lp_scaled (column/row equilibration, t-coefficient 1; the formulation
 # here divides the t-coefficient by the row maximum, which HiGHS drops below 1e-9 for rows with entries > 1e9),
 # then BasisPolytope.exact_simplex (exact rational LP; always decides unless its iteration cap is hit).
@@ -1310,10 +1310,9 @@ class BasisPolytope:
         base = 2 * self.off + 1
         # Line code = sum_k (digit_k + off) base^k, digits = e * (1,w)-coordinates of unit multiples of B-coordinates
         # c_i with |c_i| <= 1 (codes are taken of S_B lines only), so in [-off, off]: injective in either dtype.
-        # int64 whenever base^(2N) < 2^62 (exactly the former code, which asserted this); otherwise (e.g. D=-11,
+        # int64 whenever base^(2N) < 2^62; otherwise (e.g. D=-11,
         # exponent e=37, base^8 ~ 6.6e18) the same integers as Python ints in object arrays.  The codes, keys,
-        # stabilisers and orbit representatives are the same integers/sets, so every input that passed the
-        # former assert is computed exactly as before.
+        # stabilisers and orbit representatives are the same integers/sets in both cases.
         if base ** (2 * N) < 2 ** 62:
             self.pw = np.array([base ** k for k in range(2 * N)], dtype=np.int64).reshape(N, 2)
         else:
