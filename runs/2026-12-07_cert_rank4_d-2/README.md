@@ -29,6 +29,18 @@ The first command computes, for every contributing 5-cell, its plane rank (a heu
 
 ## Regenerate
 
+Prerequisites: a Linux machine with the system packages of `external/install_deps.sh` and network access to github.com and gitlab.com for the build; Python 3 with `code/bottomup/requirements.txt` (python-flint, numpy, scipy); awk; Julia 1.12.2 with the packages of `code/certificate`, installed as in Section 5 of `code/certificate/README.md`; if `JULIA_DEPOT_PATH` is set there, it must also be set when `run.sh` runs.
+
+**This folder is in the state after our recorded run.** Besides the scripts (`run.sh`, `memwatch.py`, `summarize.py`, `params.json`) and this README, it contains the outputs of that run: `logs/`, `progress`, `env.txt`, `check_summary.json`, `summary.json` and the selection files. `run.sh` takes the records in `logs/` as finished steps. Started as it is, it skips every step and only repeats the recorded result.
+
+To restore the state before the recorded run and redo it, delete these outputs in this folder:
+
+```
+rm -rf logs progress env.txt build_env.txt check_summary.json summary.json sel_N4_D8_det5.json sel_summary.json verify_summary.json
+```
+
+Then run `bash run.sh REPO_ROOT WORKDIR` with a new, empty `WORKDIR` (created by the script if it does not exist).
+
 ```
 bash run.sh REPO_ROOT WORKDIR            # all steps; restart = same command
 bash run.sh REPO_ROOT WORKDIR STEP       # one step (always re-run): build | library | enum | select | cells | stars | check
@@ -36,19 +48,17 @@ bash run.sh REPO_ROOT WORKDIR STEP       # one step (always re-run): build | lib
 
 `REPO_ROOT` is a checkout of the repository; `WORKDIR` holds all large files (`pc_build/`, `lib/`, `pipe/`, `sel/`, `cert/`, `check.work/`). Steps that finished with exit status 0 are skipped on a restart (`FORCE=1` re-runs everything); when a step runs, the recorded results of all later steps are discarded. The script stops at the first failing step and exits with its exit status; a full run exits 0 only if every step and the summary succeeded and the verdict is PASS. The check step **stops with an error if `WORKDIR/check.work` exists and is not empty**; nothing is deleted by the script, so remove that directory yourself before a fresh check. Environment variables: `JULIA`, `JOBS` and the per-step `ENUM_JOBS`, `CELLS_JOBS`, `STARS_JOBS`, `CHECK_JOBS` (defaults: enumeration 3, library 1, cells 1, stars 1, check 2), `ENUM_EXTRA`, `SHARDS` (default 16), `STARS_EXTRA`, `DRIVER` (an existing driver binary; the build step is then skipped).
 
-Prerequisites: a Linux machine with the system packages of `external/install_deps.sh` and network access to github.com and gitlab.com for the build; Python 3 with `code/bottomup/requirements.txt` (python-flint, numpy, scipy); awk; Julia 1.12 with the packages of `code/certificate` installed (`julia --project=code/certificate -e 'using Pkg; Pkg.instantiate()'`).
-
 ## Outputs
 
 In this folder: `progress` (time-stamped; last line `FINAL: ...` with the exit status and wall time of each step), `env.txt` (commit and tag of the repository that was run, its remote URL, versions of compiler, Julia and Python packages, machine, cores, memory, jobs), `logs/<step>.{log,time,mem.json}` (output; wall seconds and exit status; peak memory of the process tree), `check_summary.json` (the checker's summary), the selection files, and `summary.json`. This recorded run has no `build_env.txt` (the script copied it before the build had written it); the output of the build is in `logs/build.log` and the compiler versions are in `env.txt`. Paths in these files are replaced by `<HOME>` (home directory), `<PATH>` (other absolute paths), `<REPO_ROOT>`, `<RUN_DIR>` (this folder) and `<WORKDIR>`. Command lines in `logs/*.mem.json` are cut at 120 characters by the memory monitor; a path cut off at the end is replaced by `<PATH>`. In the recorded run the operating-system kernel version written by the scripts was replaced by `<not recorded>` in `env.txt` and its copies; nothing else was changed.
 
-`summary.json` (written by `summarize.py`): `verdict` (PASS only if every step exited 0 and the checker verdict is PASS; otherwise FAIL with the reasons in `overall.problems`), `exit_codes`, $\varphi(z)$ and all counts from the checker's summary, per step the measured wall time and peak memory (`memwatch.py` samples `/proc`; shortest steps may be recorded as 0), cores and jobs, commit and tag, the selection summaries, and the size and sha256 of every large output (enumeration output, library, selection, certificate, star shards; for the two certificate files also the sha256 of the uncompressed content). Large files stay in `WORKDIR`.
+`summary.json` (written by `summarize.py`): `verdict` (PASS only if every step exited 0 and the checker verdict is PASS; otherwise FAIL with the reasons in `overall.problems`), `exit_codes`, $\varphi(z)$ and all counts from the checker's summary, per step the measured wall time and peak memory (`memwatch.py` samples `/proc`; shortest steps may be recorded as 0), cores and jobs, commit and tag, the selection summaries, and the size and sha256 of every large output (enumeration output, library, selection, certificate, star shards; for the two certificate files also the sha256 of the uncompressed content). Large files stay in `WORKDIR`. Between runs, the sha256 values in `outputs` change for files that store running times (library, selection, star statistics `*.stats.json`) and for the two compressed certificate files (compare `sha256_uncompressed`), even when their content is the same; the enumeration output and the star files store no running times.
 
 ## Runtime and memory of the recorded run
 
 Machine: 4 cores, 16473404 kB memory, Intel(R) Xeon(R) Processor @ 2.30GHz. Workers per step (`jobs`): enum=3 library=1 cells=1 stars=1 check=2 shards=16.
 
-Numbers are from `summary.json` (wall seconds and peak memory per step, measured by `memwatch.py`, which divides kB by 1048576: the values are GiB). Peak memory is given as parent process / largest single child process / maximum over time of the summed resident memory of the process tree.
+Numbers are from `summary.json` (wall seconds and peak memory per step, measured by `memwatch.py`, which divides kB by 1048576: the values are GiB). Peak memory is given as parent process / largest single child process / maximum over time of the summed resident memory of the process tree. The values per process are the peaks recorded by the kernel; the process-tree sum is sampled every 2 s and can miss a short peak, so it can be smaller than the largest single process.
 
 | step | wall time | peak memory in GiB (parent / largest child / process-tree sum) |
 |---|---|---|

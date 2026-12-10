@@ -75,7 +75,7 @@ julia --project=. -e 'using Pkg; Pkg.instantiate()'
 julia --project=. test/runtests.jl
 ```
 
-`Pkg.instantiate()` needs the Julia package server (`pkg.julialang.org`, which redirects to `storage.julialang.net`). All package versions are pinned in `Manifest.toml`; the checker loads Nemo, Hecke, Polymake, JSON, CodecZlib and SHA. The test suite takes about ten minutes.
+`Pkg.instantiate()` needs the Julia package server (`pkg.julialang.org`, which redirects to `storage.julialang.net`). All package versions are pinned in `Manifest.toml`; the checker loads Nemo, Hecke, Polymake, JSON, CodecZlib and SHA. The test suite takes about 20 minutes on 4 cores.
 
 The tests are a regression and calibration tool for the checker and are not meant to be read line by line.
 
