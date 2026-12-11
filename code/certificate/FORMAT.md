@@ -118,4 +118,4 @@ So $[\partial\rho]=(1-1-1)[\tau_0]=-[\tau_0]$ in $V^{\det}_1$ (for the trivial c
 
 ## References
 
-- [BMP] B. Brück, J. Miller, K. I. Piterman, *Counterexamples to Rognes' connectivity conjecture*. Statements are cited by number and title.
+- [BMP] B. Brück, J. Miller, K. I. Piterman, *Counterexamples to Rognes' connectivity conjecture*, [arXiv:2612.16744](https://arxiv.org/abs/2612.16744). Statements are cited by number and title, numbered as in arXiv version 1.

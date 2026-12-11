@@ -1,6 +1,6 @@
 # Code for the computations in "Counterexamples to Rognes' connectivity conjecture"
 
-Code accompanying the paper "Counterexamples to Rognes' connectivity conjecture" by Benjamin Brück, Jeremy Miller and Kevin Ivan Piterman: nonvanishing results for $\mathrm{GL}_4$ over imaginary quadratic rings (certificates checked by a standalone checker) and for $\mathrm{GL}_2$ over real quadratic rings. The checker uses $d$; the producer (`code/bottomup/`) uses the discriminant $D=-8,-7,-11$ for $d=-2,-7,-11$. Licences: code MIT (`LICENSE`), data CC-BY 4.0 (see Data).
+Code accompanying the paper "Counterexamples to Rognes' connectivity conjecture" by Benjamin Brück, Jeremy Miller and Kevin Ivan Piterman, [arXiv:2612.16744](https://arxiv.org/abs/2612.16744): nonvanishing results for $\mathrm{GL}_4$ over imaginary quadratic rings (certificates checked by a standalone checker) and for $\mathrm{GL}_2$ over real quadratic rings. The checker uses $d$; the producer (`code/bottomup/`) uses the discriminant $D=-8,-7,-11$ for $d=-2,-7,-11$. Licences: code MIT (`LICENSE`), data CC-BY 4.0 (see Data).
 
 | Folder | Content |
 |---|---|

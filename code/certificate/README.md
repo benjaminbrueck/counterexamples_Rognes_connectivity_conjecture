@@ -56,7 +56,7 @@ The first line of the output is the verdict: `PASS`; `PASS (partial: ...)` if 5.
 
 A `PASS` proves that $[z]\ne0$ in $H_k(V^\chi_\bullet)$, and hence a nonzero class in $H_{k-n+1}\big(\Gamma;\mathrm{St}_n(\mathcal O)\otimes\mathbb Q_\chi\big)$, provided the following hold.
 
-1. The mathematical inputs of [BMP, Sections 4.1, 4.2, 5.1 and 5.2]: the Voronoi decomposition [DGGHSY; Koecher]; [BMP, Proposition 4.5 (criterion for cells)], whose "if" direction rests on [Koecher, Satz 1]; [BMP, Lemma 5.5 (separation of perfect cones)]; [BMP, Theorem 4.7 (Voronoi homology and Steinberg homology)]; [BMP, Lemma 4.8 (basis of $V^\chi_k$)]; [BMP, Proposition 5.1 (certificates)]; [BMP, Lemma 5.2 (star lemma) and Corollary 5.3]; the orientation and boundary conventions of [BMP, Section 4.2].
+1. The mathematical inputs of [BMP, Sections 4.1, 4.2, 5.1 and 5.2]: the Voronoi decomposition [DGGHSY; Koecher]; [BMP, Proposition 4.5 (criterion for cells)], whose "if" direction rests on [Koecher, Satz 1]; [BMP, Lemma 4.3 (separation of perfect cones)]; [BMP, Theorem 4.7 (Voronoi homology and Steinberg homology)]; [BMP, Lemma 4.8 (basis of $V^\chi_k$)]; [BMP, Proposition 5.1 (certificates)]; [BMP, Lemma 5.2 (star lemma) and Corollary 5.3]; the orientation and boundary conventions of [BMP, Section 4.2].
 2. Completeness of polymake's facet lists (5.5.3, 5.5.7; exact backend `ppl.convex_hull`): no facet of the cone is missing. Every facet that polymake returns is verified to be a facet.
 3. Completeness of Hecke's short-vector lists (5.5.1, and the perfect forms in 5.5.7): no nonzero $v$ with $B[v]\le1$ is missing. Every vector that the checker uses is evaluated by the checker itself.
 4. Correctness of Julia, of the exact arithmetic of FLINT, Nemo and AbstractAlgebra (integers, rationals, elements of $K$, and determinant, rank and inverse of matrices over them), of the libraries for reading files (JSON, CodecZlib, SHA), and of the checker's own code.
@@ -89,6 +89,6 @@ $d\in\{-2,-7,-11\}$, so that the only units of $\mathcal O$ are $\pm1$ (storing 
 
 ## 7. References
 
-- [BMP] B. Brück, J. Miller, K. I. Piterman, *Counterexamples to Rognes' connectivity conjecture*. Statements are cited by number and title.
+- [BMP] B. Brück, J. Miller, K. I. Piterman, *Counterexamples to Rognes' connectivity conjecture*, [arXiv:2612.16744](https://arxiv.org/abs/2612.16744). Statements are cited by number and title, numbered as in arXiv version 1.
 - [DGGHSY] M. Dutour Sikirić, H. Gangl, P. E. Gunnells, J. Hanke, A. Schürmann, D. Yasaki, *On the cohomology of linear groups over imaginary quadratic fields*, J. Pure Appl. Algebra 220 (2016), 2564–2589; arXiv:1307.1165v2.
 - [Koecher] M. Koecher, *Beiträge zu einer Reduktionstheorie in Positivitätsbereichen. I*, Math. Ann. 141 (1960), 384–432.
